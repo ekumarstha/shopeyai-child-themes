@@ -1,0 +1,20 @@
+/*
+Theme Name: Shopeyai Creator Digital Store
+Theme URI: https://shopeyai.com/templates/
+Author: Shopeyai
+Author URI: https://shopeyai.com/
+Description: Digital Products website-type child theme for Shopeyai stores (Shopeyai Creator Digital Store). Child theme of Shopeyai Storefront with this template's colors, fonts, header, footer and homepage pattern. Preview the live demo at https://digitalcreator.shopeyai.com/ and select it in Appearance > Themes.
+Version: 1.0.0
+Requires at least: 6.5
+Tested up to: 6.8
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: shopeyai-digital-creator
+Template: saas-storefront
+Tags: e-commerce, full-site-editing, block-patterns, custom-colors, custom-logo, custom-menu, featured-images, digital, woocommerce
+*/
+
+/* Design layer lives in assets/css/digital-creator.css (enqueued by
+   functions.php after the parent Storefront styles).
+   Bootstrap 5 CDN is loaded by the parent theme. */

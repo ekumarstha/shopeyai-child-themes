@@ -6,11 +6,11 @@
  * Description: Homepage sections for the Shopeyai Classic Jewelry Store design, same as its live demo (https://jewelryclassic.shopeyai.com/).
  */
 ?>
-<!-- wp:saas/hero-banner {"heading":"Timeless Pieces, Made to Shine","subheading":"Necklaces, rings, earrings and watches — crafted details for every day and every occasion.","buttonText":"Shop Now","buttonUrl":"/shop/","imageUrl":"https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=1200&q=80&auto=format&fit=crop"} /-->
+<!-- wp:saas/hero-banner {"heading":"Timeless Pieces, Made to Shine","subheading":"Necklaces, rings, earrings and watches — crafted details for every day and every occasion.","buttonText":"Shop Now","buttonUrl":"/shop/","imageUrl":"https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=1200&q=80&auto=format&fit=crop","className":"is-style-hero-23"} /-->
 
-<!-- wp:saas/product-grid {"heading":"Latest Products","source":"recent","productCount":8,"desktopColumns":4,"tabletColumns":3,"mobileColumns":2,"cardStyle":"grocery","showPrice":true,"showRating":true,"showAddToCart":true,"className":"saas-section"} /-->
+<!-- wp:saas/product-grid {"heading":"Latest Products","source":"recent","productCount":8,"desktopColumns":4,"tabletColumns":3,"mobileColumns":2,"cardStyle":"grocery","showPrice":true,"showRating":true,"showAddToCart":true,"className":"saas-section is-style-product-grid-08"} /-->
 
-<!-- wp:saas/product-grid {"heading":"Featured Products","source":"featured","productCount":8,"desktopColumns":4,"tabletColumns":3,"mobileColumns":2,"cardStyle":"grocery","showPrice":true,"showRating":true,"showAddToCart":true,"className":"saas-section-alt"} /-->
+<!-- wp:saas/product-grid {"heading":"Featured Products","source":"featured","productCount":8,"desktopColumns":4,"tabletColumns":3,"mobileColumns":2,"cardStyle":"grocery","showPrice":true,"showRating":true,"showAddToCart":true,"className":"saas-section-alt is-style-product-grid-08"} /-->
 
 <!-- wp:group {"align":"full","layout":{"type":"constrained"},"className":"saas-section"} -->
 <div class="wp-block-group alignfull saas-section">
@@ -25,9 +25,9 @@
 
 <!-- wp:saas/category-grid {"variant":"classic","heading":"Shop by Category","desktopColumns":4,"tabletColumns":3,"mobileColumns":2,"hideEmpty":true,"className":"saas-section"} /-->
 
-<!-- wp:saas/faq {"heading":"Frequently Asked Questions","items":[{"question":"Is gift packaging included?","answer":"Yes — every order arrives in gift-ready packaging at no extra cost."},{"question":"How do I find my ring size?","answer":"Each ring page includes a size guide; contact us below if you need help."},{"question":"Can I return or exchange?","answer":"Eligible items can be returned or exchanged within 30 days under our Return Policy."},{"question":"Is there a warranty?","answer":"Jewelry and watches include the warranty stated on the product page."}],"className":"saas-section-alt is-style-faq-boxed"} /-->
+<!-- wp:saas/faq {"heading":"Frequently Asked Questions","items":[{"question":"Is gift packaging included?","answer":"Yes — every order arrives in gift-ready packaging at no extra cost."},{"question":"How do I find my ring size?","answer":"Each ring page includes a size guide; contact us below if you need help."},{"question":"Can I return or exchange?","answer":"Eligible items can be returned or exchanged within 30 days under our Return Policy."},{"question":"Is there a warranty?","answer":"Jewelry and watches include the warranty stated on the product page."}],"className":"saas-section-alt is-style-faq-split-heading"} /-->
 
-<!-- wp:saas/contact-form {"heading":"Contact Us","className":"saas-section is-style-contact-info-left"} /-->
+<!-- wp:saas/contact-form {"heading":"Contact Us","className":"saas-section is-style-contact-minimal-underline"} /-->
 
 <!-- wp:saas/testimonials {"heading":"What Our Customers Say","className":"saas-section"} /-->
 

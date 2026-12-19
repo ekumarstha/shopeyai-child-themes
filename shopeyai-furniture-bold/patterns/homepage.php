@@ -6,11 +6,11 @@
  * Description: Homepage sections for the Shopeyai Bold Furniture Store design, same as its live demo (https://furniturebold.shopeyai.com/).
  */
 ?>
-<!-- wp:saas/hero-banner {"heading":"Furniture That Feels Like Home","subheading":"Sofas, tables, beds and storage — solid quality, fair prices and room-by-room delivery.","buttonText":"Shop the Deals","buttonUrl":"/shop/","imageUrl":"https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=1200&q=80&auto=format&fit=crop"} /-->
+<!-- wp:saas/hero-banner {"heading":"Furniture That Feels Like Home","subheading":"Sofas, tables, beds and storage — solid quality, fair prices and room-by-room delivery.","buttonText":"Shop the Deals","buttonUrl":"/shop/","imageUrl":"https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=1200&q=80&auto=format&fit=crop","className":"is-style-hero-27"} /-->
 
-<!-- wp:saas/product-grid {"heading":"Latest Products","source":"recent","productCount":8,"desktopColumns":4,"tabletColumns":3,"mobileColumns":2,"cardStyle":"sports","showPrice":true,"showRating":true,"showAddToCart":true,"className":"saas-section"} /-->
+<!-- wp:saas/product-grid {"heading":"Latest Products","source":"recent","productCount":8,"desktopColumns":4,"tabletColumns":3,"mobileColumns":2,"cardStyle":"sports","showPrice":true,"showRating":true,"showAddToCart":true,"className":"saas-section is-style-product-grid-12"} /-->
 
-<!-- wp:saas/product-grid {"heading":"Featured Products","source":"featured","productCount":8,"desktopColumns":4,"tabletColumns":3,"mobileColumns":2,"cardStyle":"sports","showPrice":true,"showRating":true,"showAddToCart":true,"className":"saas-section-alt"} /-->
+<!-- wp:saas/product-grid {"heading":"Featured Products","source":"featured","productCount":8,"desktopColumns":4,"tabletColumns":3,"mobileColumns":2,"cardStyle":"sports","showPrice":true,"showRating":true,"showAddToCart":true,"className":"saas-section-alt is-style-product-grid-12"} /-->
 
 <!-- wp:saas/promo-banner {"heading":"This Week Only","text":"Save on best sellers before the deal ends.","buttonText":"Shop the Sale","buttonUrl":"/shop/","backgroundImage":"https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1400&q=80&auto=format&fit=crop"} /-->
 
@@ -26,9 +26,9 @@
 </div>
 <!-- /wp:group -->
 
-<!-- wp:saas/faq {"heading":"Frequently Asked Questions","items":[{"question":"Do you deliver and assemble?","answer":"Delivery options are shown at checkout; assembly is available on selected items."},{"question":"What if furniture arrives damaged?","answer":"Contact us within 7 days with photos and we will repair, replace or refund."},{"question":"Can I return furniture?","answer":"Eligible items can be returned within 30 days under our Return Policy."},{"question":"How long does delivery take?","answer":"In-stock furniture usually arrives within 5-10 business days."}],"className":"saas-section is-style-faq-boxed"} /-->
+<!-- wp:saas/faq {"heading":"Frequently Asked Questions","items":[{"question":"Do you deliver and assemble?","answer":"Delivery options are shown at checkout; assembly is available on selected items."},{"question":"What if furniture arrives damaged?","answer":"Contact us within 7 days with photos and we will repair, replace or refund."},{"question":"Can I return furniture?","answer":"Eligible items can be returned within 30 days under our Return Policy."},{"question":"How long does delivery take?","answer":"In-stock furniture usually arrives within 5-10 business days."}],"className":"saas-section is-style-faq-gradient-cards"} /-->
 
-<!-- wp:saas/contact-form {"heading":"Contact Us","className":"saas-section-alt is-style-contact-form-left"} /-->
+<!-- wp:saas/contact-form {"heading":"Contact Us","className":"saas-section-alt is-style-contact-info-top"} /-->
 
 <!-- wp:saas/testimonials {"heading":"What Our Customers Say","className":"saas-section"} /-->
 

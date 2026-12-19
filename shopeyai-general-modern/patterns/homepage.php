@@ -6,15 +6,15 @@
  * Description: Homepage sections for the Shopeyai Modern General Store design, same as its live demo (https://generalmodern.shopeyai.com/).
  */
 ?>
-<!-- wp:saas/hero-banner {"variant":"stylewear","heading":"Trendy Fashion for","accentText":"Everyone","subheading":"Discover the latest styles for everyone","buttonText":"Shop Now","buttonUrl":"/shop/","imageUrl":"https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1200&q=80&auto=format&fit=crop","align":"full"} /-->
+<!-- wp:saas/hero-banner {"variant":"stylewear","heading":"Trendy Fashion for","accentText":"Everyone","subheading":"Discover the latest styles for everyone","buttonText":"Shop Now","buttonUrl":"/shop/","imageUrl":"https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1200&q=80&auto=format&fit=crop","align":"full","className":"is-style-hero-01"} /-->
 
 <!-- wp:saas/trust-badges {"items":[{"icon":"truck","label":"Fast Shipping","subtext":"Across USA"},{"icon":"shield","label":"Secure Payment","subtext":"100% Safe & Secure"},{"icon":"refresh","label":"Easy Returns","subtext":"Hassle-Free"},{"icon":"headset","label":"Customer Support","subtext":"We're Here to Help"}],"className":"saas-section"} /-->
 
 <!-- wp:saas/category-grid {"variant":"stylewear","heading":"Shop by Category","limit":4,"showCount":false,"desktopColumns":4,"tabletColumns":3,"mobileColumns":2,"className":"saas-section-alt"} /-->
 
-<!-- wp:saas/product-grid {"heading":"New Arrivals","source":"recent","productCount":8,"desktopColumns":4,"tabletColumns":3,"mobileColumns":2,"cardStyle":"stylewear","viewAllText":"View All","viewAllUrl":"/shop/","showPrice":true,"showRating":true,"showAddToCart":true,"className":"saas-section"} /-->
+<!-- wp:saas/product-grid {"heading":"New Arrivals","source":"recent","productCount":8,"desktopColumns":4,"tabletColumns":3,"mobileColumns":2,"cardStyle":"stylewear","viewAllText":"View All","viewAllUrl":"/shop/","showPrice":true,"showRating":true,"showAddToCart":true,"className":"saas-section is-style-product-grid-01"} /-->
 
-<!-- wp:saas/product-grid {"heading":"Featured Products","source":"featured","productCount":8,"desktopColumns":4,"tabletColumns":3,"mobileColumns":2,"cardStyle":"stylewear","viewAllText":"View All","viewAllUrl":"/shop/","showPrice":true,"showRating":true,"showAddToCart":true,"className":"saas-section-alt"} /-->
+<!-- wp:saas/product-grid {"heading":"Featured Products","source":"featured","productCount":8,"desktopColumns":4,"tabletColumns":3,"mobileColumns":2,"cardStyle":"stylewear","viewAllText":"View All","viewAllUrl":"/shop/","showPrice":true,"showRating":true,"showAddToCart":true,"className":"saas-section-alt is-style-product-grid-01"} /-->
 
 <!-- wp:saas/promo-banner {"variant":"sale","scriptText":"Season Sale","heading":"Up to 50% OFF","text":"On Selected Styles","buttonText":"Shop the Sale","buttonUrl":"/shop/","backgroundImage":"https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1400&q=80&auto=format&fit=crop"} /-->
 

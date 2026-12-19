@@ -6,13 +6,13 @@
  * Description: Homepage sections for the Shopeyai Fresh Market Grocery design, same as its live demo (https://groceryfresh.shopeyai.com/).
  */
 ?>
-<!-- wp:saas/hero-banner {"heading":"Fresh From the Market","subheading":"Farm-fresh produce and everyday essentials, delivered today.","buttonText":"Shop Fresh","buttonUrl":"/shop/","imageUrl":"https://images.unsplash.com/photo-1542838132-92c53300491e?w=1200&q=80&auto=format&fit=crop"} /-->
+<!-- wp:saas/hero-banner {"heading":"Fresh From the Market","subheading":"Farm-fresh produce and everyday essentials, delivered today.","buttonText":"Shop Fresh","buttonUrl":"/shop/","imageUrl":"https://images.unsplash.com/photo-1542838132-92c53300491e?w=1200&q=80&auto=format&fit=crop","className":"is-style-hero-08"} /-->
 
 <!-- wp:saas/category-grid {"variant":"circle","heading":"Shop by Category","desktopColumns":4,"tabletColumns":3,"mobileColumns":2,"hideEmpty":true,"className":"saas-section"} /-->
 
-<!-- wp:saas/product-grid {"heading":"Fresh This Week","source":"recent","productCount":8,"desktopColumns":4,"tabletColumns":3,"mobileColumns":2,"cardStyle":"fresh","showPrice":true,"showRating":true,"showAddToCart":true,"className":"saas-section-alt"} /-->
+<!-- wp:saas/product-grid {"heading":"Fresh This Week","source":"recent","productCount":8,"desktopColumns":4,"tabletColumns":3,"mobileColumns":2,"cardStyle":"fresh","showPrice":true,"showRating":true,"showAddToCart":true,"className":"saas-section-alt is-style-product-grid-08"} /-->
 
-<!-- wp:saas/product-grid {"heading":"Market Favorites","source":"featured","productCount":8,"desktopColumns":4,"tabletColumns":3,"mobileColumns":2,"cardStyle":"fresh","showPrice":true,"showRating":true,"showAddToCart":true,"className":"saas-section"} /-->
+<!-- wp:saas/product-grid {"heading":"Market Favorites","source":"featured","productCount":8,"desktopColumns":4,"tabletColumns":3,"mobileColumns":2,"cardStyle":"fresh","showPrice":true,"showRating":true,"showAddToCart":true,"className":"saas-section is-style-product-grid-08"} /-->
 
 <!-- wp:saas/free-shipping-notice {"message":"Add {remaining} more for free local delivery!","successMessage":"You have unlocked free local delivery!","threshold":35,"showProgress":true,"className":"saas-section-alt"} /-->
 
@@ -28,9 +28,9 @@
 </div>
 <!-- /wp:group -->
 
-<!-- wp:saas/faq {"heading":"Frequently Asked Questions","items":[{"question":"How fast is delivery?","answer":"Local delivery windows are shown at checkout. Order early for same-day slots where available."},{"question":"Is there a minimum order?","answer":"Minimums and free-delivery thresholds are shown in your cart and at checkout."},{"question":"What if an item is out of stock?","answer":"We will contact you about substitutions, or refund the item — your choice."},{"question":"How can I contact you?","answer":"Use the contact form below and we will reply as soon as we can."}],"className":"saas-section is-style-faq-two-column"} /-->
+<!-- wp:saas/faq {"heading":"Frequently Asked Questions","items":[{"question":"How fast is delivery?","answer":"Local delivery windows are shown at checkout. Order early for same-day slots where available."},{"question":"Is there a minimum order?","answer":"Minimums and free-delivery thresholds are shown in your cart and at checkout."},{"question":"What if an item is out of stock?","answer":"We will contact you about substitutions, or refund the item — your choice."},{"question":"How can I contact you?","answer":"Use the contact form below and we will reply as soon as we can."}],"className":"saas-section is-style-faq-split-heading"} /-->
 
-<!-- wp:saas/contact-form {"heading":"Contact Us","className":"saas-section-alt is-style-contact-info-left"} /-->
+<!-- wp:saas/contact-form {"heading":"Contact Us","className":"saas-section-alt is-style-contact-wide-form"} /-->
 
 <!-- wp:saas/testimonials {"heading":"What Our Customers Say","className":"saas-section"} /-->
 

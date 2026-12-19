@@ -13,7 +13,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'SHOPEYAI_BOOK_CLASSIC_VERSION', '1.0.7' );
+define( 'SHOPEYAI_BOOK_CLASSIC_VERSION', '1.0.8' );
 
 /**
  * Enqueue parent base style + this child's design layer.

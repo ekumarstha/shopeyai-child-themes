@@ -6,11 +6,11 @@
  * Description: Homepage sections for the Shopeyai Classic Home & Garden design, same as its live demo (https://homeclassic.shopeyai.com/).
  */
 ?>
-<!-- wp:saas/hero-banner {"heading":"Make Home Your Favorite Place","subheading":"Decor, kitchen, garden and outdoor essentials for a home that works beautifully.","buttonText":"Shop Now","buttonUrl":"/shop/","imageUrl":"https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=1200&q=80&auto=format&fit=crop"} /-->
+<!-- wp:saas/hero-banner {"heading":"Make Home Your Favorite Place","subheading":"Decor, kitchen, garden and outdoor essentials for a home that works beautifully.","buttonText":"Shop Now","buttonUrl":"/shop/","imageUrl":"https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=1200&q=80&auto=format&fit=crop","className":"is-style-hero-38"} /-->
 
-<!-- wp:saas/product-grid {"heading":"Latest Products","source":"recent","productCount":8,"desktopColumns":4,"tabletColumns":3,"mobileColumns":2,"cardStyle":"sports","showPrice":true,"showRating":true,"showAddToCart":true,"className":"saas-section"} /-->
+<!-- wp:saas/product-grid {"heading":"Latest Products","source":"recent","productCount":8,"desktopColumns":4,"tabletColumns":3,"mobileColumns":2,"cardStyle":"sports","showPrice":true,"showRating":true,"showAddToCart":true,"className":"saas-section is-style-product-grid-08"} /-->
 
-<!-- wp:saas/product-grid {"heading":"Featured Products","source":"featured","productCount":8,"desktopColumns":4,"tabletColumns":3,"mobileColumns":2,"cardStyle":"sports","showPrice":true,"showRating":true,"showAddToCart":true,"className":"saas-section-alt"} /-->
+<!-- wp:saas/product-grid {"heading":"Featured Products","source":"featured","productCount":8,"desktopColumns":4,"tabletColumns":3,"mobileColumns":2,"cardStyle":"sports","showPrice":true,"showRating":true,"showAddToCart":true,"className":"saas-section-alt is-style-product-grid-08"} /-->
 
 <!-- wp:group {"align":"full","layout":{"type":"constrained"},"className":"saas-section"} -->
 <div class="wp-block-group alignfull saas-section">
@@ -25,9 +25,9 @@
 
 <!-- wp:saas/category-grid {"variant":"minimal","heading":"Shop by Category","desktopColumns":4,"tabletColumns":3,"mobileColumns":2,"hideEmpty":true,"className":"saas-section"} /-->
 
-<!-- wp:saas/faq {"heading":"Frequently Asked Questions","items":[{"question":"How long does delivery take?","answer":"Delivery times depend on your location and the shipping method selected at checkout."},{"question":"What is your return policy?","answer":"Eligible items can be returned within 30 days under our Return Policy."},{"question":"Do outdoor items have warranty?","answer":"Warranty details are listed on each product page."},{"question":"How can I contact you?","answer":"Use the contact form below and we will reply as soon as we can."}],"className":"saas-section-alt is-style-faq-two-column"} /-->
+<!-- wp:saas/faq {"heading":"Frequently Asked Questions","items":[{"question":"How long does delivery take?","answer":"Delivery times depend on your location and the shipping method selected at checkout."},{"question":"What is your return policy?","answer":"Eligible items can be returned within 30 days under our Return Policy."},{"question":"Do outdoor items have warranty?","answer":"Warranty details are listed on each product page."},{"question":"How can I contact you?","answer":"Use the contact form below and we will reply as soon as we can."}],"className":"saas-section-alt is-style-faq-split-heading"} /-->
 
-<!-- wp:saas/contact-form {"heading":"Contact Us","className":"saas-section is-style-contact-info-top"} /-->
+<!-- wp:saas/contact-form {"heading":"Contact Us","className":"saas-section is-style-contact-centered"} /-->
 
 <!-- wp:saas/testimonials {"heading":"What Our Customers Say","className":"saas-section"} /-->
 

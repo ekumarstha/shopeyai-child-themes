@@ -1,0 +1,29 @@
+/*
+ * Shopeyai Bold Health & Wellness design layer (child of Shopeyai Storefront).
+ * Colors reference the Global Styles presets from theme.json, so a
+ * store's own branding (Global tab / Site Editor styles) overrides
+ * these defaults without editing the theme.
+ */
+
+body.saas-template-health-bold .saas-announcement-bar {
+	background: var(--wp--preset--color--primary);
+	color: #fff;
+}
+
+body.saas-template-health-bold .saas-site-header {
+	border-bottom: 3px solid var(--wp--preset--color--accent);
+}
+
+body.saas-template-health-bold .saas-site-footer {
+	border-top: 3px solid var(--wp--preset--color--accent);
+}
+
+body.saas-template-health-bold .wp-block-button__link:hover,
+body.saas-template-health-bold button[type="submit"]:hover {
+	background: var(--wp--preset--color--secondary);
+	color: #fff;
+}
+
+body.saas-template-health-bold a:hover {
+	color: var(--wp--preset--color--accent);
+}

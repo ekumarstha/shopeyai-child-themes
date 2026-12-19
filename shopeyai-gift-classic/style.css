@@ -1,0 +1,20 @@
+/*
+Theme Name: Shopeyai Classic Gift Store
+Theme URI: https://giftclassic.shopeyai.com/
+Author: Shopeyai
+Author URI: https://shopeyai.com/
+Description: Gift Shop website-type child theme for Shopeyai stores (Shopeyai Classic Gift Store). Child theme of Shopeyai Storefront with this template's colors, fonts, header, footer and homepage pattern. <a href="https://giftclassic.shopeyai.com/" target="_blank" rel="noopener">View Demo</a> and select it in Appearance > Themes.
+Version: 1.0.5
+Requires at least: 6.5
+Tested up to: 6.8
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: shopeyai-gift-classic
+Template: saas-storefront
+Tags: e-commerce, full-site-editing, block-patterns, custom-colors, custom-logo, custom-menu, featured-images, gift, woocommerce
+*/
+
+/* Design layer lives in assets/css/gift-classic.css (enqueued by
+   functions.php after the parent Storefront styles).
+   Bootstrap 5 CDN is loaded by the parent theme. */

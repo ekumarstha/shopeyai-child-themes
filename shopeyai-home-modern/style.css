@@ -1,0 +1,20 @@
+/*
+Theme Name: Shopeyai Modern Home & Garden
+Theme URI: https://homemodern.shopeyai.com/
+Author: Shopeyai
+Author URI: https://shopeyai.com/
+Description: Home & Garden website-type child theme for Shopeyai stores (Shopeyai Modern Home & Garden). Child theme of Shopeyai Storefront with this template's colors, fonts, header, footer and homepage pattern. <a href="https://homemodern.shopeyai.com/" target="_blank" rel="noopener">View Demo</a> and select it in Appearance > Themes.
+Version: 1.0.5
+Requires at least: 6.5
+Tested up to: 6.8
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: shopeyai-home-modern
+Template: saas-storefront
+Tags: e-commerce, full-site-editing, block-patterns, custom-colors, custom-logo, custom-menu, featured-images, home-garden, woocommerce
+*/
+
+/* Design layer lives in assets/css/home-modern.css (enqueued by
+   functions.php after the parent Storefront styles).
+   Bootstrap 5 CDN is loaded by the parent theme. */

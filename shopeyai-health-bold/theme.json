@@ -1,0 +1,83 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "color": {
+      "palette": [
+        {
+          "slug": "primary",
+          "color": "#06a876",
+          "name": "Primary"
+        },
+        {
+          "slug": "secondary",
+          "color": "#054232",
+          "name": "Secondary"
+        },
+        {
+          "slug": "accent",
+          "color": "#34d399",
+          "name": "Accent"
+        },
+        {
+          "slug": "background",
+          "color": "#ffffff",
+          "name": "Background"
+        },
+        {
+          "slug": "surface",
+          "color": "#f4f6fb",
+          "name": "Surface"
+        },
+        {
+          "slug": "text",
+          "color": "#1e1b2e",
+          "name": "Text"
+        },
+        {
+          "slug": "muted",
+          "color": "#6b7280",
+          "name": "Muted"
+        },
+        {
+          "slug": "border",
+          "color": "#e9d5ff",
+          "name": "Border"
+        }
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "slug": "body",
+          "name": "Body",
+          "fontFamily": "system-ui, -apple-system, Segoe UI, Roboto, sans-serif"
+        },
+        {
+          "slug": "heading",
+          "name": "Heading",
+          "fontFamily": "Verdana, Geneva, sans-serif"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "#ffffff",
+      "text": "#1e1b2e"
+    },
+    "elements": {
+      "link": {
+        "color": {
+          "text": "#06a876"
+        }
+      },
+      "button": {
+        "color": {
+          "background": "#06a876",
+          "text": "#ffffff"
+        }
+      }
+    }
+  }
+}

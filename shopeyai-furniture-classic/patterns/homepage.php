@@ -1,0 +1,34 @@
+<?php
+/**
+ * Title: Shopeyai Classic Furniture Store Homepage
+ * Slug: shopeyai-furniture-classic/homepage
+ * Categories: featured, furniture
+ * Description: Homepage sections for the Shopeyai Classic Furniture Store design, same as its live demo (https://furnitureclassic.shopeyai.com/).
+ */
+?>
+<!-- wp:saas/hero-banner {"heading":"Furniture That Feels Like Home","subheading":"Sofas, tables, beds and storage — solid quality, fair prices and room-by-room delivery.","buttonText":"Shop Now","buttonUrl":"/shop/","imageUrl":"https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=1200&q=80&auto=format&fit=crop"} /-->
+
+<!-- wp:saas/product-grid {"heading":"Latest Products","source":"recent","productCount":8,"desktopColumns":4,"tabletColumns":3,"mobileColumns":2,"cardStyle":"digital","showPrice":true,"showRating":true,"showAddToCart":true,"className":"saas-section"} /-->
+
+<!-- wp:saas/product-grid {"heading":"Featured Products","source":"featured","productCount":8,"desktopColumns":4,"tabletColumns":3,"mobileColumns":2,"cardStyle":"digital","showPrice":true,"showRating":true,"showAddToCart":true,"className":"saas-section-alt"} /-->
+
+<!-- wp:group {"align":"full","layout":{"type":"constrained"},"className":"saas-section"} -->
+<div class="wp-block-group alignfull saas-section">
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">From Our Blog</h2>
+<!-- /wp:heading -->
+
+<!-- wp:latest-posts {"postsToShow":3,"displayPostDate":true,"displayFeaturedImage":true,"featuredImageSizeSlug":"medium","columns":3} /-->
+</div>
+<!-- /wp:group -->
+
+
+<!-- wp:saas/category-grid {"variant":"circle","heading":"Shop by Category","desktopColumns":4,"tabletColumns":3,"mobileColumns":2,"hideEmpty":true,"className":"saas-section"} /-->
+
+<!-- wp:saas/faq {"heading":"Frequently Asked Questions","items":[{"question":"Do you deliver and assemble?","answer":"Delivery options are shown at checkout; assembly is available on selected items."},{"question":"What if furniture arrives damaged?","answer":"Contact us within 7 days with photos and we will repair, replace or refund."},{"question":"Can I return furniture?","answer":"Eligible items can be returned within 30 days under our Return Policy."},{"question":"How long does delivery take?","answer":"In-stock furniture usually arrives within 5-10 business days."}],"className":"saas-section-alt is-style-faq-boxed"} /-->
+
+<!-- wp:saas/contact-form {"heading":"Contact Us","className":"saas-section is-style-contact-info-left"} /-->
+
+<!-- wp:saas/testimonials {"heading":"What Our Customers Say","className":"saas-section"} /-->
+
+<!-- wp:saas/newsletter {"variant":"bar","heading":"Get Updates","description":"Subscribe for new products, exclusive offers and deals."} /-->

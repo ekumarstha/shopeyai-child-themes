@@ -21,7 +21,7 @@ import os
 import shutil
 import sys
 
-VERSION = "1.0.4"
+VERSION = "1.0.5"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TEMPLATES = sys.argv[1] if len(sys.argv) > 1 else os.path.join(
     ROOT, "..", "ecommerce-saas-manager", "templates"
@@ -33,6 +33,16 @@ TYPE_LABELS = {
     "grocery": "Grocery",
     "digital": "Digital Products",
     "sports": "Sports",
+    "electronics": "Electronics Store",
+    "beauty": "Beauty Store",
+    "jewelry": "Jewelry Store",
+    "furniture": "Furniture Store",
+    "pet-supplies": "Pet Supplies",
+    "health-wellness": "Health & Wellness",
+    "gift": "Gift Shop",
+    "home-garden": "Home & Garden",
+    "book": "Book Store",
+    "auto-parts": "Auto Parts",
 }
 
 

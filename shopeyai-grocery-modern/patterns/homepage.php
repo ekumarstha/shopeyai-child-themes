@@ -20,6 +20,8 @@
 
 <!-- wp:saas/testimonials {"heading":"What Our Customers Say","className":"saas-section"} /-->
 
-<!-- wp:saas/faq {"heading": "Frequently Asked Questions", "items": [{"question": "How fast is delivery?", "answer": "Local delivery windows are shown at checkout. Order early for same-day slots where available."}, {"question": "Is there a minimum order?", "answer": "Minimums and free-delivery thresholds are shown in your cart and at checkout."}, {"question": "What if an item is out of stock?", "answer": "We will contact you about a substitution, or refund the item \u2014 your choice."}, {"question": "How fresh are your products?", "answer": "Produce and perishables are checked daily and packed carefully so they arrive fresh."}], "className": "saas-section"} /-->
+<!-- wp:saas/faq {"heading": "Frequently Asked Questions", "items": [{"question": "How fast is delivery?", "answer": "Local delivery windows are shown at checkout. Order early for same-day slots where available."}, {"question": "Is there a minimum order?", "answer": "Minimums and free-delivery thresholds are shown in your cart and at checkout."}, {"question": "What if an item is out of stock?", "answer": "We will contact you about a substitution, or refund the item \u2014 your choice."}, {"question": "How fresh are your products?", "answer": "Produce and perishables are checked daily and packed carefully so they arrive fresh."}], "className": "saas-section is-style-faq-cards"} /-->
+
+<!-- wp:saas/contact-form {"heading":"Contact Us","className":"saas-section-alt is-style-contact-info-top"} /-->
 
 <!-- wp:saas/newsletter {"variant":"bar","heading":"Get Weekly Deals"} /-->

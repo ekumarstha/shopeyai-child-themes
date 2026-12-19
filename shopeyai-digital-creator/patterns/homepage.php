@@ -28,8 +28,8 @@
 </div>
 <!-- /wp:group -->
 
-<!-- wp:saas/faq {"heading":"Frequently Asked Questions","items":[{"question":"How do I receive my download?","answer":"Download links appear right after checkout and are also emailed to you."},{"question":"What license do I get?","answer":"Each product page states its license. Contact us below if you need an extended license."},{"question":"Do I get future updates?","answer":"Yes — updates to products you own are free and available from your account."},{"question":"What is your refund policy?","answer":"Please see our Refund Policy page for full details."}],"className":"saas-section"} /-->
+<!-- wp:saas/faq {"heading":"Frequently Asked Questions","items":[{"question":"How do I receive my download?","answer":"Download links appear right after checkout and are also emailed to you."},{"question":"What license do I get?","answer":"Each product page states its license. Contact us below if you need an extended license."},{"question":"Do I get future updates?","answer":"Yes — updates to products you own are free and available from your account."},{"question":"What is your refund policy?","answer":"Please see our Refund Policy page for full details."}],"className":"saas-section is-style-faq-two-column"} /-->
 
-<!-- wp:saas/contact-form {"heading":"Contact Us","className":"saas-section-alt"} /-->
+<!-- wp:saas/contact-form {"heading":"Contact Us","className":"saas-section-alt is-style-contact-form-left"} /-->
 
 <!-- wp:saas/newsletter {"variant":"bar","heading":"Get Updates","description":"Subscribe for new products, exclusive offers and deals."} /-->

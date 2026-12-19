@@ -21,7 +21,7 @@ import os
 import shutil
 import sys
 
-VERSION = "1.0.3"
+VERSION = "1.0.4"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TEMPLATES = sys.argv[1] if len(sys.argv) > 1 else os.path.join(
     ROOT, "..", "ecommerce-saas-manager", "templates"
@@ -29,7 +29,6 @@ TEMPLATES = sys.argv[1] if len(sys.argv) > 1 else os.path.join(
 SKIP = {"sports-modern"}  # already myecommercey-sports child theme
 TYPE_LABELS = {
     "general": "General Store",
-    "restaurant": "Restaurant",
     "fashion": "Fashion",
     "grocery": "Grocery",
     "digital": "Digital Products",

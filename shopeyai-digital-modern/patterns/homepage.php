@@ -16,6 +16,8 @@
 
 <!-- wp:saas/testimonials {"heading":"What Our Customers Say","className":"saas-section-alt"} /-->
 
-<!-- wp:saas/faq {"heading":"Frequently Asked Questions","className":"saas-section"} /-->
+<!-- wp:saas/faq {"heading":"Frequently Asked Questions","className":"saas-section is-style-faq-boxed"} /-->
+
+<!-- wp:saas/contact-form {"heading":"Contact Us","className":"saas-section-alt is-style-contact-centered"} /-->
 
 <!-- wp:saas/newsletter {"variant":"bar","heading":"Get New Release Alerts"} /-->

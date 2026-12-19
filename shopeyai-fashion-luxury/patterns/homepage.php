@@ -18,6 +18,8 @@
 
 <!-- wp:saas/testimonials {"heading":"What Our Clients Say","className":"saas-section-alt"} /-->
 
-<!-- wp:saas/faq {"heading": "Frequently Asked Questions", "items": [{"question": "How do I find my size?", "answer": "Each product page lists sizes and measurements. Between sizes? Contact us and we will help you choose."}, {"question": "Can I exchange a size?", "answer": "Yes \u2014 eligible items can be returned or exchanged within 30 days under our Return Policy."}, {"question": "How long does delivery take?", "answer": "Orders are processed within 1-3 business days; delivery options are shown at checkout."}, {"question": "What payment methods do you accept?", "answer": "We accept the payment methods shown at checkout, including cash on delivery where available."}], "className": "saas-section"} /-->
+<!-- wp:saas/faq {"heading": "Frequently Asked Questions", "items": [{"question": "How do I find my size?", "answer": "Each product page lists sizes and measurements. Between sizes? Contact us and we will help you choose."}, {"question": "Can I exchange a size?", "answer": "Yes \u2014 eligible items can be returned or exchanged within 30 days under our Return Policy."}, {"question": "How long does delivery take?", "answer": "Orders are processed within 1-3 business days; delivery options are shown at checkout."}, {"question": "What payment methods do you accept?", "answer": "We accept the payment methods shown at checkout, including cash on delivery where available."}], "className": "saas-section is-style-faq-boxed"} /-->
+
+<!-- wp:saas/contact-form {"heading":"Contact Us","className":"saas-section-alt is-style-contact-info-top"} /-->
 
 <!-- wp:saas/newsletter {"variant":"bar","heading":"Join the Inner Circle"} /-->

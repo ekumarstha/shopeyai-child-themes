@@ -28,9 +28,9 @@
 </div>
 <!-- /wp:group -->
 
-<!-- wp:saas/faq {"heading":"Frequently Asked Questions","items":[{"question":"How fast is delivery?","answer":"Local delivery windows are shown at checkout. Order early for same-day slots where available."},{"question":"Is there a minimum order?","answer":"Minimums and free-delivery thresholds are shown in your cart and at checkout."},{"question":"What if an item is out of stock?","answer":"We will contact you about substitutions, or refund the item — your choice."},{"question":"How can I contact you?","answer":"Use the contact form below and we will reply as soon as we can."}],"className":"saas-section"} /-->
+<!-- wp:saas/faq {"heading":"Frequently Asked Questions","items":[{"question":"How fast is delivery?","answer":"Local delivery windows are shown at checkout. Order early for same-day slots where available."},{"question":"Is there a minimum order?","answer":"Minimums and free-delivery thresholds are shown in your cart and at checkout."},{"question":"What if an item is out of stock?","answer":"We will contact you about substitutions, or refund the item — your choice."},{"question":"How can I contact you?","answer":"Use the contact form below and we will reply as soon as we can."}],"className":"saas-section is-style-faq-two-column"} /-->
 
-<!-- wp:saas/contact-form {"heading":"Contact Us","className":"saas-section-alt"} /-->
+<!-- wp:saas/contact-form {"heading":"Contact Us","className":"saas-section-alt is-style-contact-info-left"} /-->
 
 <!-- wp:saas/testimonials {"heading":"What Our Customers Say","className":"saas-section"} /-->
 

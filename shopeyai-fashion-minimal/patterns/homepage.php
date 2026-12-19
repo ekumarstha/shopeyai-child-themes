@@ -24,9 +24,9 @@
 </div>
 <!-- /wp:group -->
 
-<!-- wp:saas/faq {"heading":"Frequently Asked Questions","items":[{"question":"How long does delivery take?","answer":"Delivery times depend on your location and the shipping method selected at checkout."},{"question":"What is your return policy?","answer":"Please see our Return Policy page for full details on returns and exchanges."},{"question":"How do I find my size?","answer":"Each product page lists measurements. Between sizes? Contact us below and we will help."},{"question":"What payment methods do you accept?","answer":"We accept the payment methods shown at checkout, including cash on delivery where available."}],"className":"saas-section"} /-->
+<!-- wp:saas/faq {"heading":"Frequently Asked Questions","items":[{"question":"How long does delivery take?","answer":"Delivery times depend on your location and the shipping method selected at checkout."},{"question":"What is your return policy?","answer":"Please see our Return Policy page for full details on returns and exchanges."},{"question":"How do I find my size?","answer":"Each product page lists measurements. Between sizes? Contact us below and we will help."},{"question":"What payment methods do you accept?","answer":"We accept the payment methods shown at checkout, including cash on delivery where available."}],"className":"saas-section is-style-faq-two-column"} /-->
 
-<!-- wp:saas/contact-form {"heading":"Contact Us","className":"saas-section-alt"} /-->
+<!-- wp:saas/contact-form {"heading":"Contact Us","className":"saas-section-alt is-style-contact-form-left"} /-->
 
 <!-- wp:saas/testimonials {"heading":"What Our Customers Say","className":"saas-section"} /-->
 

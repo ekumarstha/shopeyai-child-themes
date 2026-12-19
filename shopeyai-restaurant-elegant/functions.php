@@ -13,7 +13,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'SHOPEYAI_RESTAURANT_ELEGANT_VERSION', '1.0.2' );
+define( 'SHOPEYAI_RESTAURANT_ELEGANT_VERSION', '1.0.3' );
 
 /**
  * Enqueue parent base style + this child's design layer.

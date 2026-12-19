@@ -31,7 +31,9 @@ existing child theme `myecommercey-sports` (own repo).
 Design data comes from the Manager template packages
 (`ecommerce-saas-manager/templates/<id>/`): palette/fonts ->
 `theme.json`, `parts/` header/footer, homepage pattern,
-palette preview `screenshot.png`. Regenerate after editing a
+real demo screenshot `screenshot.png` (captured from the live
+demo into `assets/screenshots/`, see
+`tools/capture_screenshots.py`). Regenerate after editing a
 template package:
 
     python3 tools/generate.py

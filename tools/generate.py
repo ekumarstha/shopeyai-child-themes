@@ -21,7 +21,7 @@ import os
 import shutil
 import sys
 
-VERSION = "1.0.0"
+VERSION = "1.0.1"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TEMPLATES = sys.argv[1] if len(sys.argv) > 1 else os.path.join(
     ROOT, "..", "ecommerce-saas-manager", "templates"
@@ -42,8 +42,16 @@ def hex_rgb(h):
     return tuple(int(h[i : i + 2], 16) for i in (0, 2, 4))
 
 
-def screenshot(path, name, type_label, pal):
-    """Theme preview card in the template palette (1200x900)."""
+def screenshot(path, name, type_label, pal, slug=None):
+    """Real demo-store screenshot (1200x900) from
+    assets/screenshots/<slug>.png when captured (see
+    tools/capture_screenshots.py); palette placeholder only as
+    fallback when no capture exists."""
+    if slug:
+        real = os.path.join(ROOT, "assets", "screenshots", slug + ".png")
+        if os.path.isfile(real):
+            shutil.copyfile(real, path)
+            return
     from PIL import Image, ImageDraw, ImageFont
 
     W, H = 1200, 900
@@ -125,15 +133,15 @@ def main():
             "%s website-type child theme for Shopeyai stores (%s). "
             "Child theme of Shopeyai Storefront with this template's "
             "colors, fonts, header, footer and homepage pattern. "
-            "Preview the live demo at %s and select it in "
-            "Appearance > Themes.%s"
+            '<a href="%s" target="_blank" rel="noopener">View Demo</a> '
+            "and select it in Appearance > Themes.%s"
             % (type_label, name, demo, " Premium template." if premium else "")
         )
         with open(os.path.join(out, "style.css"), "w") as f:
             f.write(
                 "/*\n"
                 "Theme Name: %s\n"
-                "Theme URI: https://shopeyai.com/templates/\n"
+                "Theme URI: %s\n"
                 "Author: Shopeyai\n"
                 "Author URI: https://shopeyai.com/\n"
                 "Description: %s\n"
@@ -150,7 +158,7 @@ def main():
                 "/* Design layer lives in assets/css/%s.css (enqueued by\n"
                 "   functions.php after the parent Storefront styles).\n"
                 "   Bootstrap 5 CDN is loaded by the parent theme. */\n"
-                % (name, desc, VERSION, slug, tpl["website_type"], tid)
+                % (name, demo, desc, VERSION, slug, tpl["website_type"], tid)
             )
 
         theme_json = {
@@ -294,7 +302,7 @@ body.saas-template-%s a:hover {
                     "?>\n%s" % (name, slug, tpl["website_type"], name, demo, html)
                 )
 
-        screenshot(os.path.join(out, "screenshot.png"), name, type_label, pal)
+        screenshot(os.path.join(out, "screenshot.png"), name, type_label, pal, slug)
         rows.append((slug, name, type_label, demo, premium))
         print("generated", slug)
 
@@ -324,7 +332,9 @@ body.saas-template-%s a:hover {
         "Design data comes from the Manager template packages",
         "(`ecommerce-saas-manager/templates/<id>/`): palette/fonts ->",
         "`theme.json`, `parts/` header/footer, homepage pattern,",
-        "palette preview `screenshot.png`. Regenerate after editing a",
+        "real demo screenshot `screenshot.png` (captured from the live",
+        "demo into `assets/screenshots/`, see",
+        "`tools/capture_screenshots.py`). Regenerate after editing a",
         "template package:",
         "",
         "    python3 tools/generate.py",

@@ -1,0 +1,170 @@
+#!/usr/bin/env python3
+"""Capture real demo-store screenshots for the child themes.
+
+Each template demo (https://<template>.shopeyai.com/) is rendered
+headlessly at 1200x900 (WordPress theme screenshot size) and saved to
+assets/screenshots/<theme-slug>.png; tools/generate.py copies it to
+the theme's screenshot.png. Re-run after demo/header design changes,
+then regenerate + bump VERSION in generate.py.
+
+Requires playwright + chromium:
+    pip install playwright && python -m playwright install chromium
+Usage: python3 tools/capture_screenshots.py [slug ...]
+"""
+import os
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT = os.path.join(ROOT, "assets", "screenshots")
+UA = (
+    "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
+    "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+)
+
+
+def demo_url(slug):
+    tid = slug.replace("shopeyai-", "", 1)
+    return "https://" + tid.replace("-", "") + ".shopeyai.com/"
+
+
+def start_chain_proxy(raw):
+    """Local CONNECT/HTTP proxy forwarding to the env egress proxy
+    with preemptive basic auth. Returns the local port."""
+    import base64
+    import socket
+    import threading
+    from urllib.parse import urlparse
+
+    u = urlparse(raw)
+    auth = base64.b64encode(
+        ("%s:%s" % (u.username, u.password or "")).encode()
+    ).decode()
+    upstream = (socket.gethostbyname(u.hostname), u.port)
+
+    def relay(a, b):
+        try:
+            while True:
+                data = a.recv(65536)
+                if not data:
+                    break
+                b.sendall(data)
+        except OSError:
+            pass
+        finally:
+            for sock in (a, b):
+                try:
+                    sock.shutdown(socket.SHUT_RDWR)
+                except OSError:
+                    pass
+
+    def handle(client):
+        try:
+            data = b""
+            while b"\r\n\r\n" not in data:
+                chunk = client.recv(65536)
+                if not chunk:
+                    return
+                data += chunk
+            head, rest = data.split(b"\r\n\r\n", 1)
+            lines = [
+                line
+                for line in head.split(b"\r\n")
+                if not line.lower().startswith(b"proxy-authorization:")
+            ]
+            lines.append(("Proxy-Authorization: Basic " + auth).encode())
+            up = socket.create_connection(upstream, timeout=20)
+            up.sendall(b"\r\n".join(lines) + b"\r\n\r\n" + rest)
+            threading.Thread(target=relay, args=(client, up), daemon=True).start()
+            relay(up, client)
+        except OSError:
+            try:
+                client.close()
+            except OSError:
+                pass
+
+    srv = socket.socket()
+    srv.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+    srv.bind(("127.0.0.1", 0))
+    srv.listen(50)
+
+    def serve():
+        while True:
+            client, _ = srv.accept()
+            threading.Thread(target=handle, args=(client,), daemon=True).start()
+
+    threading.Thread(target=serve, daemon=True).start()
+    return srv.getsockname()[1]
+
+
+def main():
+    from playwright.sync_api import sync_playwright
+
+    slugs = sys.argv[1:] or sorted(
+        d
+        for d in os.listdir(ROOT)
+        if d.startswith("shopeyai-") and os.path.isdir(os.path.join(ROOT, d))
+    )
+    os.makedirs(OUT, exist_ok=True)
+    failures = []
+    # VM egress goes through an authenticated proxy (env) that
+    # Chromium cannot auth to directly, so chain a tiny local proxy
+    # that adds the Proxy-Authorization header preemptively.
+    proxy = None
+    raw = os.environ.get("https_proxy") or os.environ.get("HTTPS_PROXY")
+    if raw:
+        proxy = {"server": "http://127.0.0.1:%d" % start_chain_proxy(raw)}
+    with sync_playwright() as pw:
+        browser = pw.chromium.launch(args=["--no-sandbox"], proxy=proxy)
+        ctx = browser.new_context(
+            viewport={"width": 1200, "height": 900},
+            device_scale_factor=1,
+            user_agent=UA,
+            ignore_https_errors=True,  # egress proxy TLS interception
+        )
+        page = ctx.new_page()
+        for slug in slugs:
+            url = demo_url(slug)
+            path = os.path.join(OUT, slug + ".png")
+            try:
+                resp = None
+                for attempt in range(3):
+                    try:
+                        resp = page.goto(url, wait_until="commit", timeout=60000)
+                        break
+                    except Exception:
+                        if attempt == 2:
+                            raise
+                        page.wait_for_timeout(5000)
+                try:
+                    page.wait_for_load_state("domcontentloaded", timeout=30000)
+                except Exception:
+                    pass
+                page.wait_for_timeout(4000)
+                try:
+                    page.wait_for_load_state("networkidle", timeout=8000)
+                except Exception:
+                    pass  # analytics/long-poll keeps network busy
+                page.wait_for_timeout(1000)
+                title = page.title()
+                body = page.inner_text("body")[:400].replace("\n", " ")
+                page.screenshot(path=path)
+                size = os.path.getsize(path)
+                print(
+                    "%s %s status=%s bytes=%d title=%r"
+                    % (slug, url, resp.status if resp else "?", size, title)
+                )
+                print("   body:", body[:160])
+                if not resp or resp.status >= 400 or size < 20000:
+                    failures.append(slug)
+            except Exception as exc:  # keep capturing the rest
+                print(slug, url, "FAILED", exc)
+                failures.append(slug)
+        browser.close()
+    if failures:
+        print("FAILURES:", ", ".join(failures))
+        sys.exit(1)
+    print("captured:", len(slugs))
+
+
+if __name__ == "__main__":
+    main()

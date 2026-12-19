@@ -26,9 +26,9 @@
 </div>
 <!-- /wp:group -->
 
-<!-- wp:saas/faq {"heading":"Frequently Asked Questions","items":[{"question":"How long does delivery take?","answer":"Delivery times depend on your location and the shipping method selected at checkout."},{"question":"What is your return policy?","answer":"Eligible items can be returned within 30 days under our Return Policy."},{"question":"Do outdoor items have warranty?","answer":"Warranty details are listed on each product page."},{"question":"How can I contact you?","answer":"Use the contact form below and we will reply as soon as we can."}],"className":"saas-section is-style-faq-cards"} /-->
+<!-- wp:saas/faq {"heading":"Frequently Asked Questions","items":[{"question":"How long does delivery take?","answer":"Delivery times depend on your location and the shipping method selected at checkout."},{"question":"What is your return policy?","answer":"Eligible items can be returned within 30 days under our Return Policy."},{"question":"Do outdoor items have warranty?","answer":"Warranty details are listed on each product page."},{"question":"How can I contact you?","answer":"Use the contact form below and we will reply as soon as we can."}],"className":"saas-section is-style-faq-boxed"} /-->
 
-<!-- wp:saas/contact-form {"heading":"Contact Us","className":"saas-section-alt is-style-contact-info-top"} /-->
+<!-- wp:saas/contact-form {"heading":"Contact Us","className":"saas-section-alt is-style-contact-info-left"} /-->
 
 <!-- wp:saas/testimonials {"heading":"What Our Customers Say","className":"saas-section"} /-->
 

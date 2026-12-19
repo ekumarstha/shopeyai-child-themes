@@ -21,7 +21,7 @@ import os
 import shutil
 import sys
 
-VERSION = "1.0.5"
+VERSION = "1.0.6"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TEMPLATES = sys.argv[1] if len(sys.argv) > 1 else os.path.join(
     ROOT, "..", "ecommerce-saas-manager", "templates"

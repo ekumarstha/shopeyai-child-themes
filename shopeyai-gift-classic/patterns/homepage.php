@@ -25,7 +25,7 @@
 
 <!-- wp:saas/category-grid {"variant":"circle","heading":"Shop by Category","desktopColumns":4,"tabletColumns":3,"mobileColumns":2,"hideEmpty":true,"className":"saas-section"} /-->
 
-<!-- wp:saas/faq {"heading":"Frequently Asked Questions","items":[{"question":"Can you include a gift message?","answer":"Yes — add your message in the order notes and we will include a handwritten card."},{"question":"Is gift wrapping available?","answer":"Most items ship in gift-ready packaging; wrapping options appear at checkout."},{"question":"How fast can you deliver?","answer":"Delivery options and timing are shown at checkout; order early for special dates."},{"question":"What is your return policy?","answer":"Eligible items can be returned within 30 days under our Return Policy."}],"className":"saas-section-alt is-style-faq-cards"} /-->
+<!-- wp:saas/faq {"heading":"Frequently Asked Questions","items":[{"question":"Can you include a gift message?","answer":"Yes — add your message in the order notes and we will include a handwritten card."},{"question":"Is gift wrapping available?","answer":"Most items ship in gift-ready packaging; wrapping options appear at checkout."},{"question":"How fast can you deliver?","answer":"Delivery options and timing are shown at checkout; order early for special dates."},{"question":"What is your return policy?","answer":"Eligible items can be returned within 30 days under our Return Policy."}],"className":"saas-section-alt is-style-faq-boxed"} /-->
 
 <!-- wp:saas/contact-form {"heading":"Contact Us","className":"saas-section is-style-contact-info-top"} /-->
 

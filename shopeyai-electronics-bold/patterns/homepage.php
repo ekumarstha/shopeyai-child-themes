@@ -26,9 +26,9 @@
 </div>
 <!-- /wp:group -->
 
-<!-- wp:saas/faq {"heading":"Frequently Asked Questions","items":[{"question":"Do products come with warranty?","answer":"Yes — every product includes the manufacturer warranty shown on its page, and we help with claims."},{"question":"How fast is delivery?","answer":"Orders ship within 1-3 business days; delivery options and timing are shown at checkout."},{"question":"Can I return an opened item?","answer":"Eligible items can be returned within 30 days under our Return Policy."},{"question":"How can I contact you?","answer":"Use the contact form below and we will reply as soon as we can."}],"className":"saas-section is-style-faq-boxed"} /-->
+<!-- wp:saas/faq {"heading":"Frequently Asked Questions","items":[{"question":"Do products come with warranty?","answer":"Yes — every product includes the manufacturer warranty shown on its page, and we help with claims."},{"question":"How fast is delivery?","answer":"Orders ship within 1-3 business days; delivery options and timing are shown at checkout."},{"question":"Can I return an opened item?","answer":"Eligible items can be returned within 30 days under our Return Policy."},{"question":"How can I contact you?","answer":"Use the contact form below and we will reply as soon as we can."}],"className":"saas-section is-style-faq-two-column"} /-->
 
-<!-- wp:saas/contact-form {"heading":"Contact Us","className":"saas-section-alt is-style-contact-info-left"} /-->
+<!-- wp:saas/contact-form {"heading":"Contact Us","className":"saas-section-alt is-style-contact-centered"} /-->
 
 <!-- wp:saas/testimonials {"heading":"What Our Customers Say","className":"saas-section"} /-->
 

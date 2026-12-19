@@ -26,9 +26,9 @@
 </div>
 <!-- /wp:group -->
 
-<!-- wp:saas/faq {"heading":"Frequently Asked Questions","items":[{"question":"How do I check part fitment?","answer":"Product pages list compatible models; contact us below with your year/make/model for help."},{"question":"What warranty do parts include?","answer":"Warranty details are listed on each product page."},{"question":"Can I return a wrong part?","answer":"Unused parts can be returned within 30 days under our Return Policy."},{"question":"How fast is delivery?","answer":"Orders ship within 1-3 business days; delivery options are shown at checkout."}],"className":"saas-section is-style-faq-two-column"} /-->
+<!-- wp:saas/faq {"heading":"Frequently Asked Questions","items":[{"question":"How do I check part fitment?","answer":"Product pages list compatible models; contact us below with your year/make/model for help."},{"question":"What warranty do parts include?","answer":"Warranty details are listed on each product page."},{"question":"Can I return a wrong part?","answer":"Unused parts can be returned within 30 days under our Return Policy."},{"question":"How fast is delivery?","answer":"Orders ship within 1-3 business days; delivery options are shown at checkout."}],"className":"saas-section is-style-faq-minimal"} /-->
 
-<!-- wp:saas/contact-form {"heading":"Contact Us","className":"saas-section-alt is-style-contact-form-left"} /-->
+<!-- wp:saas/contact-form {"heading":"Contact Us","className":"saas-section-alt is-style-contact-info-left"} /-->
 
 <!-- wp:saas/testimonials {"heading":"What Our Customers Say","className":"saas-section"} /-->
 

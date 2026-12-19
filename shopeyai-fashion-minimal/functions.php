@@ -13,7 +13,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'SHOPEYAI_FASHION_MINIMAL_VERSION', '1.0.5' );
+define( 'SHOPEYAI_FASHION_MINIMAL_VERSION', '1.0.6' );
 
 /**
  * Enqueue parent base style + this child's design layer.

@@ -25,9 +25,9 @@
 
 <!-- wp:saas/category-grid {"variant":"classic","heading":"Shop by Category","desktopColumns":4,"tabletColumns":3,"mobileColumns":2,"hideEmpty":true,"className":"saas-section"} /-->
 
-<!-- wp:saas/faq {"heading":"Frequently Asked Questions","items":[{"question":"Are supplements third-party tested?","answer":"Product pages list testing and certifications where available."},{"question":"How long does delivery take?","answer":"Delivery times depend on your location and the shipping method selected at checkout."},{"question":"Can I return opened supplements?","answer":"For safety, opened consumables cannot be returned; unopened items follow our Return Policy."},{"question":"How can I contact you?","answer":"Use the contact form below and we will reply as soon as we can."}],"className":"saas-section-alt is-style-faq-minimal"} /-->
+<!-- wp:saas/faq {"heading":"Frequently Asked Questions","items":[{"question":"Are supplements third-party tested?","answer":"Product pages list testing and certifications where available."},{"question":"How long does delivery take?","answer":"Delivery times depend on your location and the shipping method selected at checkout."},{"question":"Can I return opened supplements?","answer":"For safety, opened consumables cannot be returned; unopened items follow our Return Policy."},{"question":"How can I contact you?","answer":"Use the contact form below and we will reply as soon as we can."}],"className":"saas-section-alt is-style-faq-cards"} /-->
 
-<!-- wp:saas/contact-form {"heading":"Contact Us","className":"saas-section is-style-contact-centered"} /-->
+<!-- wp:saas/contact-form {"heading":"Contact Us","className":"saas-section is-style-contact-info-left"} /-->
 
 <!-- wp:saas/testimonials {"heading":"What Our Customers Say","className":"saas-section"} /-->
 

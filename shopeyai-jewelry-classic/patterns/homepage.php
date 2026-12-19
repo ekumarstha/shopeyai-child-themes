@@ -25,9 +25,9 @@
 
 <!-- wp:saas/category-grid {"variant":"classic","heading":"Shop by Category","desktopColumns":4,"tabletColumns":3,"mobileColumns":2,"hideEmpty":true,"className":"saas-section"} /-->
 
-<!-- wp:saas/faq {"heading":"Frequently Asked Questions","items":[{"question":"Is gift packaging included?","answer":"Yes — every order arrives in gift-ready packaging at no extra cost."},{"question":"How do I find my ring size?","answer":"Each ring page includes a size guide; contact us below if you need help."},{"question":"Can I return or exchange?","answer":"Eligible items can be returned or exchanged within 30 days under our Return Policy."},{"question":"Is there a warranty?","answer":"Jewelry and watches include the warranty stated on the product page."}],"className":"saas-section-alt is-style-faq-cards"} /-->
+<!-- wp:saas/faq {"heading":"Frequently Asked Questions","items":[{"question":"Is gift packaging included?","answer":"Yes — every order arrives in gift-ready packaging at no extra cost."},{"question":"How do I find my ring size?","answer":"Each ring page includes a size guide; contact us below if you need help."},{"question":"Can I return or exchange?","answer":"Eligible items can be returned or exchanged within 30 days under our Return Policy."},{"question":"Is there a warranty?","answer":"Jewelry and watches include the warranty stated on the product page."}],"className":"saas-section-alt is-style-faq-boxed"} /-->
 
-<!-- wp:saas/contact-form {"heading":"Contact Us","className":"saas-section is-style-contact-info-top"} /-->
+<!-- wp:saas/contact-form {"heading":"Contact Us","className":"saas-section is-style-contact-info-left"} /-->
 
 <!-- wp:saas/testimonials {"heading":"What Our Customers Say","className":"saas-section"} /-->
 

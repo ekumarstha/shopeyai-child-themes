@@ -28,9 +28,9 @@
 </div>
 <!-- /wp:group -->
 
-<!-- wp:saas/faq {"heading":"Frequently Asked Questions","items":[{"question":"Do you deliver and assemble?","answer":"Delivery options are shown at checkout; assembly is available on selected items."},{"question":"What if furniture arrives damaged?","answer":"Contact us within 7 days with photos and we will repair, replace or refund."},{"question":"Can I return furniture?","answer":"Eligible items can be returned within 30 days under our Return Policy."},{"question":"How long does delivery take?","answer":"In-stock furniture usually arrives within 5-10 business days."}],"className":"saas-section-alt is-style-faq-two-column"} /-->
+<!-- wp:saas/faq {"heading":"Frequently Asked Questions","items":[{"question":"Do you deliver and assemble?","answer":"Delivery options are shown at checkout; assembly is available on selected items."},{"question":"What if furniture arrives damaged?","answer":"Contact us within 7 days with photos and we will repair, replace or refund."},{"question":"Can I return furniture?","answer":"Eligible items can be returned within 30 days under our Return Policy."},{"question":"How long does delivery take?","answer":"In-stock furniture usually arrives within 5-10 business days."}],"className":"saas-section-alt is-style-faq-minimal"} /-->
 
-<!-- wp:saas/contact-form {"heading":"Contact Us","className":"saas-section is-style-contact-form-left"} /-->
+<!-- wp:saas/contact-form {"heading":"Contact Us","className":"saas-section is-style-contact-info-top"} /-->
 
 <!-- wp:saas/testimonials {"heading":"What Our Customers Say","className":"saas-section"} /-->
 

@@ -26,9 +26,9 @@
 </div>
 <!-- /wp:group -->
 
-<!-- wp:saas/faq {"heading":"Frequently Asked Questions","items":[{"question":"Can you include a gift message?","answer":"Yes — add your message in the order notes and we will include a handwritten card."},{"question":"Is gift wrapping available?","answer":"Most items ship in gift-ready packaging; wrapping options appear at checkout."},{"question":"How fast can you deliver?","answer":"Delivery options and timing are shown at checkout; order early for special dates."},{"question":"What is your return policy?","answer":"Eligible items can be returned within 30 days under our Return Policy."}],"className":"saas-section is-style-faq-minimal"} /-->
+<!-- wp:saas/faq {"heading":"Frequently Asked Questions","items":[{"question":"Can you include a gift message?","answer":"Yes — add your message in the order notes and we will include a handwritten card."},{"question":"Is gift wrapping available?","answer":"Most items ship in gift-ready packaging; wrapping options appear at checkout."},{"question":"How fast can you deliver?","answer":"Delivery options and timing are shown at checkout; order early for special dates."},{"question":"What is your return policy?","answer":"Eligible items can be returned within 30 days under our Return Policy."}],"className":"saas-section is-style-faq-cards"} /-->
 
-<!-- wp:saas/contact-form {"heading":"Contact Us","className":"saas-section-alt is-style-contact-centered"} /-->
+<!-- wp:saas/contact-form {"heading":"Contact Us","className":"saas-section-alt is-style-contact-form-left"} /-->
 
 <!-- wp:saas/testimonials {"heading":"What Our Customers Say","className":"saas-section"} /-->
 

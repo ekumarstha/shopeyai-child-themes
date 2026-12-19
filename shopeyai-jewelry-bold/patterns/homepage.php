@@ -26,7 +26,7 @@
 </div>
 <!-- /wp:group -->
 
-<!-- wp:saas/faq {"heading":"Frequently Asked Questions","items":[{"question":"Is gift packaging included?","answer":"Yes — every order arrives in gift-ready packaging at no extra cost."},{"question":"How do I find my ring size?","answer":"Each ring page includes a size guide; contact us below if you need help."},{"question":"Can I return or exchange?","answer":"Eligible items can be returned or exchanged within 30 days under our Return Policy."},{"question":"Is there a warranty?","answer":"Jewelry and watches include the warranty stated on the product page."}],"className":"saas-section is-style-faq-minimal"} /-->
+<!-- wp:saas/faq {"heading":"Frequently Asked Questions","items":[{"question":"Is gift packaging included?","answer":"Yes — every order arrives in gift-ready packaging at no extra cost."},{"question":"How do I find my ring size?","answer":"Each ring page includes a size guide; contact us below if you need help."},{"question":"Can I return or exchange?","answer":"Eligible items can be returned or exchanged within 30 days under our Return Policy."},{"question":"Is there a warranty?","answer":"Jewelry and watches include the warranty stated on the product page."}],"className":"saas-section is-style-faq-cards"} /-->
 
 <!-- wp:saas/contact-form {"heading":"Contact Us","className":"saas-section-alt is-style-contact-centered"} /-->
 

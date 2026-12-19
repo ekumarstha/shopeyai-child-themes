@@ -25,9 +25,9 @@
 
 <!-- wp:saas/category-grid {"variant":"overlay","heading":"Shop by Category","desktopColumns":4,"tabletColumns":3,"mobileColumns":2,"hideEmpty":true,"className":"saas-section"} /-->
 
-<!-- wp:saas/faq {"heading":"Frequently Asked Questions","items":[{"question":"How do I receive my download?","answer":"Download links appear right after checkout and are also emailed to you."},{"question":"Do I get future updates?","answer":"Yes — updates to products you own are free and available from your account."},{"question":"What license do I get?","answer":"Each product page states its license. Contact us if you need an extended license."},{"question":"What is your refund policy?","answer":"Please see our Refund Policy page for full details."}],"className":"saas-section-alt is-style-faq-cards"} /-->
+<!-- wp:saas/faq {"heading":"Frequently Asked Questions","items":[{"question":"How do I receive my download?","answer":"Download links appear right after checkout and are also emailed to you."},{"question":"Do I get future updates?","answer":"Yes — updates to products you own are free and available from your account."},{"question":"What license do I get?","answer":"Each product page states its license. Contact us if you need an extended license."},{"question":"What is your refund policy?","answer":"Please see our Refund Policy page for full details."}],"className":"saas-section-alt is-style-faq-boxed"} /-->
 
-<!-- wp:saas/contact-form {"heading":"Contact Us","className":"saas-section is-style-contact-info-top"} /-->
+<!-- wp:saas/contact-form {"heading":"Contact Us","className":"saas-section is-style-contact-centered"} /-->
 
 <!-- wp:saas/testimonials {"heading":"What Our Customers Say","className":"saas-section"} /-->
 

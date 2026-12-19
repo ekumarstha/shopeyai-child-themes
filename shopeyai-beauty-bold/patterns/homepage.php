@@ -26,9 +26,9 @@
 </div>
 <!-- /wp:group -->
 
-<!-- wp:saas/faq {"heading":"Frequently Asked Questions","items":[{"question":"Are your products cruelty-free?","answer":"Most of our range is cruelty-free; each product page lists its certifications."},{"question":"How do I choose my shade?","answer":"Product pages include shade guides, and our team can help via the contact form below."},{"question":"What is your return policy?","answer":"Unopened items can be returned within 30 days under our Return Policy."},{"question":"How long does delivery take?","answer":"Delivery times depend on your location and the shipping method selected at checkout."}],"className":"saas-section is-style-faq-two-column"} /-->
+<!-- wp:saas/faq {"heading":"Frequently Asked Questions","items":[{"question":"Are your products cruelty-free?","answer":"Most of our range is cruelty-free; each product page lists its certifications."},{"question":"How do I choose my shade?","answer":"Product pages include shade guides, and our team can help via the contact form below."},{"question":"What is your return policy?","answer":"Unopened items can be returned within 30 days under our Return Policy."},{"question":"How long does delivery take?","answer":"Delivery times depend on your location and the shipping method selected at checkout."}],"className":"saas-section is-style-faq-minimal"} /-->
 
-<!-- wp:saas/contact-form {"heading":"Contact Us","className":"saas-section-alt is-style-contact-form-left"} /-->
+<!-- wp:saas/contact-form {"heading":"Contact Us","className":"saas-section-alt is-style-contact-centered"} /-->
 
 <!-- wp:saas/testimonials {"heading":"What Our Customers Say","className":"saas-section"} /-->
 

@@ -28,7 +28,7 @@
 </div>
 <!-- /wp:group -->
 
-<!-- wp:saas/faq {"heading":"Frequently Asked Questions","items":[{"question":"Do you sell ebooks?","answer":"Selected titles are available digitally; format options are shown on the product page."},{"question":"How fast is delivery?","answer":"Orders ship within 1-3 business days; delivery options are shown at checkout."},{"question":"Can I return a book?","answer":"Eligible items can be returned within 30 days under our Return Policy."},{"question":"How can I contact you?","answer":"Use the contact form below and we will reply as soon as we can."}],"className":"saas-section-alt is-style-faq-minimal"} /-->
+<!-- wp:saas/faq {"heading":"Frequently Asked Questions","items":[{"question":"Do you sell ebooks?","answer":"Selected titles are available digitally; format options are shown on the product page."},{"question":"How fast is delivery?","answer":"Orders ship within 1-3 business days; delivery options are shown at checkout."},{"question":"Can I return a book?","answer":"Eligible items can be returned within 30 days under our Return Policy."},{"question":"How can I contact you?","answer":"Use the contact form below and we will reply as soon as we can."}],"className":"saas-section-alt is-style-faq-cards"} /-->
 
 <!-- wp:saas/contact-form {"heading":"Contact Us","className":"saas-section is-style-contact-centered"} /-->
 

@@ -25,9 +25,9 @@
 
 <!-- wp:saas/category-grid {"variant":"overlay","heading":"Shop by Category","desktopColumns":4,"tabletColumns":3,"mobileColumns":2,"hideEmpty":true,"className":"saas-section"} /-->
 
-<!-- wp:saas/faq {"heading":"Frequently Asked Questions","items":[{"question":"Do you offer team orders?","answer":"Yes — team uniforms and custom gear with names, numbers and logos. Contact us for team pricing."},{"question":"How long does delivery take?","answer":"In-stock gear ships within 1-3 business days. Custom team orders take a little longer; we confirm timing before production."},{"question":"Can I return or exchange sizes?","answer":"Eligible non-custom items can be returned within 30 days under our Return Policy."},{"question":"How do I choose sizes?","answer":"Check the size options on each product page, or contact us and we will help with team sizing."}],"className":"saas-section-alt is-style-faq-minimal"} /-->
+<!-- wp:saas/faq {"heading":"Frequently Asked Questions","items":[{"question":"Do you offer team orders?","answer":"Yes — team uniforms and custom gear with names, numbers and logos. Contact us for team pricing."},{"question":"How long does delivery take?","answer":"In-stock gear ships within 1-3 business days. Custom team orders take a little longer; we confirm timing before production."},{"question":"Can I return or exchange sizes?","answer":"Eligible non-custom items can be returned within 30 days under our Return Policy."},{"question":"How do I choose sizes?","answer":"Check the size options on each product page, or contact us and we will help with team sizing."}],"className":"saas-section-alt is-style-faq-cards"} /-->
 
-<!-- wp:saas/contact-form {"heading":"Contact Us","className":"saas-section is-style-contact-centered"} /-->
+<!-- wp:saas/contact-form {"heading":"Contact Us","className":"saas-section is-style-contact-info-left"} /-->
 
 <!-- wp:saas/testimonials {"heading":"What Our Customers Say","className":"saas-section"} /-->
 

@@ -28,9 +28,9 @@
 </div>
 <!-- /wp:group -->
 
-<!-- wp:saas/faq {"heading":"Frequently Asked Questions","items":[{"question":"How fast is delivery?","answer":"Orders ship within 1-3 business days; delivery options are shown at checkout."},{"question":"Can I set up repeat orders?","answer":"Contact us below and we will help arrange regular deliveries of food and litter."},{"question":"What is your return policy?","answer":"Unopened items can be returned within 30 days under our Return Policy."},{"question":"How can I contact you?","answer":"Use the contact form below and we will reply as soon as we can."}],"className":"saas-section-alt is-style-faq-minimal"} /-->
+<!-- wp:saas/faq {"heading":"Frequently Asked Questions","items":[{"question":"How fast is delivery?","answer":"Orders ship within 1-3 business days; delivery options are shown at checkout."},{"question":"Can I set up repeat orders?","answer":"Contact us below and we will help arrange regular deliveries of food and litter."},{"question":"What is your return policy?","answer":"Unopened items can be returned within 30 days under our Return Policy."},{"question":"How can I contact you?","answer":"Use the contact form below and we will reply as soon as we can."}],"className":"saas-section-alt is-style-faq-cards"} /-->
 
-<!-- wp:saas/contact-form {"heading":"Contact Us","className":"saas-section is-style-contact-centered"} /-->
+<!-- wp:saas/contact-form {"heading":"Contact Us","className":"saas-section is-style-contact-info-top"} /-->
 
 <!-- wp:saas/testimonials {"heading":"What Our Customers Say","className":"saas-section"} /-->
 

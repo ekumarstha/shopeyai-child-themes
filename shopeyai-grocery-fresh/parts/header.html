@@ -1,15 +1,40 @@
-<!-- wp:saas/announcement-bar {"text":"Fresh today — free local delivery on orders over $35"} /-->
+<!-- wp:saas/announcement-bar {"text":"Fresh today — free local delivery on orders over $35","backgroundColor":"secondary","textColor":"background","align":"full"} /-->
 
-<!-- wp:group {"align":"full","className":"saas-site-header","layout":{"type":"flex","justifyContent":"space-between","flexWrap":"wrap"}} -->
-<div class="wp-block-group alignfull saas-site-header"><!-- wp:site-logo {"width":140} /-->
+<!-- wp:group {"align":"full","className":"saas-site-header is-style-header-50","style":{"spacing":{"padding":{"top":"var:preset|spacing|40","bottom":"var:preset|spacing|40"}}},"backgroundColor":"background","layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull saas-site-header is-style-header-50 has-background-background-color has-background" style="padding-top:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40)"><!-- wp:group {"align":"wide","className":"saas-header-main","layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between","verticalAlignment":"center"}} -->
+<div class="wp-block-group alignwide saas-header-main"><!-- wp:group {"className":"saas-header-brand","layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"center"}} -->
+<div class="wp-block-group saas-header-brand"><!-- wp:site-logo {"width":56} /-->
 
-<!-- wp:site-title /-->
+<!-- wp:group {"className":"saas-header-brand-text","layout":{"type":"constrained"}} -->
+<div class="wp-block-group saas-header-brand-text"><!-- wp:site-title {"level":0} /--></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
 
-<!-- wp:navigation {"layout":{"type":"flex","justifyContent":"center"}} /-->
+<!-- wp:group {"className":"saas-header-search","layout":{"type":"constrained"}} -->
+<div class="wp-block-group saas-header-search"><!-- wp:saas/product-search {"variant":"pill","placeholder":"Search for products, brands...","buttonText":""} /--></div>
+<!-- /wp:group -->
 
-<!-- wp:saas/account-icon {"showLabel":false,"label":"Account","loginLabel":"Account"} /-->
+<!-- wp:group {"className":"saas-header-actions","layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"center"}} -->
+<div class="wp-block-group saas-header-actions"><!-- wp:saas/account-icon {"showLabel":true,"label":"Account","loginLabel":"Account"} /-->
 
-<!-- wp:saas/cart-icon {"showLabel":false} /-->
+<!-- wp:saas/wishlist-icon {"showLabel":true} /-->
 
-<!-- wp:search {"label":"Search products","showLabel":false,"placeholder":"Search products"} /--></div>
+<!-- wp:saas/cart-icon {"showLabel":true} /--></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"wide","className":"saas-header-social","layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"right"}} -->
+<div class="wp-block-group alignwide saas-header-social"><!-- wp:saas/social-links {"title":""} /--></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"wide","className":"saas-header-menu","layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"center","verticalAlignment":"center"}} -->
+<div class="wp-block-group alignwide saas-header-menu"><!-- wp:navigation {"overlayMenu":"mobile","layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"center","verticalAlignment":"center"}} -->
+<!-- wp:navigation-link {"label":"Home","url":"/"} /-->
+<!-- wp:navigation-link {"label":"Shop","url":"/shop/"} /-->
+<!-- wp:navigation-link {"label":"Categories","url":"/product-categories/"} /-->
+<!-- wp:navigation-link {"label":"New Arrivals","url":"/shop/?orderby=date"} /-->
+<!-- wp:navigation-link {"label":"Best Sellers","url":"/shop/"} /-->
+<!-- wp:navigation-link {"label":"Sale","url":"/shop/?on_sale=1","className":"saas-menu-sale"} /-->
+<!-- /wp:navigation --></div>
+<!-- /wp:group --></div>
 <!-- /wp:group -->

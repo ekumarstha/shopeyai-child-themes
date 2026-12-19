@@ -15,13 +15,34 @@ repo) and is skipped here.
 Usage: python3 tools/generate.py [path-to-manager-templates-dir]
 Re-running regenerates every theme folder in place (version stays as
 set below; bump VERSION when shipping changes).
+
+Header designs (Phase 2B): every template gets one of the 50
+Storefront header designs (header-01..header-50, CSS in the parent
+theme scoped .is-style-header-XX). Assignment: t = global template
+index in catalog type order below (j = catalog/registry order
+within the type), header_index = (t * 7) % 50, slug
+header-(index+1). The Manager template manifest records the same
+slug as header_style. Header parts are normalized to the full
+Storefront structure (announcement text preserved from the
+template package; brand | search pill | account/wishlist/cart,
+social row, menu row; no tagline) carrying the assigned class, so
+regeneration never loses the design or reintroduces the old
+simple header. Sports Modern (myecommercey-sports repo) is t=12
+-> header-35 and is applied in that repo.
+
+Screenshots: real demo captures in assets/screenshots/<slug>.png
+(tools/capture_screenshots.py, all 45 demos) are copied to each
+theme's screenshot.png. Missing captures fall back to a palette
+placeholder AND are reported; set SHOPEYAI_REQUIRE_REAL_SCREENSHOTS=1
+to fail generation until every capture exists (no placeholders).
 """
 import json
 import os
+import re
 import shutil
 import sys
 
-VERSION = "1.0.6"
+VERSION = "1.0.7"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TEMPLATES = sys.argv[1] if len(sys.argv) > 1 else os.path.join(
     ROOT, "..", "ecommerce-saas-manager", "templates"
@@ -44,6 +65,92 @@ TYPE_LABELS = {
     "book": "Book Store",
     "auto-parts": "Auto Parts",
 }
+
+# Catalog type order for the header-design assignment (Phase 2B).
+TYPE_ORDER = [
+    "general", "fashion", "grocery", "digital", "sports",
+    "electronics", "beauty", "jewelry", "furniture", "pet-supplies",
+    "health-wellness", "gift", "home-garden", "book", "auto-parts",
+]
+
+
+def header_assignments(registry):
+    """template id -> header-XX slug. t = index in catalog type
+    order (registry order within each type); (t * 7) % 50 spreads
+    the 45 templates over distinct designs."""
+    ordered = sorted(
+        enumerate(registry["templates"]),
+        key=lambda pair: (
+            TYPE_ORDER.index(pair[1]["website_type"])
+            if pair[1]["website_type"] in TYPE_ORDER else len(TYPE_ORDER),
+            pair[0],
+        ),
+    )
+    return {
+        tpl["id"]: "header-%02d" % ((t * 7) % 50 + 1)
+        for t, (_i, tpl) in enumerate(ordered)
+    }
+
+
+# Canonical full header structure (mirrors Storefront
+# parts/header.html). {announcement} keeps the template package's
+# announcement text; {header} is the assigned design class.
+HEADER_TEMPLATE = """<!-- wp:saas/announcement-bar {"text":"{announcement}","backgroundColor":"secondary","textColor":"background","align":"full"} /-->
+
+<!-- wp:group {"align":"full","className":"saas-site-header is-style-{header}","style":{"spacing":{"padding":{"top":"var:preset|spacing|40","bottom":"var:preset|spacing|40"}}},"backgroundColor":"background","layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull saas-site-header is-style-{header} has-background-background-color has-background" style="padding-top:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40)"><!-- wp:group {"align":"wide","className":"saas-header-main","layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between","verticalAlignment":"center"}} -->
+<div class="wp-block-group alignwide saas-header-main"><!-- wp:group {"className":"saas-header-brand","layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"center"}} -->
+<div class="wp-block-group saas-header-brand"><!-- wp:site-logo {"width":56} /-->
+
+<!-- wp:group {"className":"saas-header-brand-text","layout":{"type":"constrained"}} -->
+<div class="wp-block-group saas-header-brand-text"><!-- wp:site-title {"level":0} /--></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"saas-header-search","layout":{"type":"constrained"}} -->
+<div class="wp-block-group saas-header-search"><!-- wp:saas/product-search {"variant":"pill","placeholder":"Search for products, brands...","buttonText":""} /--></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"saas-header-actions","layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"center"}} -->
+<div class="wp-block-group saas-header-actions"><!-- wp:saas/account-icon {"showLabel":true,"label":"Account","loginLabel":"Account"} /-->
+
+<!-- wp:saas/wishlist-icon {"showLabel":true} /-->
+
+<!-- wp:saas/cart-icon {"showLabel":true} /--></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"wide","className":"saas-header-social","layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"right"}} -->
+<div class="wp-block-group alignwide saas-header-social"><!-- wp:saas/social-links {"title":""} /--></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"wide","className":"saas-header-menu","layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"center","verticalAlignment":"center"}} -->
+<div class="wp-block-group alignwide saas-header-menu"><!-- wp:navigation {"overlayMenu":"mobile","layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"center","verticalAlignment":"center"}} -->
+<!-- wp:navigation-link {"label":"Home","url":"/"} /-->
+<!-- wp:navigation-link {"label":"Shop","url":"/shop/"} /-->
+<!-- wp:navigation-link {"label":"Categories","url":"/product-categories/"} /-->
+<!-- wp:navigation-link {"label":"New Arrivals","url":"/shop/?orderby=date"} /-->
+<!-- wp:navigation-link {"label":"Best Sellers","url":"/shop/"} /-->
+<!-- wp:navigation-link {"label":"Sale","url":"/shop/?on_sale=1","className":"saas-menu-sale"} /-->
+<!-- /wp:navigation --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+"""
+
+
+def render_header(source_html, header_slug):
+    """Normalized header part: full structure + assigned design
+    class, announcement text preserved from the source part."""
+    text = "Free shipping on qualifying orders"
+    match = re.search(r'announcement-bar\s+(\{.*?\})\s*/-->', source_html or "")
+    if match:
+        try:
+            text = json.loads(match.group(1)).get("text") or text
+        except ValueError:
+            pass
+    return HEADER_TEMPLATE.replace(
+        "{announcement}", json.dumps(text, ensure_ascii=False)[1:-1]
+    ).replace("{header}", header_slug)
 
 
 def hex_rgb(h):
@@ -114,7 +221,9 @@ def php_string(s):
 
 def main():
     registry = json.load(open(os.path.join(TEMPLATES, "registry.json")))
+    headers = header_assignments(registry)
     rows = []
+    placeholders = []
     for tpl in registry["templates"]:
         tid = tpl["id"]
         if tid in SKIP:
@@ -289,10 +398,15 @@ body.saas-template-%s a:hover {
                 % (name, tid, tid, tid, tid, tid, tid)
             )
 
-        for part in ("header", "footer"):
-            src = os.path.join(pkg, "parts", part + ".html")
-            if os.path.isfile(src):
-                shutil.copyfile(src, os.path.join(out, "parts", part + ".html"))
+        # Header: normalized full structure + assigned design class
+        # (announcement text preserved); footer copied as packaged.
+        header_src = os.path.join(pkg, "parts", "header.html")
+        source_html = open(header_src).read() if os.path.isfile(header_src) else ""
+        with open(os.path.join(out, "parts", "header.html"), "w") as f:
+            f.write(render_header(source_html, headers[tid]))
+        footer_src = os.path.join(pkg, "parts", "footer.html")
+        if os.path.isfile(footer_src):
+            shutil.copyfile(footer_src, os.path.join(out, "parts", "footer.html"))
 
         # Homepage pattern from the template package (placeholder
         # business name becomes the store's own site title text).
@@ -311,9 +425,11 @@ body.saas-template-%s a:hover {
                     "?>\n%s" % (name, slug, tpl["website_type"], name, demo, html)
                 )
 
+        if not os.path.isfile(os.path.join(ROOT, "assets", "screenshots", slug + ".png")):
+            placeholders.append(slug)
         screenshot(os.path.join(out, "screenshot.png"), name, type_label, pal, slug)
-        rows.append((slug, name, type_label, demo, premium))
-        print("generated", slug)
+        rows.append((slug, name, type_label, demo, premium, headers[tid]))
+        print("generated", slug, headers[tid])
 
     readme = [
         "# Shopeyai Child Themes",
@@ -326,13 +442,13 @@ body.saas-template-%s a:hover {
         "gets when they select that theme. Sports Modern keeps its",
         "existing child theme `myecommercey-sports` (own repo).",
         "",
-        "| Theme slug | Name | Website type | Live demo | Plan |",
-        "|---|---|---|---|---|",
+        "| Theme slug | Name | Website type | Live demo | Plan | Header design |",
+        "|---|---|---|---|---|---|",
     ]
-    for slug, name, type_label, demo, premium in rows:
+    for slug, name, type_label, demo, premium, header in rows:
         readme.append(
-            "| `%s` | %s | %s | %s | %s |"
-            % (slug, name, type_label, demo, "Premium" if premium else "Free")
+            "| `%s` | %s | %s | %s | %s | `%s` |"
+            % (slug, name, type_label, demo, "Premium" if premium else "Free", header)
         )
     readme += [
         "",
@@ -347,6 +463,37 @@ body.saas-template-%s a:hover {
         "template package:",
         "",
         "    python3 tools/generate.py",
+        "",
+        "## Header designs (50)",
+        "",
+        "Each template carries one of the 50 Storefront header/menu",
+        "designs (`header-01`..`header-50`, table above; Sports Modern",
+        "in `myecommercey-sports` is `header-35`). The class",
+        "`is-style-header-XX` sits on the header group in",
+        "`parts/header.html`; design CSS lives in the parent Storefront",
+        "theme (preset colors, so each palette recolors its design).",
+        "Assignment: global template index `t` in catalog type order,",
+        "`header_index = (t * 7) % 50`; the Manager manifest records",
+        "the same slug as `header_style`. Owners can switch designs in",
+        "Settings > General > Header Style or via the header group's",
+        "Additional CSS class in the Site Editor.",
+        "",
+        "## Real demo screenshots (no placeholders)",
+        "",
+        "Theme `screenshot.png` must be a real capture of the template",
+        "demo homepage, never a palette placeholder, so the landing /",
+        "theme picker shows the actual ready template. After the demo",
+        "sites exist (or after any header/design change):",
+        "",
+        "    python3 tools/capture_screenshots.py --check   # list missing",
+        "    python3 tools/capture_screenshots.py           # capture all 45",
+        "    SHOPEYAI_REQUIRE_REAL_SCREENSHOTS=1 python3 tools/generate.py",
+        "",
+        "Capture covers all 45 demos (44 here + Sports Modern, whose",
+        "capture also lands in `../myecommercey-sports/screenshot.png`),",
+        "validates status/size/content, and generation fails under the",
+        "env flag until every capture exists. Then bump `VERSION` in",
+        "`tools/generate.py`, repackage the ZIPs, and redeploy.",
         "",
         "## Deploy (dev first, then live)",
         "",
@@ -363,6 +510,12 @@ body.saas-template-%s a:hover {
     with open(os.path.join(ROOT, "README.md"), "w") as f:
         f.write("\n".join(readme))
     print("themes:", len(rows))
+    if placeholders:
+        print("WARNING palette-placeholder screenshots (no real demo "
+              "capture yet):", ", ".join(placeholders))
+        print("Run: python3 tools/capture_screenshots.py")
+        if os.environ.get("SHOPEYAI_REQUIRE_REAL_SCREENSHOTS"):
+            sys.exit("FAIL: %d placeholder screenshots remain" % len(placeholders))
 
 
 if __name__ == "__main__":

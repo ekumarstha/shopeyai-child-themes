@@ -4,13 +4,32 @@
 Each template demo (https://<template>.shopeyai.com/) is rendered
 headlessly at 1200x900 (WordPress theme screenshot size) and saved to
 assets/screenshots/<theme-slug>.png; tools/generate.py copies it to
-the theme's screenshot.png. Re-run after demo/header design changes,
-then regenerate + bump VERSION in generate.py.
+the theme's screenshot.png. Covers ALL 45 templates: the 44 child
+themes in this repo plus Sports Modern (myecommercey-sports, own
+repo — its capture is also copied to ../myecommercey-sports/
+screenshot.png when that repo is present). Theme screenshots must
+be real demo homepages, never palette placeholders, so the landing
+/ theme picker shows the actual ready template.
+
+Exact steps after the demo sites are created (and after any
+header/design change):
+    python3 tools/capture_screenshots.py --check   # what is missing
+    python3 tools/capture_screenshots.py           # capture all 45
+    SHOPEYAI_REQUIRE_REAL_SCREENSHOTS=1 python3 tools/generate.py
+    # bump VERSION in tools/generate.py, repackage ZIPs, redeploy
+    # (Sports: bump + package myecommercey-sports too)
+
+--check needs no browser: it lists templates whose capture is
+missing or whose theme screenshot.png is not the real capture
+(palette placeholder still in place), and exits 1 if any remain.
+Capture validates each demo: HTTP < 400, PNG >= 20 KB at 1200x900,
+no placeholder/coming-soon text, non-blank image variance.
 
 Requires playwright + chromium:
     pip install playwright && python -m playwright install chromium
-Usage: python3 tools/capture_screenshots.py [slug ...]
+Usage: python3 tools/capture_screenshots.py [--check] [slug ...]
 """
+import hashlib
 import os
 import sys
 
@@ -22,9 +41,82 @@ UA = (
 )
 
 
+# Sports Modern lives in its own repo but is one of the 45 demos.
+EXTRA_SLUGS = ["shopeyai-sports-modern"]
+SPORTS_SCREENSHOT = os.path.join(
+    os.path.dirname(ROOT), "myecommercey-sports", "screenshot.png"
+)
+PLACEHOLDER_MARKERS = ("coming soon", "placeholder", "lorem ipsum",
+                       "under construction", "demo not available")
+
+
+def all_slugs():
+    slugs = sorted(
+        d
+        for d in os.listdir(ROOT)
+        if d.startswith("shopeyai-") and os.path.isdir(os.path.join(ROOT, d))
+    )
+    return slugs + [s for s in EXTRA_SLUGS if s not in slugs]
+
+
 def demo_url(slug):
     tid = slug.replace("shopeyai-", "", 1)
     return "https://" + tid.replace("-", "") + ".shopeyai.com/"
+
+
+def file_hash(path):
+    with open(path, "rb") as f:
+        return hashlib.sha256(f.read()).hexdigest()
+
+
+def check():
+    """List templates without a real capture in place. Returns the
+    number of problems (0 = all 45 real)."""
+    problems = []
+    for slug in all_slugs():
+        capture = os.path.join(OUT, slug + ".png")
+        if not os.path.isfile(capture):
+            problems.append("%s: no capture (%s) — demo %s"
+                            % (slug, capture, demo_url(slug)))
+            continue
+        if slug in EXTRA_SLUGS:
+            target = SPORTS_SCREENSHOT
+        else:
+            target = os.path.join(ROOT, slug, "screenshot.png")
+        if not os.path.isfile(target):
+            problems.append("%s: capture exists but %s missing" % (slug, target))
+        elif file_hash(capture) != file_hash(target):
+            problems.append(
+                "%s: screenshot.png is not the real capture "
+                "(palette placeholder?) — regenerate" % slug)
+    for problem in problems:
+        print("MISSING", problem)
+    print("real demo screenshots: %d/45" % (45 - len(problems)))
+    return len(problems)
+
+
+def validate_capture(path, title, body):
+    """Return a failure reason or None."""
+    if os.path.getsize(path) < 20000:
+        return "png too small (%d bytes)" % os.path.getsize(path)
+    text = (title + " " + body).lower()
+    for marker in PLACEHOLDER_MARKERS:
+        if marker in text:
+            return "placeholder text %r on demo" % marker
+    try:
+        from PIL import Image
+
+        img = Image.open(path).convert("L")
+        if img.size != (1200, 900):
+            return "wrong size %s" % (img.size,)
+        pixels = list(img.resize((60, 45)).getdata())
+        mean = sum(pixels) / len(pixels)
+        variance = sum((p - mean) ** 2 for p in pixels) / len(pixels)
+        if variance < 50:
+            return "near-blank image (variance %.1f)" % variance
+    except ImportError:
+        pass  # PIL optional; size/status checks already applied
+    return None
 
 
 def start_chain_proxy(raw):
@@ -97,13 +189,11 @@ def start_chain_proxy(raw):
 
 
 def main():
+    if "--check" in sys.argv[1:]:
+        sys.exit(1 if check() else 0)
     from playwright.sync_api import sync_playwright
 
-    slugs = sys.argv[1:] or sorted(
-        d
-        for d in os.listdir(ROOT)
-        if d.startswith("shopeyai-") and os.path.isdir(os.path.join(ROOT, d))
-    )
+    slugs = sys.argv[1:] or all_slugs()
     os.makedirs(OUT, exist_ok=True)
     failures = []
     # VM egress goes through an authenticated proxy (env) that
@@ -182,8 +272,21 @@ def main():
                     % (slug, url, resp.status if resp else "?", size, title)
                 )
                 print("   body:", body[:160])
-                if not resp or resp.status >= 400 or size < 20000:
+                reason = None
+                if not resp or resp.status >= 400:
+                    reason = "http status %s" % (resp.status if resp else "?")
+                else:
+                    reason = validate_capture(path, title, body)
+                if reason:
+                    print("   INVALID:", reason)
                     failures.append(slug)
+                elif slug in EXTRA_SLUGS and os.path.isdir(
+                    os.path.dirname(SPORTS_SCREENSHOT)
+                ):
+                    import shutil
+
+                    shutil.copyfile(path, SPORTS_SCREENSHOT)
+                    print("   copied to", SPORTS_SCREENSHOT)
             except Exception as exc:  # keep capturing the rest
                 print(slug, url, "FAILED", exc)
                 failures.append(slug)

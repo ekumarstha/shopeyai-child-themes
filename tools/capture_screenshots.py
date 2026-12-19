@@ -113,8 +113,36 @@ def main():
     raw = os.environ.get("https_proxy") or os.environ.get("HTTPS_PROXY")
     if raw:
         proxy = {"server": "http://127.0.0.1:%d" % start_chain_proxy(raw)}
+    # If the installed Playwright expects a different browser build
+    # than the one in ~/.cache/ms-playwright, use the newest cached
+    # Chromium binary directly instead of failing to launch.
+    import glob
+
+    exe = None
+    candidates = sorted(
+        glob.glob(
+            os.path.expanduser(
+                "~/.cache/ms-playwright/chromium_headless_shell-*/"
+                "chrome-headless-shell-linux64/chrome-headless-shell"
+            )
+        )
+        + glob.glob(
+            os.path.expanduser(
+                "~/.cache/ms-playwright/chromium-*/chrome-linux64/chrome"
+            )
+        )
+    )
+    if candidates:
+        exe = candidates[-1]
     with sync_playwright() as pw:
-        browser = pw.chromium.launch(args=["--no-sandbox"], proxy=proxy)
+        try:
+            browser = pw.chromium.launch(args=["--no-sandbox"], proxy=proxy)
+        except Exception:
+            if not exe:
+                raise
+            browser = pw.chromium.launch(
+                args=["--no-sandbox"], proxy=proxy, executable_path=exe
+            )
         ctx = browser.new_context(
             viewport={"width": 1200, "height": 900},
             device_scale_factor=1,

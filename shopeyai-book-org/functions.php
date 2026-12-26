@@ -15,7 +15,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'SHOPEYAI_BOOK_ORG_VERSION', '1.0.0' );
+define( 'SHOPEYAI_BOOK_ORG_VERSION', '1.0.1' );
 
 /**
  * Enqueue parent base style + this child's design layer.
@@ -60,3 +60,11 @@ function shopeyai_book_org_editor_styles() {
 	add_editor_style( 'assets/css/book-org.css' );
 }
 add_action( 'after_setup_theme', 'shopeyai_book_org_editor_styles' );
+
+/**
+ * Dynamic footer copyright: year + site name (generic).
+ */
+function shopeyai_book_org_copyright_shortcode() {
+	return esc_html( sprintf( '© %s %s. All rights reserved.', gmdate( 'Y' ), get_bloginfo( 'name' ) ) );
+}
+add_shortcode( 'bo_copyright', 'shopeyai_book_org_copyright_shortcode' );

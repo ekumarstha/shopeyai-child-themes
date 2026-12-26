@@ -27,3 +27,11 @@ window.addEventListener('resize',fix);setTimeout(fix,800);
    b.onclick=function(){window.scrollBy({left:i?300:-300,behavior:'smooth'});};document.body.appendChild(b);});}
 }
 setTimeout(fix2,600);})();
+(function(){function f(){
+ document.querySelectorAll('.esm-testimonial-widget__card').forEach(function(c){
+  c.style.setProperty('height','auto','important');c.style.setProperty('min-height','0','important');
+  c.querySelectorAll('*').forEach(function(e){e.style.setProperty('flex-grow','0','important');e.style.setProperty('height','auto','important');});
+  c.querySelectorAll('.esm-testimonial-widget__avatar').forEach(function(e){e.style.setProperty('width','56px','important');e.style.setProperty('height','56px','important');e.style.setProperty('border-radius','50%','important');});
+ });
+}
+setTimeout(f,300);setTimeout(f,1200);})();

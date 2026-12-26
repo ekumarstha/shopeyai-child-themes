@@ -1,6 +1,6 @@
 (function(){'use strict';function init(){
  var actions=document.querySelector('.saas-header-actions');if(!actions)return;
- var btn=document.createElement('button');btn.type='button';btn.className='bo-sticky-burger';btn.setAttribute('aria-label','Menu');btn.textContent='☰ Menu';
+ var btn=document.createElement('button');btn.type='button';btn.className='bo-sticky-burger';btn.setAttribute('aria-label','Menu');btn.textContent='☰';
  btn.style.cssText='background:#8E2A3C;color:#fff;border:2px solid #C9A227;border-radius:999px;padding:10px 18px;font-weight:800;cursor:pointer';
  actions.appendChild(btn);
  var panel=document.createElement('div');panel.className='bo-sticky-menu-panel';

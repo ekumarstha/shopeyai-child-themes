@@ -2780,3 +2780,31 @@ html body.shopeyai-book-org [class*="testimonial"] [class*="avatar"],
 html body.shopeyai-book-org [class*="testimonial"] [class*="badge"]{
  width:56px!important;height:56px!important;min-width:56px!important;border-radius:50%!important;
  aspect-ratio:1!important;transform:none!important}
+
+/* 1.0.36 exact header/testimonial classes */
+html body.shopeyai-book-org.saas-template-book-org .saas-site-header .saas-header-main *,
+html body.shopeyai-book-org.saas-template-book-org .saas-site-header .wp-block-site-title a,
+html body.shopeyai-book-org.saas-template-book-org .saas-site-header .wp-block-site-tagline{
+ color:#6E1F2E!important;-webkit-text-fill-color:#6E1F2E!important}
+html body.shopeyai-book-org.saas-template-book-org .saas-site-header .bo-donate,
+html body.shopeyai-book-org.saas-template-book-org .saas-site-header .bo-donate *,
+html body.shopeyai-book-org.saas-template-book-org .saas-site-header .bo-sticky-burger{
+ color:#fff!important;-webkit-text-fill-color:#fff!important}
+html body.shopeyai-book-org .saas-testimonials__label{
+ display:inline-flex!important;width:auto!important;flex:0 0 auto!important;padding:8px 18px!important}
+html body.shopeyai-book-org .saas-testimonials__arrow{
+ flex:0 0 44px!important;width:44px!important;height:44px!important;min-width:44px!important;
+ border-radius:50%!important;padding:0!important}
+html body.shopeyai-book-org .saas-testimonials__items{
+ display:grid!important;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))!important;
+ gap:20px!important;transform:none!important;overflow:visible!important}
+html body.shopeyai-book-org .saas-testimonial-card{
+ flex:none!important;width:auto!important;max-width:none!important;padding:24px!important}
+html body.shopeyai-book-org .saas-testimonial-card__avatar{
+ flex:0 0 56px!important;width:56px!important;height:56px!important;border-radius:50%!important}
+html body.shopeyai-book-org .saas-testimonial-card__stars{font-size:18px!important;letter-spacing:2px!important}
+html body.shopeyai-book-org .saas-testimonial-card__quote{font-size:28px!important;line-height:1!important}
+@media(max-width:640px){
+ html body.shopeyai-book-org .saas-testimonials__items{grid-template-columns:1fr!important}
+ html body.shopeyai-book-org .saas-header-main{flex-wrap:wrap!important}
+}

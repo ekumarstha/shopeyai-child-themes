@@ -1938,3 +1938,29 @@ body.shopeyai-book-org li.product .wp-block-buttons .button {
 	width: 100% !important;
 	margin: 0 !important;
 }
+
+/* ===== 1.0.14 hero = latest products slider, full image, no text panel ===== */
+body.shopeyai-book-org main .bo-product-hero{padding:0!important;margin:0!important;background:linear-gradient(135deg,#6E1F2E,#8E2A3C 60%,#571826)!important;overflow:hidden;position:relative;width:100%}
+body.shopeyai-book-org .bo-ph-hidden{display:none!important}
+body.shopeyai-book-org .bo-ph-slider{position:relative;width:100%;aspect-ratio:1920/800;max-height:640px;min-height:340px}
+body.shopeyai-book-org .bo-ph-slide{display:none;position:absolute;inset:0;align-items:center;justify-content:center;gap:48px;padding:36px 64px 64px;box-sizing:border-box}
+body.shopeyai-book-org .bo-ph-slide.is-active{display:flex}
+body.shopeyai-book-org .bo-ph-media{display:flex;align-items:center;justify-content:center;height:100%;flex:0 1 auto}
+body.shopeyai-book-org .bo-ph-media img{width:auto!important;height:100%!important;max-width:100%;max-height:100%;object-fit:contain!important;object-position:center!important;background:transparent!important;border-radius:12px;box-shadow:0 18px 44px rgba(0,0,0,.4)}
+body.shopeyai-book-org .bo-ph-slide:not(:has(.bo-ph-body)) .bo-ph-media{width:100%}
+body.shopeyai-book-org .bo-ph-slide:not(:has(.bo-ph-body)) .bo-ph-media img{width:100%!important;height:100%!important;box-shadow:none;border-radius:0}
+body.shopeyai-book-org .bo-ph-body{text-align:left;max-width:520px;color:#fff}
+body.shopeyai-book-org .bo-ph-title{color:#fff!important;font-size:clamp(1.6rem,3.4vw,2.6rem);line-height:1.15;margin:0 0 14px;text-align:left!important}
+body.shopeyai-book-org .bo-ph-title a{color:#fff!important;text-decoration:none}
+body.shopeyai-book-org .bo-ph-price{color:#C9A227!important;font-size:1.5rem;font-weight:800;margin:0 0 22px;text-align:left!important}
+body.shopeyai-book-org .bo-ph-btn{display:inline-block;background:#C9A227;color:#6E1F2E!important;font-weight:800;text-transform:uppercase;letter-spacing:.05em;padding:15px 36px;border-radius:999px;text-decoration:none;border:2px solid #C9A227}
+body.shopeyai-book-org .bo-ph-btn:hover{background:#fff;border-color:#fff}
+body.shopeyai-book-org .bo-ph-nav{z-index:6}
+@media(max-width:900px){
+ body.shopeyai-book-org .bo-ph-slider{aspect-ratio:auto;max-height:none;min-height:0}
+ body.shopeyai-book-org .bo-ph-slide{position:relative;flex-direction:column;gap:18px;padding:28px 20px 70px;text-align:center}
+ body.shopeyai-book-org .bo-ph-slide:not(.is-active){display:none}
+ body.shopeyai-book-org .bo-ph-media img{width:auto!important;height:auto!important;max-height:380px;max-width:100%}
+ body.shopeyai-book-org .bo-ph-body{text-align:center}
+ body.shopeyai-book-org .bo-ph-title,body.shopeyai-book-org .bo-ph-price{text-align:center!important}
+}

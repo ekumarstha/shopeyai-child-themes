@@ -15,7 +15,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'SHOPEYAI_BOOK_ORG_VERSION', '1.0.36' );
+define( 'SHOPEYAI_BOOK_ORG_VERSION', '1.0.37' );
 
 /**
  * Enqueue parent base style + this child's design layer.
@@ -92,6 +92,13 @@ function shopeyai_book_org_enqueue_assets() {
 	wp_enqueue_script(
 		'shopeyai-book-org-sticky-header',
 		get_stylesheet_directory_uri() . '/assets/js/sticky-header.js',
+		array(),
+		SHOPEYAI_BOOK_ORG_VERSION,
+		true
+	);
+	wp_enqueue_script(
+		'shopeyai-book-org-testimonial-fix',
+		get_stylesheet_directory_uri() . '/assets/js/testimonial-fix.js',
 		array(),
 		SHOPEYAI_BOOK_ORG_VERSION,
 		true

@@ -2250,3 +2250,40 @@ body.shopeyai-book-org main section:has(> .saas-contact-info):has(> .saas-contac
  body.shopeyai-book-org main section:has(> .saas-contact-info):has(> .saas-contact-form) > .saas-contact-form{
   grid-column:1!important}
 }
+
+/* ===== 1.0.19 footer: no map, no double logo =====
+   Footer brand = site-logo + saas/contact-info block; that block
+   also renders its own brand logo (second square logo) + Google
+   map iframe. Hide both in footer only, keep one big round
+   centered site logo, contact info centered below it. */
+body.shopeyai-book-org .saas-site-footer .saas-contact-info__map,
+body.shopeyai-book-org footer .saas-contact-info__map,
+body.shopeyai-book-org .bo-footer [class*="contact-info__map"],
+body.shopeyai-book-org .saas-site-footer iframe[src*="google.com/maps"],
+body.shopeyai-book-org footer iframe[src*="google.com/maps"],
+body.shopeyai-book-org .bo-footer iframe[src*="maps"],
+body.shopeyai-book-org .saas-site-footer .saas-contact-info__brand,
+body.shopeyai-book-org footer .saas-contact-info__brand,
+body.shopeyai-book-org .bo-footer .saas-contact-info__logo,
+body.shopeyai-book-org .saas-site-footer .saas-contact-info__logo{
+ display:none!important}
+body.shopeyai-book-org .bo-footer .bo-footer-brand,
+body.shopeyai-book-org .saas-site-footer .wp-block-columns>.wp-block-column:first-child{
+ text-align:center!important}
+body.shopeyai-book-org .bo-footer .bo-footer-brand .wp-block-site-logo,
+body.shopeyai-book-org .saas-site-footer .wp-block-site-logo{
+ display:block!important;margin:0 auto!important;text-align:center!important}
+body.shopeyai-book-org .bo-footer .saas-contact-info,
+body.shopeyai-book-org .saas-site-footer .saas-contact-info{
+ background:transparent!important;border:0!important;box-shadow:none!important;
+ padding:0!important;margin:12px auto 0!important;text-align:center!important}
+body.shopeyai-book-org .bo-footer .saas-contact-info__list,
+body.shopeyai-book-org .saas-site-footer .saas-contact-info__list{
+ display:flex!important;flex-direction:column!important;align-items:center!important;
+ justify-content:center!important;gap:6px!important;list-style:none;margin:0!important;padding:0!important;text-align:center!important}
+body.shopeyai-book-org .bo-footer .saas-contact-info__item,
+body.shopeyai-book-org .saas-site-footer .saas-contact-info__item{
+ display:block!important;text-align:center!important;padding:0!important}
+body.shopeyai-book-org .bo-footer .saas-contact-info__item::before,
+body.shopeyai-book-org .saas-site-footer .saas-contact-info__item::before{
+ display:none!important;content:none!important}

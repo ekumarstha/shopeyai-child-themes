@@ -15,7 +15,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'SHOPEYAI_BOOK_ORG_VERSION', '1.0.12' );
+define( 'SHOPEYAI_BOOK_ORG_VERSION', '1.0.13' );
 
 /**
  * Enqueue parent base style + this child's design layer.
@@ -53,6 +53,15 @@ function shopeyai_book_org_enqueue_assets() {
 	wp_enqueue_script(
 		'shopeyai-book-org-hero-slider',
 		get_stylesheet_directory_uri() . '/assets/js/hero-slider.js',
+		array(),
+		SHOPEYAI_BOOK_ORG_VERSION,
+		true
+	);
+
+	// Donate section: tag DB-edited homepage markup as a card.
+	wp_enqueue_script(
+		'shopeyai-book-org-donate-card',
+		get_stylesheet_directory_uri() . '/assets/js/donate-card.js',
 		array(),
 		SHOPEYAI_BOOK_ORG_VERSION,
 		true

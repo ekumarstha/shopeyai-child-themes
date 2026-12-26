@@ -2708,3 +2708,22 @@ html body.shopeyai-book-org [class*="announcement"] *,
 html body.shopeyai-book-org .bo-topbar,
 html body.shopeyai-book-org .bo-topbar *{
  background:#8E2A3C!important;color:#fff!important;-webkit-text-fill-color:#fff!important}
+
+/* 1.0.32 profile dropdown on top + color */
+html body.shopeyai-book-org .saas-header-actions,
+html body.shopeyai-book-org .saas-account-menu,
+html body.shopeyai-book-org [class*="account"]{position:relative!important;z-index:1001!important}
+html body.shopeyai-book-org [class*="account-dropdown"],
+html body.shopeyai-book-org [class*="profile-dropdown"],
+html body.shopeyai-book-org [class*="user-menu"],
+html body.shopeyai-book-org .saas-account-menu [class*="dropdown"]{
+ position:absolute!important;top:calc(100% + 10px)!important;right:0!important;z-index:1002!important;
+ background:#fff!important;border:1px solid #E3D5D8!important;border-radius:14px!important;
+ box-shadow:0 16px 40px rgba(110,31,46,.18)!important;padding:10px!important;min-width:220px!important}
+html body.shopeyai-book-org [class*="account-dropdown"] *,
+html body.shopeyai-book-org [class*="profile-dropdown"] *,
+html body.shopeyai-book-org [class*="user-menu"] *{
+ color:#6E1F2E!important;-webkit-text-fill-color:#6E1F2E!important}
+html body.shopeyai-book-org [class*="account-dropdown"] a:hover,
+html body.shopeyai-book-org [class*="profile-dropdown"] a:hover{
+ background:#F7EDEA!important;border-radius:8px!important}

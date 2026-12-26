@@ -2589,3 +2589,9 @@ html body.shopeyai-book-org li.product img{
 html body.shopeyai-book-org .saas-product-card__body,
 html body.shopeyai-book-org .wc-block-product .wc-block-components-product-details{
  padding-top:14px!important}
+
+/* 1.0.23 cache-bust + card height auto, no min-height gap */
+html body.shopeyai-book-org .saas-product-card,
+html body.shopeyai-book-org .saas-product-carousel .saas-product-card{height:auto!important}
+html body.shopeyai-book-org .saas-product-card__image{
+ min-height:0!important;height:auto!important;aspect-ratio:1/1!important}

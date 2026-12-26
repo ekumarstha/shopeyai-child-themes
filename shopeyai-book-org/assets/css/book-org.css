@@ -2644,3 +2644,29 @@ html body.shopeyai-book-org header>*:first-child *,
 html body.shopeyai-book-org [class*="announcement"] *,
 html body.shopeyai-book-org [class*="top-bar"] *{
  color:#fff!important;-webkit-text-fill-color:#fff!important}
+
+/* 1.0.29 testimonial row + contact form nicer */
+html body.shopeyai-book-org main [class*="testimonial"]{
+ background:#F7EDEA!important;width:100%!important;max-width:none!important;
+ padding:40px 24px!important}
+html body.shopeyai-book-org [class*="testimonial"] [class*="card"],
+html body.shopeyai-book-org [class*="testimonial"] [class*="item"]{
+ min-width:260px!important;padding:24px!important;font-size:1rem!important;line-height:1.6!important}
+html body.shopeyai-book-org .saas-contact-form{
+ max-width:1200px!important;margin:0 auto!important;padding:32px 24px!important}
+html body.shopeyai-book-org .saas-contact-form form{
+ background:#fff!important;border:1px solid #E3D5D8!important;border-radius:16px!important;
+ padding:28px!important;box-shadow:0 10px 30px rgba(110,31,46,.10)!important}
+html body.shopeyai-book-org .saas-contact-form label{font-weight:700!important;color:#6E1F2E!important;margin-bottom:6px!important;display:block!important}
+html body.shopeyai-book-org .saas-contact-form input,
+html body.shopeyai-book-org .saas-contact-form textarea,
+html body.shopeyai-book-org .saas-contact-form select{
+ width:100%!important;padding:13px 16px!important;border:1.5px solid #E3D5D8!important;
+ border-radius:10px!important;margin-bottom:16px!important;box-sizing:border-box!important;font-size:1rem!important}
+html body.shopeyai-book-org .saas-contact-form input:focus,
+html body.shopeyai-book-org .saas-contact-form textarea:focus{
+ border-color:#8E2A3C!important;outline:2px solid rgba(201,162,39,.45)!important}
+html body.shopeyai-book-org .saas-contact-form button[type="submit"],
+html body.shopeyai-book-org .saas-contact-form input[type="submit"]{
+ background:#8E2A3C!important;color:#fff!important;border:2px solid #C9A227!important;
+ border-radius:999px!important;padding:14px 36px!important;font-weight:700!important;width:100%!important;cursor:pointer!important}

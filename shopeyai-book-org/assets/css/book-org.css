@@ -2694,3 +2694,17 @@ html body.shopeyai-book-org.bo-sticky .bo-sticky-burger{
  border:2px solid #C9A227!important;background:#8E2A3C!important;color:#fff!important;
  font-size:20px!important;cursor:pointer!important;order:5!important}
 html body.shopeyai-book-org.bo-sticky main{padding-top:70px!important}
+
+/* 1.0.31 only top bar white, logo area name maroon */
+html body.shopeyai-book-org .saas-header-main,
+html body.shopeyai-book-org .saas-header-main *{
+ color:#6E1F2E!important;-webkit-text-fill-color:#6E1F2E!important}
+html body.shopeyai-book-org .saas-header-main .bo-donate,
+html body.shopeyai-book-org .saas-header-main .bo-donate *,
+html body.shopeyai-book-org .saas-header-main .bo-sticky-burger{
+ color:#fff!important;-webkit-text-fill-color:#fff!important}
+html body.shopeyai-book-org [class*="announcement"],
+html body.shopeyai-book-org [class*="announcement"] *,
+html body.shopeyai-book-org .bo-topbar,
+html body.shopeyai-book-org .bo-topbar *{
+ background:#8E2A3C!important;color:#fff!important;-webkit-text-fill-color:#fff!important}

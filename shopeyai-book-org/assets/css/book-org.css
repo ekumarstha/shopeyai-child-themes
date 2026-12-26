@@ -1648,3 +1648,37 @@ body.shopeyai-book-org .bo-single-product .price,body.shopeyai-book-org .bo-prod
 body.shopeyai-book-org .bo-add-to-cart-form .single_add_to_cart_button,
 body.shopeyai-book-org .bo-add-to-cart{background:#8E2A3C!important;color:#fff!important;border:2px solid #C9A227!important;border-radius:999px!important;padding:12px 28px!important;white-space:nowrap}
 @media(max-width:900px){body.shopeyai-book-org .bo-hero-slider img{max-height:340px}}
+
+
+/* ===== 1.0.11 footer Donate box padding =====
+   Content must sit inside the gold border, never touching it.
+   Strong selectors cover the theme part and Site Editor DB overrides
+   (bo-* classes may be missing there). */
+body.shopeyai-book-org .bo-footer .bo-donate-box,
+body.saas-template-book-org .bo-footer .bo-donate-box,
+body.shopeyai-book-org .bo-footer .bo-footer-donate > .wp-block-group,
+body.shopeyai-book-org .saas-site-footer .bo-footer-donate > .wp-block-group,
+body.shopeyai-book-org footer.wp-block-template-part .bo-footer-donate > .wp-block-group,
+body.shopeyai-book-org .saas-site-footer .wp-block-columns > .wp-block-column:last-child > .wp-block-group:has(a[href*="/donate"]),
+body.shopeyai-book-org footer.wp-block-template-part .wp-block-columns > .wp-block-column:last-child > .wp-block-group:has(a[href*="/donate"]) {
+	padding: 24px !important;
+	box-sizing: border-box !important;
+}
+body.shopeyai-book-org .bo-footer .bo-donate-box > *,
+body.shopeyai-book-org .bo-footer .bo-footer-donate > .wp-block-group > *,
+body.shopeyai-book-org .saas-site-footer .wp-block-columns > .wp-block-column:last-child > .wp-block-group:has(a[href*="/donate"]) > *,
+body.shopeyai-book-org footer.wp-block-template-part .wp-block-columns > .wp-block-column:last-child > .wp-block-group:has(a[href*="/donate"]) > * {
+	max-width: 100% !important;
+	box-sizing: border-box !important;
+}
+@media (max-width: 900px) {
+	body.shopeyai-book-org .bo-footer .bo-donate-box,
+	body.saas-template-book-org .bo-footer .bo-donate-box,
+	body.shopeyai-book-org .bo-footer .bo-footer-donate > .wp-block-group,
+	body.shopeyai-book-org .saas-site-footer .bo-footer-donate > .wp-block-group,
+	body.shopeyai-book-org footer.wp-block-template-part .bo-footer-donate > .wp-block-group,
+	body.shopeyai-book-org .saas-site-footer .wp-block-columns > .wp-block-column:last-child > .wp-block-group:has(a[href*="/donate"]),
+	body.shopeyai-book-org footer.wp-block-template-part .wp-block-columns > .wp-block-column:last-child > .wp-block-group:has(a[href*="/donate"]) {
+		padding: 20px !important;
+	}
+}

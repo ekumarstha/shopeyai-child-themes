@@ -19,5 +19,5 @@ document.addEventListener('click',function(ev){
    document.body.dispatchEvent(new CustomEvent('added_to_cart',{bubbles:true}));
    setTimeout(function(){a.textContent=old;delete a.dataset.boBusy;},1800);})
  .catch(function(){a.textContent=old;delete a.dataset.boBusy;window.location=a.href;});
-});
+},true);
 })();

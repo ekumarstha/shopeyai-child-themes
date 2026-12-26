@@ -15,7 +15,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'SHOPEYAI_BOOK_ORG_VERSION', '1.0.6' );
+define( 'SHOPEYAI_BOOK_ORG_VERSION', '1.0.7' );
 
 /**
  * Enqueue parent base style + this child's design layer.
@@ -79,3 +79,17 @@ function shopeyai_book_org_copyright_shortcode() {
 	return esc_html( sprintf( '© %s %s. All rights reserved.', gmdate( 'Y' ), get_bloginfo( 'name' ) ) );
 }
 add_shortcode( 'bo_copyright', 'shopeyai_book_org_copyright_shortcode' );
+
+/**
+ * Product button label: always "Add to cart" (generic).
+ *
+ * WooCommerce shows "View product" / "Read more" for products that
+ * are not purchasable yet (e.g. eBooks awaiting a price/download).
+ * This theme keeps one clear label on cards and single product pages;
+ * the button still links to the product page until it is purchasable.
+ */
+function shopeyai_book_org_add_to_cart_text() {
+	return __( 'Add to cart', 'shopeyai-book-org' );
+}
+add_filter( 'woocommerce_product_add_to_cart_text', 'shopeyai_book_org_add_to_cart_text' );
+add_filter( 'woocommerce_product_single_add_to_cart_text', 'shopeyai_book_org_add_to_cart_text' );

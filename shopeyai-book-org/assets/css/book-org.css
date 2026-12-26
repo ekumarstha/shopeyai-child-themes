@@ -768,3 +768,49 @@ body.saas-template-book-org main figure.alignfull img {
 	body.saas-template-book-org .saas-header-main { gap: 12px !important; row-gap: 10px !important; }
 	body.saas-template-book-org .wp-block-cover { min-height: 180px !important; }
 }
+
+/* Center section headings/intro/CTA (keep Our Books title/View All row). */
+body.saas-template-book-org main .saas-section h1,
+body.saas-template-book-org main .saas-section h2,
+body.saas-template-book-org main section h1,
+body.saas-template-book-org main section h2,
+body.saas-template-book-org .bo-hero h1,
+body.saas-template-book-org .bo-hero h2,
+body.saas-template-book-org .bo-donate-section h2,
+body.saas-template-book-org .bo-about-strip h2 {
+	text-align: center !important;
+	margin-left: auto !important;
+	margin-right: auto !important;
+}
+body.saas-template-book-org main .saas-section h2 + p,
+body.saas-template-book-org main section h2 + p,
+body.saas-template-book-org .bo-hero p,
+body.saas-template-book-org .bo-donate-section > p,
+body.saas-template-book-org .bo-about-strip p {
+	text-align: center !important;
+	max-width: 820px !important;
+	margin-left: auto !important;
+	margin-right: auto !important;
+}
+body.saas-template-book-org main .saas-section .wp-block-buttons,
+body.saas-template-book-org .bo-hero .wp-block-buttons,
+body.saas-template-book-org .bo-donate-section .wp-block-buttons {
+	justify-content: center !important;
+	text-align: center !important;
+}
+/* Our Books header row stays title left / View All right. */
+body.saas-template-book-org .saas-section-header,
+body.saas-template-book-org [class*="section-header"],
+body.saas-template-book-org .bo-book-grid-header {
+	display: flex !important;
+	justify-content: space-between !important;
+	align-items: center !important;
+	text-align: left !important;
+}
+body.saas-template-book-org .saas-section-header h2,
+body.saas-template-book-org [class*="section-header"] h2,
+body.saas-template-book-org .bo-book-grid-header h2 {
+	text-align: left !important;
+	margin-left: 0 !important;
+	margin-right: 0 !important;
+}

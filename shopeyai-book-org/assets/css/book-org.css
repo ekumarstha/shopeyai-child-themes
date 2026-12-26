@@ -2572,3 +2572,20 @@ html body.shopeyai-book-org footer [class*="map"],
 html body.shopeyai-book-org .saas-site-footer [class*="map"],
 html body.shopeyai-book-org footer .saas-contact-info__brand,
 html body.shopeyai-book-org footer .saas-contact-info__logo{display:none!important}
+
+/* ===== 1.0.22 product card image gap =====
+   Latest Products / grids: no tall white gap under cover.
+   Image area background matches cover photo background. */
+html body.shopeyai-book-org .saas-product-card__image,
+html body.shopeyai-book-org .wc-block-product .wc-block-components-product-image,
+html body.shopeyai-book-org li.product .woocommerce-loop-product__link img,
+html body.shopeyai-book-org .saas-product-carousel .saas-product-card__image{
+ aspect-ratio:1/1.08!important;background:#D9DFE8!important;overflow:hidden!important}
+html body.shopeyai-book-org .saas-product-card__image img,
+html body.shopeyai-book-org .wc-block-product img,
+html body.shopeyai-book-org li.product img{
+ width:100%!important;height:100%!important;object-fit:contain!important;
+ object-position:center!important;background:#D9DFE8!important;display:block!important}
+html body.shopeyai-book-org .saas-product-card__body,
+html body.shopeyai-book-org .wc-block-product .wc-block-components-product-details{
+ padding-top:14px!important}

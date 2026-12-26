@@ -12,10 +12,12 @@ the demo site for that template runs the same theme users can pick.
 Sports Modern already has its child theme (myecommercey-sports, own
 repo) and is skipped here.
 
-Custom client theme shopeyai-book-kalyanmitra (Kalyanmitra Digital
-Center, package templates/book-kalyanmitra/ in Manager) is NOT in
-registry.json / the public catalog and is maintained by hand in its
-folder; regeneration neither rebuilds nor deletes it.
+Book Store Org (shopeyai-book-org, package templates/book-org/ in
+Manager) IS in registry.json / the public catalog so any Book Store
+user can select it, but its theme folder is hand-maintained (custom
+design layer); regeneration neither rebuilds nor deletes it, and it
+is excluded from the header-design assignment so existing templates
+keep their header designs (book-org pins header-16).
 
 Usage: python3 tools/generate.py [path-to-manager-templates-dir]
 Re-running regenerates every theme folder in place (version stays as
@@ -52,7 +54,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TEMPLATES = sys.argv[1] if len(sys.argv) > 1 else os.path.join(
     ROOT, "..", "ecommerce-saas-manager", "templates"
 )
-SKIP = {"sports-modern"}  # already myecommercey-sports child theme
+SKIP = {"sports-modern", "book-org"}  # sports: own repo; book-org: hand-maintained
 TYPE_LABELS = {
     "general": "General Store",
     "fashion": "Fashion",
@@ -84,7 +86,8 @@ def header_assignments(registry):
     order (registry order within each type); (t * 7) % 50 spreads
     the 45 templates over distinct designs."""
     ordered = sorted(
-        enumerate(registry["templates"]),
+        (pair for pair in enumerate(registry["templates"])
+         if pair[1]["id"] != "book-org"),
         key=lambda pair: (
             TYPE_ORDER.index(pair[1]["website_type"])
             if pair[1]["website_type"] in TYPE_ORDER else len(TYPE_ORDER),
@@ -511,18 +514,17 @@ body.saas-template-%s a:hover {
         "   existing owners can switch in Appearance > Themes;",
         "   refresh template demo sites so demos run the child theme.",
         "",
-        "## Custom client theme (not in the public catalog)",
+        "## Book Store Org (public catalog, hand-maintained theme)",
         "",
-        "`shopeyai-book-kalyanmitra` (Kalyanmitra Book Store, v1.0.0) is a",
-        "hand-maintained child theme for Kalyanmitra Digital Center only;",
-        "its design package is `templates/book-kalyanmitra/` in the Manager",
-        "repo. It is deliberately absent from `registry.json` so it is not",
-        "offered to other stores and header-design assignments do not shift.",
-        "Deploy: Network Admin > Themes > Add New > Upload",
-        "`shopeyai-book-kalyanmitra-1.0.0.zip`, Network Enable, then activate",
-        "on kalyanmitra.shopeyai.com only (Appearance > Themes). Its",
-        "screenshot.png is composed from the client's real logo/book art;",
-        "replace with a real capture of that site after activation.",
+        "`shopeyai-book-org` (Book Store Org, v1.0.0) is a generic",
+        "book store / organization template in the public catalog",
+        "(`templates/book-org/` in the Manager repo, Book Store type),",
+        "so any user can select it in template selection. Its theme",
+        "folder is hand-maintained; regeneration skips it and excludes",
+        "it from header-design assignment (pins header-16) so existing",
+        "templates keep their designs. Deploy: Network Admin > Themes",
+        "> Add New > Upload `shopeyai-book-org-1.0.0.zip`, Network",
+        "Enable; owners select it in Appearance > Themes or onboarding.",
         "",
     ]
     with open(os.path.join(ROOT, "README.md"), "w") as f:

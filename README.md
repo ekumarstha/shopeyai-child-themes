@@ -109,15 +109,14 @@ env flag until every capture exists. Then bump `VERSION` in
    existing owners can switch in Appearance > Themes;
    refresh template demo sites so demos run the child theme.
 
-## Custom client theme (not in the public catalog)
+## Book Store Org (public catalog, hand-maintained theme)
 
-`shopeyai-book-kalyanmitra` (Kalyanmitra Book Store, v1.0.0) is a
-hand-maintained child theme for Kalyanmitra Digital Center only;
-its design package is `templates/book-kalyanmitra/` in the Manager
-repo. It is deliberately absent from `registry.json` so it is not
-offered to other stores and header-design assignments do not shift.
-Deploy: Network Admin > Themes > Add New > Upload
-`shopeyai-book-kalyanmitra-1.0.0.zip`, Network Enable, then activate
-on kalyanmitra.shopeyai.com only (Appearance > Themes). Its
-screenshot.png is composed from the client's real logo/book art;
-replace with a real capture of that site after activation.
+`shopeyai-book-org` (Book Store Org, v1.0.0) is a generic
+book store / organization template in the public catalog
+(`templates/book-org/` in the Manager repo, Book Store type),
+so any user can select it in template selection. Its theme
+folder is hand-maintained; regeneration skips it and excludes
+it from header-design assignment (pins header-16) so existing
+templates keep their designs. Deploy: Network Admin > Themes
+> Add New > Upload `shopeyai-book-org-1.0.0.zip`, Network
+Enable; owners select it in Appearance > Themes or onboarding.

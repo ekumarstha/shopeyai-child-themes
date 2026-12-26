@@ -12,6 +12,11 @@ the demo site for that template runs the same theme users can pick.
 Sports Modern already has its child theme (myecommercey-sports, own
 repo) and is skipped here.
 
+Custom client theme shopeyai-book-kalyanmitra (Kalyanmitra Digital
+Center, package templates/book-kalyanmitra/ in Manager) is NOT in
+registry.json / the public catalog and is maintained by hand in its
+folder; regeneration neither rebuilds nor deletes it.
+
 Usage: python3 tools/generate.py [path-to-manager-templates-dir]
 Re-running regenerates every theme folder in place (version stays as
 set below; bump VERSION when shipping changes).
@@ -505,6 +510,19 @@ body.saas-template-%s a:hover {
         "3. New stores provision on their template's child theme;",
         "   existing owners can switch in Appearance > Themes;",
         "   refresh template demo sites so demos run the child theme.",
+        "",
+        "## Custom client theme (not in the public catalog)",
+        "",
+        "`shopeyai-book-kalyanmitra` (Kalyanmitra Book Store, v1.0.0) is a",
+        "hand-maintained child theme for Kalyanmitra Digital Center only;",
+        "its design package is `templates/book-kalyanmitra/` in the Manager",
+        "repo. It is deliberately absent from `registry.json` so it is not",
+        "offered to other stores and header-design assignments do not shift.",
+        "Deploy: Network Admin > Themes > Add New > Upload",
+        "`shopeyai-book-kalyanmitra-1.0.0.zip`, Network Enable, then activate",
+        "on kalyanmitra.shopeyai.com only (Appearance > Themes). Its",
+        "screenshot.png is composed from the client's real logo/book art;",
+        "replace with a real capture of that site after activation.",
         "",
     ]
     with open(os.path.join(ROOT, "README.md"), "w") as f:

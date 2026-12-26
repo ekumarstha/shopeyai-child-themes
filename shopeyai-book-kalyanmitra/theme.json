@@ -1,0 +1,83 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "color": {
+      "palette": [
+        {
+          "slug": "primary",
+          "color": "#8E2A3C",
+          "name": "Primary"
+        },
+        {
+          "slug": "secondary",
+          "color": "#6E1F2E",
+          "name": "Secondary"
+        },
+        {
+          "slug": "accent",
+          "color": "#C9A227",
+          "name": "Accent"
+        },
+        {
+          "slug": "background",
+          "color": "#F2F2F2",
+          "name": "Background"
+        },
+        {
+          "slug": "surface",
+          "color": "#FFFFFF",
+          "name": "Surface"
+        },
+        {
+          "slug": "text",
+          "color": "#2B2320",
+          "name": "Text"
+        },
+        {
+          "slug": "muted",
+          "color": "#7A6F6A",
+          "name": "Muted"
+        },
+        {
+          "slug": "border",
+          "color": "#E3D5D8",
+          "name": "Border"
+        }
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "slug": "body",
+          "name": "Body",
+          "fontFamily": "\"Palatino Linotype\", \"Book Antiqua\", Georgia, serif"
+        },
+        {
+          "slug": "heading",
+          "name": "Heading",
+          "fontFamily": "Georgia, \"Times New Roman\", serif"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "#F2F2F2",
+      "text": "#2B2320"
+    },
+    "elements": {
+      "link": {
+        "color": {
+          "text": "#8E2A3C"
+        }
+      },
+      "button": {
+        "color": {
+          "background": "#8E2A3C",
+          "text": "#ffffff"
+        }
+      }
+    }
+  }
+}

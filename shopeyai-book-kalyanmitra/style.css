@@ -1,0 +1,20 @@
+/*
+Theme Name: Kalyanmitra Book Store
+Theme URI: https://kalyanmitra.shopeyai.com/
+Author: Shopeyai
+Author URI: https://shopeyai.com/
+Description: Custom Book Store child theme for Kalyanmitra Digital Center (light maroon on light grey, Buddhist-flag stripe, book rows with video thumbs, Donate box). Child theme of Shopeyai Storefront; assign to kalyanmitra.shopeyai.com only, select it in Appearance > Themes.
+Version: 1.0.0
+Requires at least: 6.5
+Tested up to: 6.8
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: shopeyai-book-kalyanmitra
+Template: saas-storefront
+Tags: e-commerce, full-site-editing, block-patterns, custom-colors, custom-logo, custom-menu, featured-images, book, woocommerce
+*/
+
+/* Design layer lives in assets/css/book-kalyanmitra.css (enqueued by
+   functions.php after the parent Storefront styles).
+   Bootstrap 5 CDN is loaded by the parent theme. */

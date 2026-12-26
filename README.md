@@ -108,3 +108,16 @@ env flag until every capture exists. Then bump `VERSION` in
 3. New stores provision on their template's child theme;
    existing owners can switch in Appearance > Themes;
    refresh template demo sites so demos run the child theme.
+
+## Custom client theme (not in the public catalog)
+
+`shopeyai-book-kalyanmitra` (Kalyanmitra Book Store, v1.0.0) is a
+hand-maintained child theme for Kalyanmitra Digital Center only;
+its design package is `templates/book-kalyanmitra/` in the Manager
+repo. It is deliberately absent from `registry.json` so it is not
+offered to other stores and header-design assignments do not shift.
+Deploy: Network Admin > Themes > Add New > Upload
+`shopeyai-book-kalyanmitra-1.0.0.zip`, Network Enable, then activate
+on kalyanmitra.shopeyai.com only (Appearance > Themes). Its
+screenshot.png is composed from the client's real logo/book art;
+replace with a real capture of that site after activation.

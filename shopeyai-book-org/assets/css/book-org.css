@@ -1682,3 +1682,129 @@ body.shopeyai-book-org footer.wp-block-template-part .wp-block-columns > .wp-blo
 		padding: 20px !important;
 	}
 }
+
+/* ===== 1.0.12 contact left-info/right-form + section backgrounds ===== */
+/* Contact: heading center top, info cards stacked left, form right. */
+body.shopeyai-book-org .bo-contact-section .bo-contact-heading,
+body.shopeyai-book-org [class*="saas-contact"] > h1,
+body.shopeyai-book-org [class*="saas-contact"] > h2,
+body.shopeyai-book-org .is-style-contact-two-card h1,
+body.shopeyai-book-org .is-style-contact-two-card h2 {
+	text-align: center !important;
+}
+body.shopeyai-book-org .bo-contact-layout {
+	display: grid !important;
+	grid-template-columns: minmax(260px, 1fr) 1.7fr !important;
+	gap: 28px !important;
+	align-items: start !important;
+	max-width: 1180px;
+	margin: 28px auto 0 !important;
+	width: 100%;
+	box-sizing: border-box;
+}
+body.shopeyai-book-org .bo-contact-info-col,
+body.shopeyai-book-org .bo-contact-form-col {
+	min-width: 0;
+	width: 100%;
+	box-sizing: border-box;
+}
+/* Info cards stacked in the left column, whatever grid they came in. */
+body.shopeyai-book-org .bo-contact-info-col > *,
+body.shopeyai-book-org .bo-contact-info-col [class*="grid"],
+body.shopeyai-book-org .bo-contact-info-col [class*="cards"],
+body.shopeyai-book-org .bo-contact-info-col [class*="info"] {
+	display: grid !important;
+	grid-template-columns: 1fr !important;
+	gap: 16px !important;
+	width: 100% !important;
+	max-width: 100% !important;
+	box-sizing: border-box;
+}
+body.shopeyai-book-org .bo-contact-info-col [class*="card"] {
+	width: 100% !important;
+	max-width: 100% !important;
+	margin: 0 !important;
+	box-sizing: border-box;
+}
+body.shopeyai-book-org .bo-contact-form-col > *,
+body.shopeyai-book-org .bo-contact-form-col form {
+	width: 100% !important;
+	max-width: 100% !important;
+	margin: 0 !important;
+	box-sizing: border-box;
+}
+@media (max-width: 900px) {
+	body.shopeyai-book-org .bo-contact-layout {
+		grid-template-columns: 1fr !important;
+		gap: 20px !important;
+	}
+}
+
+/* Shop by Category: light gold/cream section, white shadow cards. */
+body.shopeyai-book-org .bo-categories,
+body.shopeyai-book-org [class*="saas-category-grid"],
+body.shopeyai-book-org .is-style-category-grid {
+	background: linear-gradient(180deg, #FBF3DF 0%, #F6E8C6 100%) !important;
+	padding-top: 48px !important;
+	padding-bottom: 48px !important;
+}
+body.shopeyai-book-org .bo-categories h1,
+body.shopeyai-book-org .bo-categories h2,
+body.shopeyai-book-org [class*="saas-category-grid"] h1,
+body.shopeyai-book-org [class*="saas-category-grid"] h2 {
+	text-align: center !important;
+	color: var(--bo-deep) !important;
+}
+body.shopeyai-book-org .bo-categories .saas-category-card,
+body.shopeyai-book-org [class*="saas-category-grid"] .saas-category-card,
+body.shopeyai-book-org .saas-category-card {
+	background: #FFFFFF !important;
+	border: 1px solid rgba(201, 162, 39, 0.35) !important;
+	border-radius: 16px !important;
+	box-shadow: 0 10px 28px rgba(110, 31, 46, 0.14) !important;
+	overflow: hidden;
+}
+/* Category names capitalized everywhere they appear. */
+body.shopeyai-book-org .saas-category-card__name,
+body.shopeyai-book-org .saas-category-card__name a,
+body.shopeyai-book-org .saas-product-card__category,
+body.shopeyai-book-org [class*="category-pill"],
+body.shopeyai-book-org [class*="cat-pill"],
+body.shopeyai-book-org .wc-block-product-categories-list-item a,
+body.shopeyai-book-org .product-category a {
+	text-transform: capitalize !important;
+}
+
+/* FAQ: deep maroon section, white accordion cards, heading center. */
+body.shopeyai-book-org [class*="saas-faq"],
+body.shopeyai-book-org .is-style-faq-outline-grid {
+	background: linear-gradient(180deg, var(--bo-deep) 0%, #571826 100%) !important;
+	padding-top: 48px !important;
+	padding-bottom: 48px !important;
+}
+body.shopeyai-book-org [class*="saas-faq"] > h1,
+body.shopeyai-book-org [class*="saas-faq"] > h2,
+body.shopeyai-book-org [class*="saas-faq"] > div > h2,
+body.shopeyai-book-org .is-style-faq-outline-grid > h2 {
+	text-align: center !important;
+	color: #FFFFFF !important;
+}
+body.shopeyai-book-org [class*="saas-faq"] details,
+body.shopeyai-book-org [class*="saas-faq"] [class*="item"],
+body.shopeyai-book-org [class*="saas-faq"] [class*="card"],
+body.shopeyai-book-org [class*="saas-faq"] li {
+	background: #FFFFFF !important;
+	border: 1px solid rgba(201, 162, 39, 0.4) !important;
+	border-radius: 14px !important;
+	box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22) !important;
+	color: var(--bo-ink) !important;
+}
+body.shopeyai-book-org [class*="saas-faq"] summary,
+body.shopeyai-book-org [class*="saas-faq"] button,
+body.shopeyai-book-org [class*="saas-faq"] h3 {
+	color: var(--bo-deep) !important;
+	font-weight: 700;
+}
+body.shopeyai-book-org [class*="saas-faq"] p {
+	color: var(--bo-ink) !important;
+}

@@ -18,3 +18,12 @@ function fix(){
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',fix);else fix();
 window.addEventListener('resize',fix);setTimeout(fix,800);
 })();
+(function(){function fix2(){
+ document.querySelectorAll('a,button').forEach(function(e){if(/donate/i.test(e.textContent)){e.style.setProperty('background','#C9A227','important');e.style.setProperty('color','#6E1F2E','important');e.style.setProperty('-webkit-text-fill-color','#6E1F2E','important');}});
+ var hero=document.querySelector('main section,main .wp-block-cover,main .wp-block-group');
+ if(hero&&!document.querySelector('.bo-hero-arrow2')){hero.style.position='relative';
+  ['‹','›'].forEach(function(t,i){var b=document.createElement('button');b.className='bo-hero-arrow2';b.textContent=t;
+   b.style.cssText='position:absolute;top:220px;'+(i?'right:16px':'left:16px')+';z-index:50;width:48px;height:48px;border-radius:50%;background:#8E2A3C;color:#fff;border:2px solid #C9A227;font-size:28px;cursor:pointer';
+   b.onclick=function(){window.scrollBy({left:i?300:-300,behavior:'smooth'});};document.body.appendChild(b);});}
+}
+setTimeout(fix2,600);})();

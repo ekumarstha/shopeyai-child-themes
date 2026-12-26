@@ -2733,3 +2733,17 @@ html body.shopeyai-book-org .bo-category-head{
  width:100%!important;max-width:1200px!important;margin:0 auto!important;text-align:center!important;box-sizing:border-box!important}
 html body.shopeyai-book-org.tax-product_cat main>*:has(>a[href="#"]>img),
 html body.shopeyai-book-org.tax-product_cat main>a[href="#"]:has(>img){display:none!important}
+
+/* 1.0.34 submenu dropdown top layer */
+html body.shopeyai-book-org .bo-menu-bar,
+html body.shopeyai-book-org .wp-block-navigation{position:relative!important;z-index:1000!important;overflow:visible!important}
+html body.shopeyai-book-org .wp-block-navigation__submenu-container,
+html body.shopeyai-book-org [class*="submenu"]{
+ position:absolute!important;top:100%!important;left:0!important;z-index:1002!important;
+ background:#fff!important;border:1px solid #E3D5D8!important;border-radius:12px!important;
+ box-shadow:0 16px 40px rgba(110,31,46,.18)!important;padding:8px!important;min-width:220px!important}
+html body.shopeyai-book-org .wp-block-navigation__submenu-container *,
+html body.shopeyai-book-org [class*="submenu"] *{
+ color:#6E1F2E!important;-webkit-text-fill-color:#6E1F2E!important}
+html body.shopeyai-book-org .wp-block-navigation__submenu-container a:hover{
+ background:#F7EDEA!important;border-radius:8px!important}

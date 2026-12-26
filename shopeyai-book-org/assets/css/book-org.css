@@ -2882,3 +2882,6 @@ html body.shopeyai-book-org.bo-sticky .bo-sticky-burger{display:inline-flex!impo
 html body.shopeyai-book-org .saas-header-search form,
 html body.shopeyai-book-org [class*="search-form"]{
  position:relative!important;z-index:20!important;margin:12px auto!important;max-width:560px!important}
+html body.shopeyai-book-org .saas-site-header{height:auto!important;overflow:visible!important}
+html body.shopeyai-book-org .saas-header-main{height:auto!important;min-height:96px!important;align-items:center!important}
+html body.shopeyai-book-org .bo-menu-bar,html body.shopeyai-book-org .saas-header-menu{position:static!important}

@@ -2854,3 +2854,7 @@ html body.shopeyai-book-org .bo-menu-bar,html body.shopeyai-book-org .saas-heade
  border:0!important;border-radius:0!important;box-shadow:none!important;padding:14px 0!important}
 html body.shopeyai-book-org .bo-menu-bar>*,html body.shopeyai-book-org .saas-header-menu>*{
  background:transparent!important;border:0!important;box-shadow:none!important}
+html body.shopeyai-book-org .bo-menu-bar,html body.shopeyai-book-org .saas-header-menu{
+ height:auto!important;min-height:52px!important;overflow:visible!important;line-height:1.4!important}
+html body.shopeyai-book-org .saas-header-actions a[href*="my-account"]{
+ display:inline-flex!important;visibility:visible!important;opacity:1!important;color:#6E1F2E!important}

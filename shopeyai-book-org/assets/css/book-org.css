@@ -2838,3 +2838,13 @@ html body.shopeyai-book-org .esm-testimonial-widget__avatar{
  flex:0 0 56px!important;width:56px!important;height:56px!important;border-radius:50%!important}
 html body.shopeyai-book-org .esm-testimonial-widget__quote-mark{height:28px!important}
 html body.shopeyai-book-org .esm-testimonial-widget__person{display:flex!important;align-items:center!important}
+
+/* 1.0.44 burger/profile/testimonial compact */
+html body.shopeyai-book-org .bo-sticky-burger{
+ width:auto!important;height:auto!important;min-height:44px!important;border-radius:999px!important;
+ display:inline-flex!important;align-items:center!important;flex:0 0 auto!important}
+html body.shopeyai-book-org .esm-testimonial-widget{padding:24px 16px!important}
+html body.shopeyai-book-org .esm-testimonial-widget__track{align-items:start!important}
+html body.shopeyai-book-org .esm-testimonial-widget__card{
+ height:auto!important;min-height:0!important;padding:22px!important;gap:8px!important}
+html body.shopeyai-book-org .esm-testimonial-widget__quote{flex:0 0 auto!important}

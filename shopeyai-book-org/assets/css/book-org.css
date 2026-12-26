@@ -2625,3 +2625,10 @@ html body.shopeyai-book-org .product-subtotal{background:transparent!important;c
 html body.shopeyai-book-org .wc-block-cart .wc-block-components-quantity-selector{margin:0!important}
 html body.shopeyai-book-org .woocommerce-cart .cart_totals,
 html body.shopeyai-book-org .wc-block-cart__sidebar{padding:16px!important}
+
+/* 1.0.27 category banner hide + head */
+html body.shopeyai-book-org.tax-product_cat main>a[href="#"],
+html body.shopeyai-book-org main>a[href="#"]:has(>img){display:none!important}
+html body.shopeyai-book-org .bo-category-head{text-align:center;padding:28px 20px 10px}
+html body.shopeyai-book-org .bo-category-head h1{color:#6E1F2E;margin:0 0 8px}
+html body.shopeyai-book-org .bo-category-head p{color:#555;margin:0}

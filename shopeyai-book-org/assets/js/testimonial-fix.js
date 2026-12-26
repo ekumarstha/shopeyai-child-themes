@@ -35,3 +35,16 @@ setTimeout(fix2,600);})();
  });
 }
 setTimeout(f,300);setTimeout(f,1200);})();
+(function(){function f(){
+ document.querySelectorAll('.esm-testimonial-widget__card,.esm-testimonial-widget__card *').forEach(function(e){
+  e.style.setProperty('flex','0 0 auto','important');e.style.setProperty('height','auto','important');e.style.setProperty('min-height','0','important');});
+ document.querySelectorAll('.esm-testimonial-widget__avatar').forEach(function(e){e.style.setProperty('width','56px','important');e.style.setProperty('height','56px','important');});
+ document.querySelectorAll('.bo-hero-arrow2').forEach(function(e){e.style.setProperty('top','340px','important');e.style.setProperty('z-index','9999','important');});
+}
+setInterval(f,1000);f();})();
+document.addEventListener('click',function(ev){
+ var t=ev.target.closest('a,button');if(!t||!/add to cart/i.test(t.textContent))return;
+ var d=document.createElement('div');d.textContent='✓ Added to cart';
+ d.style.cssText='position:fixed;bottom:24px;right:24px;z-index:99999;background:#6E1F2E;color:#fff;padding:14px 20px;border-radius:12px;font-weight:700;box-shadow:0 12px 30px rgba(0,0,0,.25)';
+ document.body.appendChild(d);setTimeout(function(){d.remove();},3000);
+},true);

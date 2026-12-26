@@ -1,68 +1,105 @@
-/* Book Store Org: contact section -> left info column, right form.
-   The contact block renders heading, info cards row, then form.
-   Restructure into a two-column layout (CSS grid in book-org.css);
-   mobile stacks info above form. Works with DB-overridden markup
-   as long as the contact form + info cards exist. */
+/* Book Store Org: contact -> left info column, right form (2 col).
+ *
+ * Live markup (saas/contact-form block render.php):
+ *   .saas-contact-form
+ *     h2.saas-contact-form__heading
+ *     p.saas-contact-form__description
+ *     .saas-contact-form__layout
+ *       form.saas-contact-form__form
+ *       aside.saas-contact-form__aside > img + ul.saas-contact-form__info > li cards
+ * The old script climbed from the form looking for a container whose
+ * direct children split into heading / info / form; here info (aside)
+ * is nested inside __layout beside the form, so infoChildren was
+ * empty and it bailed -- info cards stayed a row on top, form below.
+ *
+ * Fix: handle the known markup directly (tag + reorder aside before
+ * form), plus a sibling-blocks fallback (separate contact-info block
+ * next to the contact-form block in one section). CSS in book-org.css
+ * also lays this out with :has() alone if this script never runs.
+ * Mobile stacks info above form. */
 (function () {
 	'use strict';
 
-	function init() {
-		var form = document.querySelector(
-			'main form.saas-contact-form__form, main [class*="saas-contact"] form'
-		);
-		if (!form || form.closest('.bo-contact-layout')) {
-			return;
+	function tagNative(block) {
+		var layout = block.querySelector(':scope > .saas-contact-form__layout') ||
+			block.querySelector('.saas-contact-form__layout');
+		var form = block.querySelector('form.saas-contact-form__form, form');
+		var aside = block.querySelector('.saas-contact-form__aside');
+		if (!layout || !form || !aside) {
+			return false;
 		}
+		// Info left, form right in DOM order too (screen readers/tab).
+		if (aside.parentElement === layout && form.parentElement === layout &&
+				(form.compareDocumentPosition(aside) & Node.DOCUMENT_POSITION_FOLLOWING)) {
+			layout.insertBefore(aside, form);
+		}
+		block.classList.add('bo-contact-section');
+		layout.classList.add('bo-contact-layout', 'bo-contact-layout-native');
+		aside.classList.add('bo-contact-info-col');
+		form.classList.add('bo-contact-form-col');
+		Array.prototype.forEach.call(
+			block.querySelectorAll(':scope > h1, :scope > h2, :scope > p'),
+			function (el) { el.classList.add('bo-contact-heading'); }
+		);
+		return true;
+	}
 
-		// Climb to the container that also holds the heading/info cards.
+	function tagSiblings(form) {
+		// Separate info block + form block sharing a section ancestor.
 		var node = form;
-		var container = null;
-		while (node.parentElement && node.parentElement.tagName !== 'MAIN' &&
-				node.parentElement.tagName !== 'BODY') {
+		while (node.parentElement && node.parentElement.tagName !== 'BODY') {
 			var parent = node.parentElement;
-			if (parent.querySelector('h1, h2') &&
-					(parent.querySelector('[class*="info"]') ||
-					 parent.children.length > 2)) {
-				container = parent;
+			var info = parent.querySelector(
+				':scope > .saas-contact-info, :scope > [class*="contact-info"]'
+			);
+			var formBlock = null;
+			Array.prototype.forEach.call(parent.children, function (child) {
+				if (child.contains(form) && child !== info) {
+					formBlock = child;
+				}
+			});
+			if (info && formBlock && info !== formBlock) {
+				if (parent.querySelector('.bo-contact-layout')) {
+					return true;
+				}
+				var layout = document.createElement('div');
+				layout.className = 'bo-contact-layout';
+				info.classList.add('bo-contact-info-col');
+				formBlock.classList.add('bo-contact-form-col');
+				parent.insertBefore(layout, info);
+				layout.appendChild(info);
+				layout.appendChild(formBlock);
+				parent.classList.add('bo-contact-section');
+				Array.prototype.forEach.call(parent.children, function (child) {
+					if (/^H[1-6]$/.test(child.tagName) || child.tagName === 'P') {
+						child.classList.add('bo-contact-heading');
+					}
+				});
+				return true;
+			}
+			if (parent.tagName === 'MAIN') {
 				break;
 			}
 			node = parent;
 		}
-		if (!container) {
+		return false;
+	}
+
+	function init() {
+		var done = false;
+		Array.prototype.forEach.call(
+			document.querySelectorAll('main .saas-contact-form'),
+			function (block) { done = tagNative(block) || done; }
+		);
+		if (done) {
 			return;
 		}
-
-		// Direct children: heading/intro stay on top; the child holding
-		// the form goes right; other content children (info cards) left.
-		var formChild = null;
-		var infoChildren = [];
-		Array.prototype.forEach.call(container.children, function (child) {
-			if (child.contains(form)) {
-				formChild = child;
-			} else if (/^H[1-6]$/.test(child.tagName) ||
-					(child.tagName === 'P' && !child.querySelector('[class*="card"], [class*="info"]'))) {
-				child.classList.add('bo-contact-heading');
-			} else {
-				infoChildren.push(child);
-			}
-		});
-		if (!formChild || !infoChildren.length) {
-			return;
+		var form = document.querySelector(
+			'main form.saas-contact-form__form, main [class*="saas-contact"] form, main form'
+		);
+		if (form && !form.closest('.bo-contact-layout')) {
+			tagSiblings(form);
 		}
-
-		var layout = document.createElement('div');
-		layout.className = 'bo-contact-layout';
-		var infoCol = document.createElement('div');
-		infoCol.className = 'bo-contact-info-col';
-		var formCol = document.createElement('div');
-		formCol.className = 'bo-contact-form-col';
-
-		infoChildren.forEach(function (child) { infoCol.appendChild(child); });
-		formCol.appendChild(formChild);
-		layout.appendChild(infoCol);
-		layout.appendChild(formCol);
-		container.appendChild(layout);
-		container.classList.add('bo-contact-section');
 	}
 
 	if (document.readyState === 'loading') {

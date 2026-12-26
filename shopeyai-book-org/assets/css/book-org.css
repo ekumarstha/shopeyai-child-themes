@@ -2052,3 +2052,143 @@ body.shopeyai-book-org .bo-footer .bo-footer-brand .bo-logo img,
 body.shopeyai-book-org .saas-site-footer .wp-block-site-logo img,
 body.shopeyai-book-org footer.wp-block-template-part .wp-block-site-logo img{
  display:block!important;margin:0 auto!important}
+
+/* ===== 1.0.17 category/shop archive: no category pic, nice grid ===== */
+/* Scope: product category archives + shop archive, generic. */
+body.shopeyai-book-org.tax-product_cat main,
+body.shopeyai-book-org.post-type-archive-product main,
+body.saas-template-book-org.tax-product_cat main,
+body.saas-template-book-org.post-type-archive-product main{
+ max-width:1240px!important;margin:0 auto!important;padding:36px 24px 56px!important;box-sizing:border-box!important}
+/* Remove category picture/banner at top (header area only, never product covers) */
+body.shopeyai-book-org.tax-product_cat .woocommerce-products-header img,
+body.shopeyai-book-org.tax-product_cat .woocommerce-products-header .wp-block-image,
+body.shopeyai-book-org.tax-product_cat .woocommerce-products-header .wp-block-cover,
+body.shopeyai-book-org.tax-product_cat main [class*="category-hero"],
+body.shopeyai-book-org.tax-product_cat main [class*="category-banner"],
+body.shopeyai-book-org.tax-product_cat main [class*="archive-hero"],
+body.shopeyai-book-org.tax-product_cat main .term-image,
+body.shopeyai-book-org.tax-product_cat main .category-image,
+body.shopeyai-book-org.tax-product_cat main .wp-block-post-featured-image,
+body.shopeyai-book-org.post-type-archive-product .woocommerce-products-header img,
+body.shopeyai-book-org.post-type-archive-product main [class*="category-hero"],
+body.shopeyai-book-org.post-type-archive-product main [class*="archive-hero"]{
+ display:none!important;height:0!important;margin:0!important;padding:0!important}
+/* Centered maroon title + description */
+body.shopeyai-book-org.tax-product_cat .woocommerce-products-header,
+body.shopeyai-book-org.post-type-archive-product .woocommerce-products-header,
+body.shopeyai-book-org.tax-product_cat main .wp-block-query-title,
+body.shopeyai-book-org.post-type-archive-product main .wp-block-query-title{
+ text-align:center!important;margin:0 auto 10px!important;padding:0!important;background:transparent!important}
+body.shopeyai-book-org.tax-product_cat .woocommerce-products-header__title,
+body.shopeyai-book-org.post-type-archive-product .woocommerce-products-header__title,
+body.shopeyai-book-org.tax-product_cat main h1,
+body.shopeyai-book-org.post-type-archive-product main h1{
+ color:#6E1F2E!important;text-align:center!important;text-transform:capitalize!important;
+ font-size:clamp(2rem,4.5vw,3rem)!important;line-height:1.15!important;margin:0 auto 12px!important}
+body.shopeyai-book-org.tax-product_cat .term-description,
+body.shopeyai-book-org.tax-product_cat .woocommerce-products-header .term-description,
+body.shopeyai-book-org.tax-product_cat main .wp-block-term-description,
+body.shopeyai-book-org.post-type-archive-product .term-description{
+ text-align:center!important;max-width:760px!important;margin:0 auto 28px!important;color:#6B5D58!important;line-height:1.65!important}
+body.shopeyai-book-org.tax-product_cat .term-description p,
+body.shopeyai-book-org.tax-product_cat main .wp-block-term-description p{text-align:center!important;margin:0 0 10px!important}
+body.shopeyai-book-org.tax-product_cat .woocommerce-breadcrumb,
+body.shopeyai-book-org.post-type-archive-product .woocommerce-breadcrumb{
+ text-align:center!important;color:#6B5D58!important;margin:0 auto 18px!important;font-size:.92rem!important}
+body.shopeyai-book-org.tax-product_cat .woocommerce-breadcrumb a,
+body.shopeyai-book-org.post-type-archive-product .woocommerce-breadcrumb a{color:#8E2A3C!important}
+/* Result count + ordering row */
+body.shopeyai-book-org.tax-product_cat .woocommerce-result-count,
+body.shopeyai-book-org.post-type-archive-product .woocommerce-result-count{color:#6B5D58!important;margin:0 0 18px!important}
+body.shopeyai-book-org.tax-product_cat .woocommerce-ordering,
+body.shopeyai-book-org.post-type-archive-product .woocommerce-ordering{margin:0 0 18px!important}
+body.shopeyai-book-org.tax-product_cat .woocommerce-ordering select,
+body.shopeyai-book-org.post-type-archive-product .woocommerce-ordering select{
+ border:1.5px solid #E3D5D8!important;border-radius:999px!important;padding:10px 16px!important;color:#6E1F2E!important;background:#fff!important}
+/* Product grid */
+body.shopeyai-book-org.tax-product_cat ul.products,
+body.shopeyai-book-org.post-type-archive-product ul.products,
+body.shopeyai-book-org.tax-product_cat .wc-block-product-template,
+body.shopeyai-book-org.post-type-archive-product .wc-block-product-template,
+body.shopeyai-book-org.tax-product_cat .wp-block-woocommerce-product-collection ul,
+body.shopeyai-book-org.post-type-archive-product .wp-block-woocommerce-product-collection ul{
+ display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:24px!important;
+ list-style:none!important;margin:0!important;padding:0!important;width:100%!important}
+body.shopeyai-book-org.tax-product_cat ul.products::before,
+body.shopeyai-book-org.tax-product_cat ul.products::after,
+body.shopeyai-book-org.post-type-archive-product ul.products::before,
+body.shopeyai-book-org.post-type-archive-product ul.products::after{display:none!important;content:none!important}
+/* Cards clean maroon/gold */
+body.shopeyai-book-org.tax-product_cat ul.products li.product,
+body.shopeyai-book-org.post-type-archive-product ul.products li.product,
+body.shopeyai-book-org.tax-product_cat .wc-block-product,
+body.shopeyai-book-org.post-type-archive-product .wc-block-product,
+body.shopeyai-book-org.tax-product_cat .saas-product-card,
+body.shopeyai-book-org.post-type-archive-product .saas-product-card{
+ width:auto!important;max-width:none!important;margin:0!important;float:none!important;
+ background:#fff!important;border:1px solid #E3D5D8!important;border-top:4px solid #C9A227!important;
+ border-radius:16px!important;overflow:hidden!important;box-shadow:0 8px 24px rgba(110,31,46,.08)!important;
+ display:flex!important;flex-direction:column!important;text-align:center!important;box-sizing:border-box!important}
+body.shopeyai-book-org.tax-product_cat li.product img,
+body.shopeyai-book-org.post-type-archive-product li.product img,
+body.shopeyai-book-org.tax-product_cat .wc-block-product img,
+body.shopeyai-book-org.post-type-archive-product .wc-block-product img{
+ width:100%!important;aspect-ratio:3/4!important;object-fit:contain!important;object-position:top center!important;
+ background:#F2F2F2!important;margin:0!important;display:block!important}
+body.shopeyai-book-org.tax-product_cat li.product .woocommerce-loop-product__title,
+body.shopeyai-book-org.post-type-archive-product li.product .woocommerce-loop-product__title,
+body.shopeyai-book-org.tax-product_cat .wc-block-product .wp-block-post-title,
+body.shopeyai-book-org.post-type-archive-product .wc-block-product .wp-block-post-title{
+ color:#6E1F2E!important;text-align:center!important;font-size:1.05rem!important;line-height:1.35!important;padding:16px 16px 6px!important;margin:0!important}
+body.shopeyai-book-org.tax-product_cat li.product .price,
+body.shopeyai-book-org.post-type-archive-product li.product .price,
+body.shopeyai-book-org.tax-product_cat .wc-block-product .price,
+body.shopeyai-book-org.post-type-archive-product .wc-block-product .price,
+body.shopeyai-book-org.tax-product_cat .wp-block-woocommerce-product-price,
+body.shopeyai-book-org.post-type-archive-product .wp-block-woocommerce-product-price{
+ color:#8E2A3C!important;font-weight:800!important;font-size:1.15rem!important;text-align:center!important;margin:0 auto 6px!important;padding:0 16px!important}
+body.shopeyai-book-org.tax-product_cat li.product .star-rating,
+body.shopeyai-book-org.post-type-archive-product li.product .star-rating{margin:0 auto 8px!important;color:#C9A227!important}
+/* Add to cart padded button, inset in card */
+body.shopeyai-book-org.tax-product_cat li.product .button,
+body.shopeyai-book-org.tax-product_cat li.product .add_to_cart_button,
+body.shopeyai-book-org.post-type-archive-product li.product .button,
+body.shopeyai-book-org.post-type-archive-product li.product .add_to_cart_button,
+body.shopeyai-book-org.tax-product_cat .wc-block-product .wp-block-button__link,
+body.shopeyai-book-org.post-type-archive-product .wc-block-product .wp-block-button__link{
+ margin:auto 16px 16px!important;width:calc(100% - 32px)!important;box-sizing:border-box!important;
+ background:#8E2A3C!important;color:#fff!important;border:2px solid #8E2A3C!important;border-radius:999px!important;
+ padding:14px 20px!important;font-weight:800!important;text-transform:uppercase!important;letter-spacing:.04em!important;
+ text-align:center!important;line-height:1.2!important;display:block!important}
+body.shopeyai-book-org.tax-product_cat li.product .button:hover,
+body.shopeyai-book-org.post-type-archive-product li.product .button:hover,
+body.shopeyai-book-org.tax-product_cat .wc-block-product .wp-block-button__link:hover,
+body.shopeyai-book-org.post-type-archive-product .wc-block-product .wp-block-button__link:hover{
+ background:#6E1F2E!important;border-color:#C9A227!important;color:#fff!important}
+body.shopeyai-book-org.tax-product_cat .woocommerce-pagination,
+body.shopeyai-book-org.post-type-archive-product .woocommerce-pagination{text-align:center!important;margin:36px auto 0!important}
+@media(max-width:1024px){
+ body.shopeyai-book-org.tax-product_cat ul.products,
+ body.shopeyai-book-org.post-type-archive-product ul.products,
+ body.shopeyai-book-org.tax-product_cat .wc-block-product-template,
+ body.shopeyai-book-org.post-type-archive-product .wc-block-product-template{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+@media(max-width:900px){
+ body.shopeyai-book-org.tax-product_cat main,
+ body.shopeyai-book-org.post-type-archive-product main{padding:28px 16px 44px!important}
+ body.shopeyai-book-org.tax-product_cat ul.products,
+ body.shopeyai-book-org.post-type-archive-product ul.products,
+ body.shopeyai-book-org.tax-product_cat .wc-block-product-template,
+ body.shopeyai-book-org.post-type-archive-product .wc-block-product-template,
+ body.shopeyai-book-org.tax-product_cat .wp-block-woocommerce-product-collection ul,
+ body.shopeyai-book-org.post-type-archive-product .wp-block-woocommerce-product-collection ul{
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:16px!important}
+ body.shopeyai-book-org.tax-product_cat .woocommerce-result-count,
+ body.shopeyai-book-org.post-type-archive-product .woocommerce-result-count,
+ body.shopeyai-book-org.tax-product_cat .woocommerce-ordering,
+ body.shopeyai-book-org.post-type-archive-product .woocommerce-ordering{float:none!important;text-align:center!important}}
+@media(max-width:380px){
+ body.shopeyai-book-org.tax-product_cat ul.products,
+ body.shopeyai-book-org.post-type-archive-product ul.products,
+ body.shopeyai-book-org.tax-product_cat .wc-block-product-template,
+ body.shopeyai-book-org.post-type-archive-product .wc-block-product-template{grid-template-columns:1fr!important}}

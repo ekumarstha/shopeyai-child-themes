@@ -4,7 +4,7 @@
  btn.style.cssText='background:#8E2A3C;color:#fff;border:2px solid #C9A227;border-radius:999px;padding:10px 18px;font-weight:800;cursor:pointer';
  actions.appendChild(btn);
  var panel=document.createElement('div');panel.className='bo-sticky-menu-panel';
- panel.style.cssText='display:none;position:fixed;top:110px;left:0;right:0;z-index:1003;background:#6E1F2E;padding:18px;text-align:center;box-shadow:0 16px 40px rgba(0,0,0,.25)';
+ panel.style.cssText='display:none;position:fixed;top:150px;left:0;right:0;z-index:1003;background:#6E1F2E;padding:18px;text-align:center;box-shadow:0 16px 40px rgba(0,0,0,.25)';
  var nav=document.querySelector('.bo-menu-bar,.saas-header-menu,header nav,.saas-site-header nav');
  if(nav){var clone=nav.cloneNode(true);clone.querySelectorAll('a').forEach(function(a){a.style.cssText='color:#fff!important;-webkit-text-fill-color:#fff!important;font-weight:700;padding:10px 14px;display:inline-block;white-space:nowrap'});panel.appendChild(clone);}
  document.body.appendChild(panel);

@@ -814,3 +814,65 @@ body.saas-template-book-org .bo-book-grid-header h2 {
 	margin-left: 0 !important;
 	margin-right: 0 !important;
 }
+
+/* ===== 1.0.4 footer: partner down-center, no squeezed word-break ===== */
+/* Partner is its own full-width row below the footer columns. */
+body.saas-template-book-org .bo-footer .bo-partner {
+	width: 100% !important;
+	max-width: 720px !important;
+	margin: 28px auto 4px !important;
+	padding: 18px 16px 4px !important;
+	text-align: center !important;
+	box-sizing: border-box !important;
+}
+body.saas-template-book-org .bo-footer .bo-partner h4,
+body.saas-template-book-org .bo-footer .bo-partner .bo-partner-name {
+	text-align: center !important;
+	margin-left: auto !important;
+	margin-right: auto !important;
+	white-space: normal !important;
+	overflow-wrap: normal !important;
+	word-break: normal !important;
+	hyphens: none !important;
+}
+body.saas-template-book-org .bo-footer .bo-partner h4 { white-space: nowrap !important; }
+body.saas-template-book-org .bo-footer .bo-footer-cols > .wp-block-column { min-width: 0 !important; }
+@media (max-width: 900px) {
+	body.saas-template-book-org .bo-footer,
+	body.saas-template-book-org .bo-footer h3,
+	body.saas-template-book-org .bo-footer h4,
+	body.saas-template-book-org .bo-footer p,
+	body.saas-template-book-org .bo-footer li { text-align: center !important; }
+	/* Brand full width, Explore | Help side by side, Donate full width. */
+	body.saas-template-book-org .bo-footer .bo-footer-cols {
+		display: grid !important;
+		grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;
+		grid-template-areas: "brand brand" "explore help" "donate donate" !important;
+		gap: 26px 16px !important;
+		width: 100% !important;
+	}
+	body.saas-template-book-org .bo-footer .bo-footer-brand { grid-area: brand !important; }
+	body.saas-template-book-org .bo-footer .bo-footer-explore { grid-area: explore !important; }
+	body.saas-template-book-org .bo-footer .bo-footer-help { grid-area: help !important; }
+	body.saas-template-book-org .bo-footer .bo-footer-donate { grid-area: donate !important; }
+	body.saas-template-book-org .bo-footer .bo-footer-cols > .wp-block-column {
+		width: auto !important;
+		flex: none !important;
+		margin: 0 !important;
+	}
+	body.saas-template-book-org .bo-footer .bo-logo { margin-left: auto !important; margin-right: auto !important; }
+	body.saas-template-book-org .bo-footer .bo-donate-box {
+		width: 100% !important;
+		max-width: 560px !important;
+		margin-left: auto !important;
+		margin-right: auto !important;
+		box-sizing: border-box !important;
+		text-align: center !important;
+	}
+	body.saas-template-book-org .bo-footer .wp-block-buttons { justify-content: center !important; }
+	body.saas-template-book-org .bo-footer .bo-partner {
+		margin-top: 26px !important;
+		padding-top: 20px !important;
+		border-top: 1px solid rgba(255, 255, 255, 0.22) !important;
+	}
+}

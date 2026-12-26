@@ -2,9 +2,9 @@
 <div class="wp-block-group alignfull saas-site-footer bo-footer">
 <!-- wp:group {"align":"wide","layout":{"type":"constrained"}} -->
 <div class="wp-block-group alignwide">
-<!-- wp:columns -->
-<div class="wp-block-columns"><!-- wp:column -->
-<div class="wp-block-column"><!-- wp:site-logo {"width":96,"className":"bo-logo"} /-->
+<!-- wp:columns {"className":"bo-footer-cols"} -->
+<div class="wp-block-columns bo-footer-cols"><!-- wp:column {"className":"bo-footer-brand"} -->
+<div class="wp-block-column bo-footer-brand"><!-- wp:site-logo {"width":96,"className":"bo-logo"} /-->
 
 <!-- wp:paragraph -->
 <p>We share books and eBooks for learning, reflection and community education.</p>
@@ -13,8 +13,8 @@
 <!-- wp:saas/contact-info {"title":""} /--></div>
 <!-- /wp:column -->
 
-<!-- wp:column -->
-<div class="wp-block-column"><!-- wp:heading {"level":3} -->
+<!-- wp:column {"className":"bo-footer-explore"} -->
+<div class="wp-block-column bo-footer-explore"><!-- wp:heading {"level":3} -->
 <h3 class="wp-block-heading">Explore</h3>
 <!-- /wp:heading -->
 
@@ -23,28 +23,19 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 
-<!-- wp:column -->
-<div class="wp-block-column"><!-- wp:heading {"level":3} -->
+<!-- wp:column {"className":"bo-footer-help"} -->
+<div class="wp-block-column bo-footer-help"><!-- wp:heading {"level":3} -->
 <h3 class="wp-block-heading">Help</h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
 <p><a href="/my-account/">My Account</a><br><a href="/my-account/downloads/">My Downloads</a><br><a href="/privacy-policy/">Privacy Policy</a><br><a href="/contact/">Contact us</a></p>
 <!-- /wp:paragraph -->
-
-<!-- wp:group {"className":"bo-partner","layout":{"type":"constrained"}} -->
-<div class="wp-block-group bo-partner"><!-- wp:heading {"level":4} -->
-<h4 class="wp-block-heading">In association with</h4>
-<!-- /wp:heading -->
-
-<!-- wp:paragraph {"className":"bo-partner-name"} -->
-<p class="bo-partner-name">Our partner organization</p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:group --></div>
+</div>
 <!-- /wp:column -->
 
-<!-- wp:column -->
-<div class="wp-block-column"><!-- wp:group {"className":"bo-donate-box","layout":{"type":"constrained"}} -->
+<!-- wp:column {"className":"bo-footer-donate"} -->
+<div class="wp-block-column bo-footer-donate"><!-- wp:group {"className":"bo-donate-box","layout":{"type":"constrained"}} -->
 <div class="wp-block-group bo-donate-box"><!-- wp:heading {"level":3} -->
 <h3 class="wp-block-heading">Donate us</h3>
 <!-- /wp:heading -->
@@ -65,6 +56,16 @@
 <!-- /wp:group --></div>
 <!-- /wp:column --></div>
 <!-- /wp:columns -->
+<!-- wp:group {"className":"bo-partner","layout":{"type":"constrained"}} -->
+<div class="wp-block-group bo-partner"><!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">In association with</h4>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"bo-partner-name"} -->
+<p class="bo-partner-name">Our partner organization</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
 
 <!-- wp:separator {"align":"wide"} -->
 <hr class="wp-block-separator alignwide has-alpha-channel-opacity"/>

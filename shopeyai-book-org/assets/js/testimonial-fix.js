@@ -55,3 +55,8 @@ document.addEventListener('click',function(ev){
   e.style.setProperty('z-index','10005','important');});
 }
 setInterval(f,1000);f();})();
+document.addEventListener('click',function(ev){
+ var a=ev.target.closest('a[href*="my-account"]');if(!a)return;
+ var p=document.querySelector('[class*="account-dropdown"],[class*="profile-dropdown"]');
+ if(p){ev.preventDefault();p.style.setProperty('display',p.style.display==='block'?'none':'block','important');}
+},true);

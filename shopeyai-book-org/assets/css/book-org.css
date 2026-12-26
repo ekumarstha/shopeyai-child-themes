@@ -2670,3 +2670,27 @@ html body.shopeyai-book-org .saas-contact-form button[type="submit"],
 html body.shopeyai-book-org .saas-contact-form input[type="submit"]{
  background:#8E2A3C!important;color:#fff!important;border:2px solid #C9A227!important;
  border-radius:999px!important;padding:14px 36px!important;font-weight:700!important;width:100%!important;cursor:pointer!important}
+
+/* 1.0.30 sticky slim logo + hamburger right */
+html body.shopeyai-book-org .bo-sticky-burger{display:none}
+html body.shopeyai-book-org.bo-sticky .saas-site-header{
+ position:fixed!important;top:0!important;left:0!important;right:0!important;z-index:999!important;
+ padding:6px 0!important;box-shadow:0 4px 18px rgba(0,0,0,.15)!important;background:#FFF8EE!important}
+html body.shopeyai-book-org.bo-sticky .saas-header-main{padding:0 20px!important}
+html body.shopeyai-book-org.bo-sticky .saas-header-brand .wp-block-site-logo,
+html body.shopeyai-book-org.bo-sticky .bo-brand .bo-logo{
+ width:48px!important;height:48px!important;flex-basis:48px!important}
+html body.shopeyai-book-org.bo-sticky .saas-header-brand .wp-block-site-logo img,
+html body.shopeyai-book-org.bo-sticky .bo-brand .bo-logo img{
+ width:48px!important;height:48px!important;max-width:48px!important;max-height:48px!important}
+html body.shopeyai-book-org.bo-sticky .bo-tagline,
+html body.shopeyai-book-org.bo-sticky .saas-header-social,
+html body.shopeyai-book-org.bo-sticky .bo-menu-bar{display:none!important}
+html body.shopeyai-book-org.bo-sticky.bo-menu-open .bo-menu-bar{
+ display:block!important;position:fixed!important;top:60px!important;left:0!important;right:0!important;z-index:998!important}
+html body.shopeyai-book-org.bo-sticky .bo-sticky-burger{
+ display:inline-flex!important;align-items:center!important;justify-content:center!important;
+ width:44px!important;height:44px!important;border-radius:50%!important;
+ border:2px solid #C9A227!important;background:#8E2A3C!important;color:#fff!important;
+ font-size:20px!important;cursor:pointer!important;order:5!important}
+html body.shopeyai-book-org.bo-sticky main{padding-top:70px!important}

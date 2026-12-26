@@ -2612,3 +2612,16 @@ html body.shopeyai-book-org main [class*="testimonial"]{
  padding:32px 24px!important;max-width:1200px!important;margin:0 auto!important;box-sizing:border-box!important}
 html body.shopeyai-book-org .saas-testimonials,
 html body.shopeyai-book-org .shopeyai-testimonial-widget{background:transparent!important}
+
+/* 1.0.26 cart compact + toast */
+html body.shopeyai-book-org .bo-cart-toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:#6E1F2E;color:#fff;border:2px solid #C9A227;border-radius:999px;padding:12px 24px;font-weight:700;z-index:9999;opacity:0;transition:.3s;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+html body.shopeyai-book-org .bo-cart-toast.is-show{opacity:1;transform:translate(-50%,0)}
+html body.shopeyai-book-org .wc-block-cart .wc-block-cart-items__row td,
+html body.shopeyai-book-org .woocommerce-cart table.shop_table td{padding:12px 10px!important;vertical-align:middle!important}
+html body.shopeyai-book-org .wc-block-components-totals-item,
+html body.shopeyai-book-org .wc-block-cart__totals-title{padding:10px 14px!important}
+html body.shopeyai-book-org .wc-block-cart-item__total .wc-block-components-product-price,
+html body.shopeyai-book-org .product-subtotal{background:transparent!important;color:#6E1F2E!important;font-weight:700!important;padding:0!important}
+html body.shopeyai-book-org .wc-block-cart .wc-block-components-quantity-selector{margin:0!important}
+html body.shopeyai-book-org .woocommerce-cart .cart_totals,
+html body.shopeyai-book-org .wc-block-cart__sidebar{padding:16px!important}

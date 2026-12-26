@@ -1,0 +1,30 @@
+<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+
+<!-- wp:group {"tagName":"main","className":"bo-single-product","layout":{"type":"constrained"}} -->
+<main class="wp-block-group bo-single-product">
+	<!-- wp:columns -->
+	<div class="wp-block-columns">
+		<!-- wp:column {"width":"50%"} -->
+		<div class="wp-block-column" style="flex-basis:50%">
+			<!-- wp:woocommerce/product-image-gallery /-->
+		</div>
+		<!-- /wp:column -->
+
+		<!-- wp:column {"width":"50%"} -->
+		<div class="wp-block-column" style="flex-basis:50%">
+			<!-- wp:post-title {"level":1,"className":"bo-product-title"} /-->
+			<!-- wp:woocommerce/product-price {"className":"bo-product-price"} /-->
+			<!-- wp:post-excerpt /-->
+			<!-- wp:woocommerce/add-to-cart-form {"className":"bo-add-to-cart-form"} /-->
+			<!-- wp:woocommerce/product-meta /-->
+		</div>
+		<!-- /wp:column -->
+	</div>
+	<!-- /wp:columns -->
+
+	<!-- wp:woocommerce/product-details /-->
+	<!-- wp:woocommerce/related-products {"columns":4} /-->
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->

@@ -15,7 +15,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'SHOPEYAI_BOOK_ORG_VERSION', '1.0.9' );
+define( 'SHOPEYAI_BOOK_ORG_VERSION', '1.0.10' );
 
 /**
  * Enqueue parent base style + this child's design layer.
@@ -48,6 +48,14 @@ function shopeyai_book_org_enqueue_assets() {
 		array(),
 		SHOPEYAI_BOOK_ORG_VERSION,
 		false
+	);
+
+	wp_enqueue_script(
+		'shopeyai-book-org-hero-slider',
+		get_stylesheet_directory_uri() . '/assets/js/hero-slider.js',
+		array(),
+		SHOPEYAI_BOOK_ORG_VERSION,
+		true
 	);
 }
 add_action( 'wp_enqueue_scripts', 'shopeyai_book_org_enqueue_assets', 6 );
@@ -93,3 +101,23 @@ function shopeyai_book_org_add_to_cart_text() {
 }
 add_filter( 'woocommerce_product_add_to_cart_text', 'shopeyai_book_org_add_to_cart_text' );
 add_filter( 'woocommerce_product_single_add_to_cart_text', 'shopeyai_book_org_add_to_cart_text' );
+
+/**
+ * Grid button must actually add to cart when purchasable.
+ */
+function shopeyai_book_org_loop_add_to_cart_link( $link, $product ) {
+	if ( ! $product || ! $product->is_purchasable() || ! $product->is_in_stock() ) {
+		return $link;
+	}
+	$url = $product->add_to_cart_url();
+	return sprintf(
+		'<a href="%s" data-quantity="1" class="button product_type_%s add_to_cart_button ajax_add_to_cart bo-add-to-cart" data-product_id="%d" data-product_sku="%s" aria-label="%s" rel="nofollow">%s</a>',
+		esc_url( $url ),
+		esc_attr( $product->get_type() ),
+		absint( $product->get_id() ),
+		esc_attr( $product->get_sku() ),
+		esc_attr( sprintf( __( 'Add %s to your cart', 'shopeyai-book-org' ), $product->get_name() ) ),
+		esc_html__( 'Add to cart', 'shopeyai-book-org' )
+	);
+}
+add_filter( 'woocommerce_loop_add_to_cart_link', 'shopeyai_book_org_loop_add_to_cart_link', 20, 2 );

@@ -2604,3 +2604,11 @@ html body.shopeyai-book-org .saas-announcement-bar{
 html body.shopeyai-book-org [class*="announcement"] *{color:#fff!important;background:transparent!important}
 html body.shopeyai-book-org.tax-product_cat main .wp-block-cover,
 html body.shopeyai-book-org.archive main .wp-block-cover{display:none!important}
+
+/* 1.0.25 testimonial page padding, no bg color block */
+html body.shopeyai-book-org [class*="testimonial"]{
+ background:transparent!important}
+html body.shopeyai-book-org main [class*="testimonial"]{
+ padding:32px 24px!important;max-width:1200px!important;margin:0 auto!important;box-sizing:border-box!important}
+html body.shopeyai-book-org .saas-testimonials,
+html body.shopeyai-book-org .shopeyai-testimonial-widget{background:transparent!important}

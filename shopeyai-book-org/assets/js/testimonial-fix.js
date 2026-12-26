@@ -48,3 +48,10 @@ document.addEventListener('click',function(ev){
  d.style.cssText='position:fixed;bottom:24px;right:24px;z-index:99999;background:#6E1F2E;color:#fff;padding:14px 20px;border-radius:12px;font-weight:700;box-shadow:0 12px 30px rgba(0,0,0,.25)';
  document.body.appendChild(d);setTimeout(function(){d.remove();},3000);
 },true);
+(function(){function f(){
+ document.querySelectorAll('[class*="account-dropdown"],[class*="profile-dropdown"],[class*="account-menu"]').forEach(function(e){
+  e.style.setProperty('position','fixed','important');e.style.setProperty('top','120px','important');
+  e.style.setProperty('right','24px','important');e.style.setProperty('left','auto','important');
+  e.style.setProperty('z-index','10005','important');});
+}
+setInterval(f,1000);f();})();

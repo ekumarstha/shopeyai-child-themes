@@ -2632,3 +2632,15 @@ html body.shopeyai-book-org main>a[href="#"]:has(>img){display:none!important}
 html body.shopeyai-book-org .bo-category-head{text-align:center;padding:28px 20px 10px}
 html body.shopeyai-book-org .bo-category-head h1{color:#6E1F2E;margin:0 0 8px}
 html body.shopeyai-book-org .bo-category-head p{color:#555;margin:0}
+
+/* 1.0.28 top bar font white */
+html body.shopeyai-book-org .wp-site-blocks>*:first-child,
+html body.shopeyai-book-org header>*:first-child,
+html body.shopeyai-book-org [class*="announcement"],
+html body.shopeyai-book-org [class*="top-bar"]{
+ background:#8E2A3C!important;color:#fff!important}
+html body.shopeyai-book-org .wp-site-blocks>*:first-child *,
+html body.shopeyai-book-org header>*:first-child *,
+html body.shopeyai-book-org [class*="announcement"] *,
+html body.shopeyai-book-org [class*="top-bar"] *{
+ color:#fff!important;-webkit-text-fill-color:#fff!important}

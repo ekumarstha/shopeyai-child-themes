@@ -2831,3 +2831,10 @@ html body.shopeyai-book-org .saas-header-actions [class*="user-menu"]{
  padding:10px!important;z-index:1004!important}
 html body.shopeyai-book-org .saas-header-actions [class*="dropdown"] a{
  display:block!important;padding:10px 12px!important;color:#6E1F2E!important;-webkit-text-fill-color:#6E1F2E!important}
+
+/* 1.0.43 testimonial widget no stretch */
+html body.shopeyai-book-org .esm-testimonial-widget__card>*{flex:0 0 auto!important;height:auto!important;min-height:0!important}
+html body.shopeyai-book-org .esm-testimonial-widget__avatar{
+ flex:0 0 56px!important;width:56px!important;height:56px!important;border-radius:50%!important}
+html body.shopeyai-book-org .esm-testimonial-widget__quote-mark{height:28px!important}
+html body.shopeyai-book-org .esm-testimonial-widget__person{display:flex!important;align-items:center!important}

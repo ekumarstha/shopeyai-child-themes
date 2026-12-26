@@ -2877,3 +2877,5 @@ html body.shopeyai-book-org .esm-testimonial-widget__stars{color:#E69A00!importa
 html body.shopeyai-book-org .esm-testimonial-widget__quote{font-style:italic!important;font-size:18px!important;line-height:1.5!important;color:#222!important}
 html body.shopeyai-book-org .esm-testimonial-widget__name{color:#6E1F2E!important;font-size:22px!important}
 html body.shopeyai-book-org .esm-testimonial-widget__avatar{border:3px solid #C9A227!important}
+html body.shopeyai-book-org:not(.bo-sticky) .bo-sticky-burger{display:none!important}
+html body.shopeyai-book-org.bo-sticky .bo-sticky-burger{display:inline-flex!important}

@@ -2013,3 +2013,42 @@ body.shopeyai-book-org header img.custom-logo{
  body.shopeyai-book-org header .wp-block-site-logo,body.shopeyai-book-org .saas-header-brand .wp-block-site-logo,body.shopeyai-book-org .bo-logo,body.shopeyai-book-org header .custom-logo-link{width:84px!important;height:84px!important;flex-basis:84px!important}
  body.shopeyai-book-org header .wp-block-site-logo img,body.shopeyai-book-org .saas-header-brand .wp-block-site-logo img,body.shopeyai-book-org .bo-logo img,body.shopeyai-book-org header img.custom-logo{width:84px!important;height:84px!important;max-width:84px!important;max-height:84px!important}
 }
+
+/* ===== 1.0.16 footer brand contact center ===== */
+/* Brand column: logo, name, tagline, intro, phone/email/address all
+   centered desktop+mobile. Strong selectors for DB-override markup
+   (saas-site-footer / template-part footer, contact-info block). */
+body.shopeyai-book-org .bo-footer .bo-footer-brand,
+body.saas-template-book-org .bo-footer .bo-footer-brand,
+body.shopeyai-book-org .saas-site-footer .bo-footer-brand,
+body.shopeyai-book-org footer.wp-block-template-part .bo-footer-brand,
+body.shopeyai-book-org .saas-site-footer .wp-block-columns>.wp-block-column:first-child,
+body.shopeyai-book-org footer.wp-block-template-part .wp-block-columns>.wp-block-column:first-child{
+ text-align:center!important;align-items:center!important;justify-items:center!important}
+body.shopeyai-book-org .bo-footer .bo-footer-brand *,
+body.shopeyai-book-org .saas-site-footer .bo-footer-brand *,
+body.shopeyai-book-org footer.wp-block-template-part .bo-footer-brand *,
+body.shopeyai-book-org .saas-site-footer .wp-block-columns>.wp-block-column:first-child *,
+body.shopeyai-book-org footer.wp-block-template-part .wp-block-columns>.wp-block-column:first-child *{
+ text-align:center!important}
+body.shopeyai-book-org .bo-footer .bo-footer-brand>*,
+body.shopeyai-book-org .saas-site-footer .wp-block-columns>.wp-block-column:first-child>*,
+body.shopeyai-book-org footer.wp-block-template-part .wp-block-columns>.wp-block-column:first-child>*{
+ margin-left:auto!important;margin-right:auto!important}
+/* Contact-info block rows (phone/email/address): center flex rows */
+body.shopeyai-book-org .bo-footer .bo-footer-brand [class*="contact"],
+body.shopeyai-book-org .saas-site-footer .wp-block-columns>.wp-block-column:first-child [class*="contact"],
+body.shopeyai-book-org footer.wp-block-template-part .wp-block-columns>.wp-block-column:first-child [class*="contact"]{
+ display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;text-align:center!important;margin-left:auto!important;margin-right:auto!important;width:100%!important}
+body.shopeyai-book-org .bo-footer .bo-footer-brand [class*="contact"]>*,
+body.shopeyai-book-org .saas-site-footer .wp-block-columns>.wp-block-column:first-child [class*="contact"]>*{
+ display:flex!important;align-items:center!important;justify-content:center!important;text-align:center!important;margin-left:auto!important;margin-right:auto!important;float:none!important}
+/* Footer logo stays big + centered (beat header .bo-logo sizing) */
+body.shopeyai-book-org .bo-footer .bo-footer-brand .bo-logo,
+body.shopeyai-book-org .saas-site-footer .wp-block-site-logo,
+body.shopeyai-book-org footer.wp-block-template-part .wp-block-site-logo{
+ display:block!important;margin:0 auto 14px!important;text-align:center!important}
+body.shopeyai-book-org .bo-footer .bo-footer-brand .bo-logo img,
+body.shopeyai-book-org .saas-site-footer .wp-block-site-logo img,
+body.shopeyai-book-org footer.wp-block-template-part .wp-block-site-logo img{
+ display:block!important;margin:0 auto!important}

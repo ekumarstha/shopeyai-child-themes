@@ -2512,3 +2512,63 @@ html body.shopeyai-book-org .saas-header-menu nav.wp-block-navigation a:focus{
   justify-content:flex-start!important}
  html body.shopeyai-book-org .saas-header-social{padding:0 16px 8px!important;justify-content:center!important}
 }
+
+/* ===== 1.0.21 slider side arrows, red top bar, category header, footer ===== */
+/* Top welcome/announcement bar: little red background full width, no white row. */
+html body.shopeyai-book-org .saas-header-top,
+html body.shopeyai-book-org .bo-top-bar,
+html body.shopeyai-book-org header .saas-header-announcement,
+html body.shopeyai-book-org .saas-site-header>.wp-block-group:first-child{
+ background:#8E2A3C!important;color:#fff!important}
+html body.shopeyai-book-org .saas-header-top *,
+html body.shopeyai-book-org .bo-top-bar *{color:#fff!important}
+/* Slider: left/right arrows at sides, vertically centered, big tap target. */
+html body.shopeyai-book-org .bo-hero-slider,
+html body.shopeyai-book-org .bo-ph-slider{position:relative!important}
+html body.shopeyai-book-org .bo-hero-nav{
+ position:absolute!important;inset:0!important;bottom:0!important;
+ display:block!important;pointer-events:none!important;z-index:20!important}
+html body.shopeyai-book-org .bo-hero-nav .bo-hero-arrow{
+ position:absolute!important;top:50%!important;transform:translateY(-50%)!important;
+ width:52px!important;height:52px!important;min-width:52px!important;
+ display:flex!important;align-items:center!important;justify-content:center!important;
+ border-radius:50%!important;border:2px solid #C9A227!important;
+ background:rgba(110,31,46,.92)!important;color:#fff!important;
+ font-size:34px!important;line-height:1!important;cursor:pointer!important;
+ pointer-events:auto!important;box-shadow:0 4px 14px rgba(0,0,0,.25)!important;padding:0 0 4px!important}
+html body.shopeyai-book-org .bo-hero-nav .bo-hero-arrow:first-child{left:16px!important}
+html body.shopeyai-book-org .bo-hero-nav .bo-hero-arrow:last-child{right:16px!important}
+html body.shopeyai-book-org .bo-hero-nav .bo-hero-arrow:hover,
+html body.shopeyai-book-org .bo-hero-nav .bo-hero-arrow:focus-visible{
+ background:#8E2A3C!important;color:#E8C766!important;outline:2px solid #fff!important}
+html body.shopeyai-book-org .bo-hero-nav .bo-hero-dots{
+ position:absolute!important;left:50%!important;bottom:14px!important;
+ transform:translateX(-50%)!important;display:flex!important;gap:8px!important;
+ pointer-events:auto!important}
+@media(max-width:900px){
+ html body.shopeyai-book-org .bo-hero-nav .bo-hero-arrow{
+  width:44px!important;height:44px!important;min-width:44px!important;font-size:28px!important}
+ html body.shopeyai-book-org .bo-hero-nav .bo-hero-arrow:first-child{left:8px!important}
+ html body.shopeyai-book-org .bo-hero-nav .bo-hero-arrow:last-child{right:8px!important}
+}
+/* Category archive: no big top image, just name + little description. */
+html body.shopeyai-book-org.archive .wp-block-cover,
+html body.shopeyai-book-org.tax-product_cat .wp-block-cover,
+html body.shopeyai-book-org .woocommerce-products-header .wp-block-cover,
+html body.shopeyai-book-org .saas-category-hero,
+html body.shopeyai-book-org [class*="category-hero"],
+html body.shopeyai-book-org [class*="archive-hero"] img,
+html body.shopeyai-book-org .woocommerce-products-header img{display:none!important}
+html body.shopeyai-book-org .woocommerce-products-header{
+ text-align:center!important;padding:28px 20px 8px!important;background:transparent!important}
+html body.shopeyai-book-org .woocommerce-products-header .page-title{
+ color:#6E1F2E!important;margin:0 0 8px!important}
+html body.shopeyai-book-org .term-description{
+ max-width:720px!important;margin:0 auto!important;text-align:center!important;color:#444!important}
+/* Footer: no map, no second logo anywhere in footer. */
+html body.shopeyai-book-org footer iframe,
+html body.shopeyai-book-org .saas-site-footer iframe,
+html body.shopeyai-book-org footer [class*="map"],
+html body.shopeyai-book-org .saas-site-footer [class*="map"],
+html body.shopeyai-book-org footer .saas-contact-info__brand,
+html body.shopeyai-book-org footer .saas-contact-info__logo{display:none!important}

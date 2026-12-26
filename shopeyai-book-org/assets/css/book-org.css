@@ -2595,3 +2595,12 @@ html body.shopeyai-book-org .saas-product-card,
 html body.shopeyai-book-org .saas-product-carousel .saas-product-card{height:auto!important}
 html body.shopeyai-book-org .saas-product-card__image{
  min-height:0!important;height:auto!important;aspect-ratio:1/1!important}
+
+/* 1.0.24 announcement bar red, category/testimonial polish */
+html body.shopeyai-book-org [class*="announcement"],
+html body.shopeyai-book-org .saas-announcement-bar{
+ background:#8E2A3C!important;color:#fff!important;text-align:center!important;
+ padding:8px 16px!important;margin:0!important;width:100%!important;box-sizing:border-box!important}
+html body.shopeyai-book-org [class*="announcement"] *{color:#fff!important;background:transparent!important}
+html body.shopeyai-book-org.tax-product_cat main .wp-block-cover,
+html body.shopeyai-book-org.archive main .wp-block-cover{display:none!important}

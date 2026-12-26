@@ -2727,3 +2727,9 @@ html body.shopeyai-book-org [class*="user-menu"] *{
 html body.shopeyai-book-org [class*="account-dropdown"] a:hover,
 html body.shopeyai-book-org [class*="profile-dropdown"] a:hover{
  background:#F7EDEA!important;border-radius:8px!important}
+
+/* 1.0.33 category no maroon banner box, head centered */
+html body.shopeyai-book-org .bo-category-head{
+ width:100%!important;max-width:1200px!important;margin:0 auto!important;text-align:center!important;box-sizing:border-box!important}
+html body.shopeyai-book-org.tax-product_cat main>*:has(>a[href="#"]>img),
+html body.shopeyai-book-org.tax-product_cat main>a[href="#"]:has(>img){display:none!important}

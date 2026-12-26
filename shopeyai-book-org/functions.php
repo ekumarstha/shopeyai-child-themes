@@ -15,7 +15,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'SHOPEYAI_BOOK_ORG_VERSION', '1.0.5' );
+define( 'SHOPEYAI_BOOK_ORG_VERSION', '1.0.6' );
 
 /**
  * Enqueue parent base style + this child's design layer.
@@ -37,6 +37,17 @@ function shopeyai_book_org_enqueue_assets() {
 		get_stylesheet_directory_uri() . '/assets/css/book-org.css',
 		array( 'saas-storefront-custom', 'shopeyai-book-org-parent' ),
 		SHOPEYAI_BOOK_ORG_VERSION
+	);
+
+	// Header search icon toggle. Loaded in <head> (small, no deps) so
+	// it can flag JS availability before paint and avoid a flash of
+	// the inline search row; init itself waits for DOMContentLoaded.
+	wp_enqueue_script(
+		'shopeyai-book-org-search-toggle',
+		get_stylesheet_directory_uri() . '/assets/js/search-toggle.js',
+		array(),
+		SHOPEYAI_BOOK_ORG_VERSION,
+		false
 	);
 }
 add_action( 'wp_enqueue_scripts', 'shopeyai_book_org_enqueue_assets', 6 );

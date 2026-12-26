@@ -1106,3 +1106,204 @@ body.shopeyai-book-org .bo-menu-bar {
 		flex-basis: 60px !important;
 	}
 }
+
+/* ===== 1.0.6 search icon toggle (icon only, click shows box) ===== */
+/* With JS, inline search row is hidden until the icon opens the panel.
+   Without JS the form stays visible (no html.bo-search-js class). */
+html.bo-search-js body.shopeyai-book-org .saas-header-main .saas-header-search {
+	display: none !important;
+}
+body.shopeyai-book-org .bo-search-toggle {
+	display: inline-flex !important;
+	align-items: center !important;
+	justify-content: center !important;
+	width: 44px !important;
+	height: 44px !important;
+	min-width: 44px !important;
+	padding: 0 !important;
+	margin: 0 !important;
+	border: 0 !important;
+	border-radius: 50% !important;
+	background: transparent !important;
+	color: var(--bo-primary) !important;
+	cursor: pointer !important;
+	box-shadow: none !important;
+}
+body.shopeyai-book-org .bo-search-toggle:hover,
+body.shopeyai-book-org .bo-search-toggle:focus-visible,
+body.shopeyai-book-org .bo-search-toggle.is-open {
+	background: var(--bo-primary) !important;
+	color: #FFFFFF !important;
+	outline: none !important;
+}
+body.shopeyai-book-org .bo-search-panel {
+	width: 100% !important;
+	max-height: 0;
+	opacity: 0;
+	overflow: hidden;
+	transition: max-height 0.25s ease, opacity 0.25s ease;
+}
+body.shopeyai-book-org .bo-search-panel.is-open {
+	max-height: 120px;
+	opacity: 1;
+}
+body.shopeyai-book-org .bo-search-panel-inner {
+	display: flex !important;
+	align-items: center !important;
+	gap: 10px !important;
+	max-width: 720px;
+	margin: 0 auto;
+	padding: 12px 4px 4px;
+	box-sizing: border-box;
+}
+body.shopeyai-book-org .bo-search-panel .saas-header-search {
+	display: block !important;
+	flex: 1 1 auto !important;
+	min-width: 0 !important;
+	width: auto !important;
+	max-width: none !important;
+	margin: 0 !important;
+}
+/* Expanded box: single clean pill, maroon button inside right. */
+body.shopeyai-book-org .bo-search-panel form,
+body.shopeyai-book-org .bo-search-panel .saas-product-search {
+	position: relative !important;
+	display: flex !important;
+	align-items: center !important;
+	width: 100% !important;
+	border: 1.5px solid var(--bo-border) !important;
+	border-radius: 999px !important;
+	background: #FFFFFF !important;
+	padding: 3px !important;
+	box-shadow: 0 6px 18px rgba(110, 31, 46, 0.12) !important;
+	margin: 0 !important;
+}
+body.shopeyai-book-org .bo-search-panel input[type="search"],
+body.shopeyai-book-org .bo-search-panel input[type="text"] {
+	flex: 1 1 auto !important;
+	min-width: 0 !important;
+	border: 0 !important;
+	border-radius: 999px !important;
+	box-shadow: none !important;
+	outline: none !important;
+	background: transparent !important;
+	color: var(--bo-ink) !important;
+	padding: 10px 52px 10px 18px !important;
+}
+body.shopeyai-book-org .bo-search-panel form button[type="submit"],
+body.shopeyai-book-org .bo-search-panel .saas-product-search button {
+	position: absolute !important;
+	right: 4px !important;
+	top: 50% !important;
+	transform: translateY(-50%) !important;
+	width: 42px !important;
+	height: 42px !important;
+	min-width: 42px !important;
+	border: 0 !important;
+	border-radius: 50% !important;
+	background: var(--bo-primary) !important;
+	color: #FFFFFF !important;
+	display: inline-flex !important;
+	align-items: center !important;
+	justify-content: center !important;
+	padding: 0 !important;
+	margin: 0 !important;
+}
+body.shopeyai-book-org .bo-search-close {
+	flex: 0 0 40px !important;
+	width: 40px !important;
+	height: 40px !important;
+	border: 1.5px solid var(--bo-border) !important;
+	border-radius: 50% !important;
+	background: #FFFFFF !important;
+	color: var(--bo-primary) !important;
+	font-size: 1.4rem !important;
+	line-height: 1 !important;
+	cursor: pointer !important;
+	padding: 0 !important;
+}
+body.shopeyai-book-org .bo-search-close:hover,
+body.shopeyai-book-org .bo-search-close:focus-visible {
+	background: var(--bo-primary) !important;
+	color: #FFFFFF !important;
+	outline: none !important;
+}
+/* Mobile header: row 1 full line logo left + site name right,
+   row 2 below: Donate + cart + account + search icon. */
+@media (max-width: 900px) {
+	body.shopeyai-book-org .saas-header-main {
+		flex-direction: column !important;
+		flex-wrap: nowrap !important;
+		align-items: stretch !important;
+		text-align: left !important;
+		gap: 12px !important;
+		width: 100% !important;
+	}
+	body.shopeyai-book-org .saas-header-brand,
+	body.shopeyai-book-org .bo-brand {
+		display: flex !important;
+		flex-direction: row !important;
+		flex-wrap: nowrap !important;
+		align-items: center !important;
+		justify-content: flex-start !important;
+		gap: 14px !important;
+		width: 100% !important;
+		min-width: 0 !important;
+	}
+	body.shopeyai-book-org .bo-logo,
+	body.shopeyai-book-org .bo-brand .wp-block-site-logo,
+	body.shopeyai-book-org .saas-header-brand .wp-block-site-logo {
+		width: 72px !important;
+		height: 72px !important;
+		flex: 0 0 72px !important;
+		border-radius: 50% !important;
+		overflow: hidden !important;
+	}
+	body.shopeyai-book-org .bo-logo img,
+	body.shopeyai-book-org .bo-brand .wp-block-site-logo img,
+	body.shopeyai-book-org .saas-header-brand .wp-block-site-logo img {
+		width: 100% !important;
+		height: 100% !important;
+		object-fit: cover !important;
+		border-radius: 50% !important;
+	}
+	body.shopeyai-book-org .saas-header-brand-text {
+		display: block !important;
+		flex: 1 1 auto !important;
+		min-width: 0 !important;
+		text-align: left !important;
+	}
+	body.shopeyai-book-org .saas-header-brand-text .wp-block-site-title,
+	body.shopeyai-book-org .saas-header-brand-text .wp-block-site-title a {
+		display: block !important;
+		white-space: normal !important;
+		overflow: visible !important;
+		text-overflow: clip !important;
+		font-size: clamp(1.25rem, 6vw, 1.7rem) !important;
+		line-height: 1.15 !important;
+	}
+	body.shopeyai-book-org .bo-tagline {
+		font-size: 0.88rem !important;
+		margin-top: 3px !important;
+	}
+	body.shopeyai-book-org .saas-header-actions {
+		display: flex !important;
+		flex-wrap: nowrap !important;
+		align-items: center !important;
+		justify-content: space-between !important;
+		width: 100% !important;
+		margin-left: 0 !important;
+		gap: 10px !important;
+	}
+	body.shopeyai-book-org .bo-donate-btn .wp-block-button__link {
+		padding: 9px 18px !important;
+	}
+	/* Row 2 order: Donate, cart, account, search icon. */
+	body.shopeyai-book-org .saas-header-actions .wp-block-buttons { order: 1 !important; }
+	body.shopeyai-book-org .saas-header-actions [class*="cart"] { order: 2 !important; }
+	body.shopeyai-book-org .saas-header-actions [class*="account"] { order: 3 !important; }
+	body.shopeyai-book-org .saas-header-actions .bo-search-toggle { order: 4 !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+	body.shopeyai-book-org .bo-search-panel { transition: none; }
+}

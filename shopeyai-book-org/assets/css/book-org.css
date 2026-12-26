@@ -2808,3 +2808,15 @@ html body.shopeyai-book-org .saas-testimonial-card__quote{font-size:28px!importa
  html body.shopeyai-book-org .saas-testimonials__items{grid-template-columns:1fr!important}
  html body.shopeyai-book-org .saas-header-main{flex-wrap:wrap!important}
 }
+
+/* 1.0.38 donate gold + profile dropdown top layer */
+html body.shopeyai-book-org .bo-donate,html body.shopeyai-book-org a[href*="donate" i],
+html body.shopeyai-book-org .saas-header-actions a[href="/contact/"]{
+ background:#C9A227!important;color:#6E1F2E!important;-webkit-text-fill-color:#6E1F2E!important;
+ border:2px solid #8E2A3C!important;font-weight:800!important}
+html body.shopeyai-book-org .saas-site-header{position:relative!important;z-index:1000!important;overflow:visible!important}
+html body.shopeyai-book-org .saas-header-main,html body.shopeyai-book-org .saas-header-actions{overflow:visible!important}
+html body.shopeyai-book-org [class*="account-dropdown"],html body.shopeyai-book-org [class*="profile-dropdown"],
+html body.shopeyai-book-org [class*="account-menu"],html body.shopeyai-book-org [class*="user-menu"]{
+ position:absolute!important;top:calc(100% + 8px)!important;right:0!important;z-index:1002!important;
+ background:#fff!important;color:#6E1F2E!important;box-shadow:0 16px 40px rgba(0,0,0,.18)!important}

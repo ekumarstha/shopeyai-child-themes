@@ -5,6 +5,9 @@
  actions.appendChild(btn);
  var panel=document.createElement('div');panel.className='bo-sticky-menu-panel';
  panel.style.cssText='display:none;position:fixed;top:104px;left:12px;right:12px;z-index:1003;background:#6E1F2E;padding:8px;border-radius:16px;box-shadow:0 16px 40px rgba(0,0,0,.25);max-height:70vh;overflow:auto';
+ var close=document.createElement('button');close.type='button';close.setAttribute('aria-label','Close menu');close.textContent='×';
+ close.style.cssText='position:absolute;top:8px;right:8px;width:40px;height:40px;border-radius:50%;background:#fff;color:#6E1F2E;border:0;font-size:26px;line-height:1;cursor:pointer;z-index:2';
+ panel.appendChild(close);
  var seen={};
  document.querySelectorAll('.bo-menu-bar a,.saas-header-menu a').forEach(function(a){
   var t=(a.textContent||'').trim();if(!t||seen[t])return;seen[t]=1;
@@ -13,8 +16,10 @@
   panel.appendChild(l);
  });
  document.body.appendChild(panel);
- btn.addEventListener('click',function(){panel.style.display=panel.style.display==='none'?'block':'none';document.body.classList.toggle('bo-menu-open',panel.style.display==='block');});
- function onScroll(){var s=window.scrollY>180;document.body.classList.toggle('bo-sticky',s);btn.style.display=s?'inline-flex':'none';if(!s){panel.style.display='none';document.body.classList.remove('bo-menu-open');}}
+ function setMenu(open){panel.style.display=open?'block':'none';btn.textContent=open?'×':'☰';btn.setAttribute('aria-label',open?'Close menu':'Menu');document.body.classList.toggle('bo-menu-open',open);}
+ btn.addEventListener('click',function(){setMenu(panel.style.display==='none');});
+ close.addEventListener('click',function(){setMenu(false);});
+ function onScroll(){var s=window.scrollY>180;document.body.classList.toggle('bo-sticky',s);btn.style.display=s?'inline-flex':'none';if(!s){panel.style.display='none';btn.textContent='☰';document.body.classList.remove('bo-menu-open');}}
  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();})();

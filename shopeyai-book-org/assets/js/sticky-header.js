@@ -6,6 +6,11 @@
  if(!actions.querySelector('.bo-profile-icon')){
   var prof=document.createElement('a');prof.className='bo-profile-icon';prof.href='/my-account/';prof.setAttribute('aria-label','Account');prof.textContent='👤';
   prof.style.cssText='order:3;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;min-width:44px;border-radius:50%;background:#8E2A3C;color:#fff;text-decoration:none;font-size:20px;line-height:1';
+  var pmenu=document.createElement('div');pmenu.className='bo-profile-menu';pmenu.style.cssText='display:none;position:fixed;top:190px;right:12px;z-index:1004;background:#fff;border-radius:14px;box-shadow:0 16px 40px rgba(110,31,46,.22);padding:8px;width:230px';
+  [['Dashboard','/my-account/'],['Orders','/my-account/orders/'],['Downloads','/my-account/downloads/'],['Addresses','/my-account/edit-address/'],['Account details','/my-account/edit-account/'],['Logout','/my-account/customer-logout/']].forEach(function(x){var a=document.createElement('a');a.href=x[1];a.textContent=x[0];a.style.cssText='display:block;padding:11px 14px;color:#6E1F2E;text-decoration:none;border-bottom:1px solid #F0E2E5;font-weight:600';pmenu.appendChild(a);});
+  document.body.appendChild(pmenu);
+  prof.addEventListener('click',function(e){e.preventDefault();var r=prof.getBoundingClientRect();pmenu.style.top=(r.bottom+8)+'px';pmenu.style.display=pmenu.style.display==='none'?'block':'none';});
+  document.addEventListener('click',function(e){if(!pmenu.contains(e.target)&&e.target!==prof)pmenu.style.display='none';});
   var cart=actions.querySelector('[class*="cart"]');if(cart)actions.insertBefore(prof,cart);else actions.insertBefore(prof,btn);
  }
  var panel=document.createElement('div');panel.className='bo-sticky-menu-panel';

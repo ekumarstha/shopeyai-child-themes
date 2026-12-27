@@ -3132,3 +3132,9 @@ html body.shopeyai-book-org .bo-menu-bar,html body.shopeyai-book-org .saas-heade
  html body.shopeyai-book-org .bo-profile-icon{order:3!important}
  html body.shopeyai-book-org.bo-sticky .bo-profile-icon{width:36px!important;height:36px!important;min-width:36px!important}
 }
+
+/* 1.0.73 mobile top bar hide + profile submenu */
+@media(max-width:900px){
+ html body.shopeyai-book-org .wp-block-saas-announcement-bar,
+ html body.shopeyai-book-org [class*="announcement-bar"]{display:none!important}
+}

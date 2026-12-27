@@ -3057,3 +3057,22 @@ html body.shopeyai-book-org .bo-menu-bar,html body.shopeyai-book-org .saas-heade
  html body.shopeyai-book-org.bo-sticky.bo-menu-open>.bo-menu-bar,
  html body.shopeyai-book-org.bo-sticky.bo-menu-open header .bo-menu-bar{display:none!important}
 }
+
+/* 1.0.68 mobile search/profile/addtocart fix */
+@media(max-width:900px){
+ html body.shopeyai-book-org .saas-header-actions>*{flex:0 0 auto!important;position:static!important}
+ html body.shopeyai-book-org .saas-header-actions [class*="account"]{width:44px!important;max-width:44px!important;overflow:visible!important}
+ html body.shopeyai-book-org.bo-sticky .saas-header-actions [class*="account"]{width:36px!important;max-width:36px!important}
+ html body.shopeyai-book-org .bo-sticky-burger{order:6!important;position:static!important;margin:0!important}
+ html body.shopeyai-book-org .bo-search-panel-inner{display:flex!important;align-items:center!important;gap:8px!important;width:100%!important}
+ html body.shopeyai-book-org .bo-search-panel .saas-header-search{flex:1 1 auto!important;min-width:0!important}
+ html body.shopeyai-book-org .bo-search-close{
+  flex:0 0 40px!important;width:40px!important;height:40px!important;border-radius:50%!important;
+  background:#8E2A3C!important;color:#fff!important;-webkit-text-fill-color:#fff!important;
+  font-size:24px!important;line-height:1!important;border:0!important;cursor:pointer!important}
+ html body.shopeyai-book-org .bo-add-to-cart,
+ html body.shopeyai-book-org a.add_to_cart_button{
+  display:flex!important;align-items:center!important;justify-content:center!important;gap:6px!important;
+  width:100%!important;max-width:100%!important;box-sizing:border-box!important;
+  padding:12px 8px!important;font-size:.82rem!important;white-space:nowrap!important}
+}

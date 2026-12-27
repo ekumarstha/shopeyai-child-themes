@@ -3,6 +3,11 @@
  var btn=document.createElement('button');btn.type='button';btn.className='bo-sticky-burger';btn.setAttribute('aria-label','Menu');btn.textContent='☰';
  btn.style.cssText='background:#8E2A3C;color:#fff;border:2px solid #C9A227;border-radius:999px;padding:10px 18px;font-weight:800;cursor:pointer';
  actions.appendChild(btn);
+ if(!actions.querySelector('.bo-profile-icon')){
+  var prof=document.createElement('a');prof.className='bo-profile-icon';prof.href='/my-account/';prof.setAttribute('aria-label','Account');prof.textContent='👤';
+  prof.style.cssText='order:3;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;min-width:44px;border-radius:50%;background:#8E2A3C;color:#fff;text-decoration:none;font-size:20px;line-height:1';
+  var cart=actions.querySelector('[class*="cart"]');if(cart)actions.insertBefore(prof,cart);else actions.insertBefore(prof,btn);
+ }
  var panel=document.createElement('div');panel.className='bo-sticky-menu-panel';
  panel.style.cssText='display:none;position:fixed;top:104px;left:12px;right:12px;z-index:1003;background:#6E1F2E;padding:8px;border-radius:16px;box-shadow:0 16px 40px rgba(0,0,0,.25);max-height:70vh;overflow:auto';
  var close=document.createElement('button');close.type='button';close.setAttribute('aria-label','Close menu');close.textContent='×';

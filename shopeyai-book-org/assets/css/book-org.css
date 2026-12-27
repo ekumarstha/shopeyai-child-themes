@@ -3124,3 +3124,11 @@ html body.shopeyai-book-org .bo-menu-bar,html body.shopeyai-book-org .saas-heade
   display:block!important;width:100%!important;padding:11px 14px!important;font-size:1rem!important;
   color:#6E1F2E!important;background:transparent!important;border-bottom:1px solid #F0E2E5!important;box-sizing:border-box!important}
 }
+
+/* 1.0.72 mobile no top bar, profile icon */
+@media(max-width:900px){
+ html body.shopeyai-book-org [class*="announcement"]{display:none!important}
+ html body.shopeyai-book-org .saas-header-actions [class*="account"]:not(.bo-profile-icon){display:none!important}
+ html body.shopeyai-book-org .bo-profile-icon{order:3!important}
+ html body.shopeyai-book-org.bo-sticky .bo-profile-icon{width:36px!important;height:36px!important;min-width:36px!important}
+}

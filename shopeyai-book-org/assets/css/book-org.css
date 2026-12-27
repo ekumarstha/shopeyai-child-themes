@@ -3041,3 +3041,19 @@ html body.shopeyai-book-org .bo-menu-bar,html body.shopeyai-book-org .saas-heade
  html body.shopeyai-book-org.bo-sticky .bo-menu-bar{display:none!important}
  html body.shopeyai-book-org.bo-sticky main{padding-top:96px!important}
 }
+
+/* 1.0.66 mobile hamburger menu compact dropdown */
+@media(max-width:900px){
+ html body.shopeyai-book-org .bo-sticky-menu-panel{
+  top:100px!important;left:12px!important;right:12px!important;padding:8px!important;
+  border-radius:16px!important;text-align:left!important;max-height:70vh!important;overflow:auto!important}
+ html body.shopeyai-book-org .bo-sticky-menu-panel .bo-menu-bar,
+ html body.shopeyai-book-org .bo-sticky-menu-panel .saas-header-menu{background:transparent!important;padding:0!important;min-height:0!important}
+ html body.shopeyai-book-org .bo-sticky-menu-panel .wp-block-navigation__container{
+  display:flex!important;flex-direction:column!important;flex-wrap:nowrap!important;gap:0!important;justify-content:flex-start!important;overflow:visible!important}
+ html body.shopeyai-book-org .bo-sticky-menu-panel a{
+  display:block!important;width:100%!important;padding:11px 14px!important;font-size:1rem!important;
+  color:#fff!important;-webkit-text-fill-color:#fff!important;border-bottom:1px solid rgba(255,255,255,.15)!important;box-sizing:border-box!important}
+ html body.shopeyai-book-org.bo-sticky.bo-menu-open>.bo-menu-bar,
+ html body.shopeyai-book-org.bo-sticky.bo-menu-open header .bo-menu-bar{display:none!important}
+}

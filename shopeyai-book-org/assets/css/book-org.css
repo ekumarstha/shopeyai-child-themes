@@ -3141,6 +3141,6 @@ html body.shopeyai-book-org .bo-menu-bar,html body.shopeyai-book-org .saas-heade
 
 /* 1.0.74 mobile hero arrows remove, dots keep */
 @media(max-width:900px){
- html body.shopeyai-book-org .bo-hero-nav,
  html body.shopeyai-book-org .bo-hero-arrow{display:none!important}
+ html body.shopeyai-book-org .bo-hero-dots{display:flex!important}
 }

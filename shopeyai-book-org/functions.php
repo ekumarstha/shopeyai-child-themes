@@ -15,7 +15,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'SHOPEYAI_BOOK_ORG_VERSION', '1.0.75' );
+define( 'SHOPEYAI_BOOK_ORG_VERSION', '1.0.76' );
 
 /**
  * Enqueue parent base style + this child's design layer.

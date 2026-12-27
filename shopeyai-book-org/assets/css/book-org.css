@@ -3144,3 +3144,16 @@ html body.shopeyai-book-org .bo-menu-bar,html body.shopeyai-book-org .saas-heade
  html body.shopeyai-book-org .bo-hero-arrow{display:none!important}
  html body.shopeyai-book-org .bo-hero-dots{display:flex!important}
 }
+
+/* 1.0.76 mobile cart + cart icon */
+@media(max-width:900px){
+ html body.shopeyai-book-org .saas-header-actions{padding-right:6px!important;box-sizing:border-box!important}
+ html body.shopeyai-book-org .saas-header-actions [class*="cart"]{overflow:visible!important;min-width:44px!important}
+ html body.shopeyai-book-org .wc-block-cart-items__row{
+  display:grid!important;grid-template-columns:72px 1fr auto!important;gap:12px!important;align-items:start!important;padding:14px!important}
+ html body.shopeyai-book-org .wc-block-cart-item__image img{width:72px!important;height:auto!important;border-radius:8px!important}
+ html body.shopeyai-book-org .wc-block-components-product-name{font-size:1.05rem!important;line-height:1.3!important;overflow-wrap:normal!important;word-break:normal!important}
+ html body.shopeyai-book-org .wc-block-components-product-metadata{display:none!important}
+ html body.shopeyai-book-org .wc-block-cart-item__quantity{margin-top:10px!important}
+ html body.shopeyai-book-org .wc-block-cart-item__total{white-space:nowrap!important}
+}

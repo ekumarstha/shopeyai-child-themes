@@ -3020,3 +3020,24 @@ html body.shopeyai-book-org .bo-menu-bar,html body.shopeyai-book-org .saas-heade
  html body.shopeyai-book-org .saas-header-actions a[href*="my-account"] svg,
  html body.shopeyai-book-org .saas-header-actions a[href*="my-account"] img{display:none!important}
 }
+
+/* 1.0.65 mobile sticky compact (2026-12-26 iPhone) */
+@media(max-width:900px){
+ html body.shopeyai-book-org.bo-sticky .saas-header-main{padding:6px 12px!important;gap:4px!important}
+ html body.shopeyai-book-org.bo-sticky .saas-header-brand{gap:8px!important}
+ html body.shopeyai-book-org.bo-sticky .saas-header-brand .wp-block-site-logo,
+ html body.shopeyai-book-org.bo-sticky .bo-brand .bo-logo{width:36px!important;height:36px!important;flex:0 0 36px!important;border-radius:50%!important;overflow:hidden!important}
+ html body.shopeyai-book-org.bo-sticky .saas-header-brand .wp-block-site-logo img,
+ html body.shopeyai-book-org.bo-sticky .bo-brand .bo-logo img{width:36px!important;height:36px!important;max-width:36px!important;max-height:36px!important;object-fit:cover!important;border-radius:50%!important}
+ html body.shopeyai-book-org.bo-sticky .saas-header-brand-text .wp-block-site-title,
+ html body.shopeyai-book-org.bo-sticky .saas-header-brand-text .wp-block-site-title a{font-size:1rem!important;line-height:1.1!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important}
+ html body.shopeyai-book-org.bo-sticky .bo-tagline,
+ html body.shopeyai-book-org.bo-sticky .wp-block-site-tagline{display:none!important}
+ html body.shopeyai-book-org.bo-sticky .saas-header-actions{gap:6px!important}
+ html body.shopeyai-book-org.bo-sticky .saas-header-actions .bo-search-toggle,
+ html body.shopeyai-book-org.bo-sticky .saas-header-actions a[href*="my-account"],
+ html body.shopeyai-book-org.bo-sticky .bo-sticky-burger{width:36px!important;height:36px!important;min-width:36px!important;min-height:36px!important}
+ html body.shopeyai-book-org.bo-sticky .saas-header-actions .wp-block-button__link{min-height:36px!important;padding:6px 14px!important;font-size:.85rem!important}
+ html body.shopeyai-book-org.bo-sticky .bo-menu-bar{display:none!important}
+ html body.shopeyai-book-org.bo-sticky main{padding-top:96px!important}
+}

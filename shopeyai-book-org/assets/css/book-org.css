@@ -2885,3 +2885,11 @@ html body.shopeyai-book-org [class*="search-form"]{
 html body.shopeyai-book-org .saas-site-header{height:auto!important;overflow:visible!important}
 html body.shopeyai-book-org .saas-header-main{height:auto!important;min-height:96px!important;align-items:center!important}
 html body.shopeyai-book-org .bo-menu-bar,html body.shopeyai-book-org .saas-header-menu{position:static!important}
+@media(max-width:767px){
+ html body .saas-header-main{flex-wrap:wrap!important;height:auto!important}
+ html body .saas-header-brand{flex:1 1 100%!important;min-width:0!important}
+ html body .saas-header-brand-text{white-space:normal!important}
+ html body .wp-block-site-title{font-size:24px!important;white-space:normal!important}
+ html body .saas-header-actions{flex:1 1 100%!important;justify-content:center!important;position:static!important}
+ html body [class*="account-dropdown"],html body [class*="profile-dropdown"]{display:none!important}
+}

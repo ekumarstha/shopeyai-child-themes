@@ -3003,3 +3003,20 @@ html body.shopeyai-book-org .bo-menu-bar,html body.shopeyai-book-org .saas-heade
  html body.shopeyai-book-org .saas-product-carousel .saas-product-card,
  html body.shopeyai-book-org .wc-block-product{box-sizing:border-box!important;max-width:100%!important}
 }
+
+/* 1.0.64 profile icon visible mobile (2026-12-26 iPhone) */
+@media(max-width:900px){
+ html body.shopeyai-book-org .saas-header-actions .bo-search-toggle{order:1!important}
+ html body.shopeyai-book-org .saas-header-actions .wp-block-buttons{order:2!important}
+ html body.shopeyai-book-org .saas-header-actions [class*="account"],
+ html body.shopeyai-book-org .saas-header-actions a[href*="my-account"]{order:3!important}
+ html body.shopeyai-book-org .saas-header-actions [class*="cart"]{order:4!important}
+ html body.shopeyai-book-org .saas-header-actions a[href*="my-account"]{
+  display:inline-flex!important;visibility:visible!important;opacity:1!important;
+  width:44px!important;height:44px!important;min-width:44px!important;border-radius:50%!important;
+  align-items:center!important;justify-content:center!important;
+  background:#8E2A3C!important;color:#fff!important;font-size:20px!important;line-height:1!important}
+ html body.shopeyai-book-org .saas-header-actions a[href*="my-account"]::before{content:"👤"!important;font-size:20px!important;line-height:1!important}
+ html body.shopeyai-book-org .saas-header-actions a[href*="my-account"] svg,
+ html body.shopeyai-book-org .saas-header-actions a[href*="my-account"] img{display:none!important}
+}

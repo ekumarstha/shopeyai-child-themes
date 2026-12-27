@@ -3076,3 +3076,22 @@ html body.shopeyai-book-org .bo-menu-bar,html body.shopeyai-book-org .saas-heade
   width:100%!important;max-width:100%!important;box-sizing:border-box!important;
   padding:12px 8px!important;font-size:.82rem!important;white-space:nowrap!important}
 }
+
+/* 1.0.70 sticky top gap + logo clear + profile */
+@media(max-width:900px){
+ html body.shopeyai-book-org.bo-sticky .saas-site-header,
+ html body.shopeyai-book-org.bo-sticky .bo-header{padding:0!important;margin:0!important}
+ html body.shopeyai-book-org.bo-sticky [class*="announcement"],
+ html body.shopeyai-book-org.bo-sticky .saas-header-social,
+ html body.shopeyai-book-org.bo-sticky .saas-header-search{display:none!important}
+ html body.shopeyai-book-org.bo-sticky .saas-header-main{padding:6px 12px!important;gap:4px!important}
+ html body.shopeyai-book-org .saas-header-brand .wp-block-site-logo,
+ html body.shopeyai-book-org .bo-brand .bo-logo{border-radius:50%!important;overflow:hidden!important;background:#fff!important}
+ html body.shopeyai-book-org .saas-header-brand .wp-block-site-logo img,
+ html body.shopeyai-book-org .bo-brand .bo-logo img{object-fit:contain!important;border-radius:50%!important}
+ html body.shopeyai-book-org.bo-sticky .saas-header-brand .wp-block-site-logo,
+ html body.shopeyai-book-org.bo-sticky .bo-brand .bo-logo{width:44px!important;height:44px!important;flex:0 0 44px!important}
+ html body.shopeyai-book-org.bo-sticky .saas-header-brand .wp-block-site-logo img,
+ html body.shopeyai-book-org.bo-sticky .bo-brand .bo-logo img{width:44px!important;height:44px!important;max-width:44px!important;max-height:44px!important;object-fit:contain!important}
+ html body.shopeyai-book-org .saas-header-actions [class*="account"]{display:flex!important;visibility:visible!important;opacity:1!important;align-items:center!important;justify-content:center!important}
+}
